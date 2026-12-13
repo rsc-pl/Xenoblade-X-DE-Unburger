@@ -18,43 +18,43 @@
       "$id": 1,
       "label": "tev001501_MSG0001",
       "style": 1,
-      "name": "And what do you want, mmm? Have\nyou found a mission that pays\nenough to be worth my time?[ST:wait ]"
+      "name": "...What is it? Come to tell me\nabout a profitable deal?[ST:wait ]"
     },
     {
       "$id": 2,
       "label": "tev001501_MSG0002",
       "style": 1,
-      "name": "If so, I'm all ears. All. Ears.[ST:wait ]"
+      "name": "That'd be fine, but...[ST:wait ]"
     },
     {
       "$id": 3,
       "label": "tev001501_MSG0003",
       "style": 1,
-      "name": "But if you've simply come here to chat,\nI can't promise that you'll live to\nhear the end of our conversation.[ST:wait ]"
+      "name": "If you're here to waste my time\nwith something worthless, I can't\npromise you'll get out alive.[ST:wait ]"
     },
     {
       "$id": 4,
       "label": "tev001501_MSG1001",
       "style": 1,
-      "name": "Ah, [ST:playername ]. Pleasure.[ST:wait ]"
+      "name": "[ST:playername ]! How nice of you to come.[ST:wait ]"
     },
     {
       "$id": 5,
       "label": "tev001501_MSG1002",
       "style": 1,
-      "name": "I was just thinking about how much\nI'd enjoy working with a big strong\nBLADE like yourself again.[ST:wait ]"
+      "name": "I've been wanting to work with\na capable BLADE like you\nagain.[ST:wait ]"
     },
     {
       "$id": 6,
       "label": "tev001501_MSG1003",
       "style": 1,
-      "name": "No, no! I mean it. You really\nshould take me along.[ST:wait ]"
+      "name": "...Hehe. I mean it.[ST:wait ]"
     },
     {
       "$id": 7,
       "label": "tev001501_JNK0010",
       "style": 4,
-      "name": "Agree"
+      "name": "Take them along"
     },
     {
       "$id": 8,
@@ -66,7 +66,7 @@
       "$id": 9,
       "label": "tev001501_JNK0020",
       "style": 4,
-      "name": "Refuse"
+      "name": "Don't take them along"
     },
     {
       "$id": 10,
@@ -78,43 +78,43 @@
       "$id": 11,
       "label": "tev001501_MSG1004",
       "style": 1,
-      "name": "Wonderful. Oh, and relax. I promise not\nto shoot you in the back or anything.[ST:wait ]"
+      "name": "Relax. I'm not going to shoot\nyou in the back without\nwarning.[ST:wait ]"
     },
     {
       "$id": 12,
       "label": "tev001501_MSG1005",
       "style": 1,
-      "name": "Well, that's a bummer. And here\nI thought I might actually get\na decent payday for once.[ST:wait ]"
+      "name": "Oh, what a shame. I'd hoped we\ncould make another tidy\nprofit.[ST:wait ]"
     },
     {
       "$id": 13,
       "label": "tev001501_MSG1010",
       "style": 1,
-      "name": "What? You're going to an infamously\ndangerous region just to reclaim\nsome old alien mech?[ST:wait ]"
+      "name": "What? You're heading somewhere\nthat dangerous just to retrieve\nan alien mobile weapon?[ST:wait ]"
     },
     {
       "$id": 14,
       "label": "tev001501_MSG1011",
       "style": 1,
-      "name": "Pass. I don't see the profit in it.[ST:wait ]"
+      "name": "Hmm... No thanks. That kind of\nmission isn't worth the risk.[ST:wait ]"
     },
     {
       "$id": 15,
       "label": "tev001501_MSG1016",
       "style": 1,
-      "name": "So Little Miss Sweetness\nis in trouble, eh?[ST:wait ]"
+      "name": "Oh? That goody-two-shoes is in\ntrouble, huh...[ST:wait ]"
     },
     {
       "$id": 16,
       "label": "tev001501_MSG1017",
       "style": 1,
-      "name": "Well, I'm certainly no fan of people\nbeing killed by the Growth, so if you're\ngoing to save her, I'll chip in.[ST:wait ]"
+      "name": "I'd hate to see the Growth get\nher. If you're going to save\nher, I could lend a hand.[ST:wait ]"
     },
     {
       "$id": 17,
       "label": "tev001501_JNK0070",
       "style": 4,
-      "name": "Agree"
+      "name": "Take them along"
     },
     {
       "$id": 18,
@@ -126,7 +126,7 @@
       "$id": 19,
       "label": "tev001501_JNK0080",
       "style": 4,
-      "name": "Refuse"
+      "name": "Don't take them along"
     },
     {
       "$id": 20,
@@ -144,7 +144,7 @@
       "$id": 22,
       "label": "tev001501_MSG1019",
       "style": 1,
-      "name": "Well, that's a shame. I thought it would\nbe an easy way to put her in my debt.[ST:wait ]"
+      "name": "Oh, too bad. And here I had a\nchance to make her owe me one.[ST:wait ]"
     },
     {
       "$id": 23,
@@ -156,13 +156,13 @@
       "$id": 24,
       "label": "tev001501_MSG1025",
       "style": 1,
-      "name": "Hmm... You know, if you need a hand, I\nsuppose I'd be willing to accompany you.[ST:wait ]"
+      "name": "Well, if you need another pair\nof hands, I'll come along. You\nshould be grateful.[ST:wait ]"
     },
     {
       "$id": 25,
       "label": "tev001501_JNK0090",
       "style": 4,
-      "name": "Agree"
+      "name": "Take them along"
     },
     {
       "$id": 26,
@@ -174,7 +174,7 @@
       "$id": 27,
       "label": "tev001501_JNK0100",
       "style": 4,
-      "name": "Refuse"
+      "name": "Don't take them along"
     },
     {
       "$id": 28,
@@ -186,7 +186,7 @@
       "$id": 29,
       "label": "tev001501_MSG1026",
       "style": 1,
-      "name": "Perfect! Oh, and I hope you understand that\nif I'm going to such a dangerous place, I'll\nneed a reward commensurate with my efforts.[ST:wait ]"
+      "name": "Well, if we're going somewhere\nthat dangerous, we'd better\ncome back with a decent haul.[ST:wait ]"
     },
     {
       "$id": 30,
@@ -198,19 +198,19 @@
       "$id": 31,
       "label": "tev001501_MSG1032",
       "style": 1,
-      "name": "How's that? You received another\nmission straight from Vandham? My\nmy my, aren't we a big shot?[ST:wait ]"
+      "name": "Another mission involving Commander Vandham?[ST:wait ]"
     },
     {
       "$id": 32,
       "label": "tev001501_MSG1033",
       "style": 1,
-      "name": "I don't know what it entails, but I'm\nsure Vandham rewards you well for these\nsweetheart deals of his. So count me IN![ST:wait ]"
+      "name": "No idea what you're doing, but\nthe pay sounds good. I might\nhelp you out.[ST:wait ]"
     },
     {
       "$id": 33,
       "label": "tev001501_JNK0110",
       "style": 4,
-      "name": "Agree"
+      "name": "Take them along"
     },
     {
       "$id": 34,
@@ -222,7 +222,7 @@
       "$id": 35,
       "label": "tev001501_JNK0120",
       "style": 4,
-      "name": "Refuse"
+      "name": "Don't take them along"
     },
     {
       "$id": 36,
@@ -234,31 +234,31 @@
       "$id": 37,
       "label": "tev001501_MSG1034",
       "style": 1,
-      "name": "Heh heh heh. If I complete this\nmission, I'll demand Vandham put\nme on the sweetheart job track too![ST:wait ]"
+      "name": "Hehe. If the mission succeeds,\ntell the commander to give me\nsome good work too.[ST:wait ]"
     },
     {
       "$id": 38,
       "label": "tev001501_MSG1035",
       "style": 1,
-      "name": "Shame. We'd have made\nsuch a lucrative team.[ST:wait ]"
+      "name": "Oh, what a shame. I'd hoped we\ncould make another tidy\nprofit.[ST:wait ]"
     },
     {
       "$id": 39,
       "label": "tev001501_MSG1040",
       "style": 1,
-      "name": "Who knows what a man like that is\nthinking? Or what he'll do next?[ST:wait ]"
+      "name": "You never know what people\nlike that will do when they're\nbacked into a corner.[ST:wait ]"
     },
     {
       "$id": 40,
       "label": "tev001501_MSG1041",
       "style": 1,
-      "name": "He needs to be removed from the picture\nbefore he can do something else foolish.[ST:wait ]"
+      "name": "We'd better act before he does\nsomething terrible.[ST:wait ]"
     },
     {
       "$id": 41,
       "label": "tev001501_JNK0130",
       "style": 4,
-      "name": "Agree"
+      "name": "Take them along"
     },
     {
       "$id": 42,
@@ -270,7 +270,7 @@
       "$id": 43,
       "label": "tev001501_JNK0140",
       "style": 4,
-      "name": "Refuse"
+      "name": "Don't take them along"
     },
     {
       "$id": 44,
@@ -282,31 +282,31 @@
       "$id": 45,
       "label": "tev001501_MSG1042",
       "style": 1,
-      "name": "Nice. I'll go sharpen my killin' blade.[ST:wait ]"
+      "name": "Well, then... It's been a\nwhile since I had a chance to\nshow what I can do.[ST:wait ]"
     },
     {
       "$id": 46,
       "label": "tev001501_MSG1043",
       "style": 1,
-      "name": "Without me, is Team Goody Two-shoes\nreally equipped to do what needs\nto be done to that man?[ST:wait ]"
+      "name": "You think softies like you can\nhandle that man on your own?[ST:wait ]"
     },
     {
       "$id": 47,
       "label": "tev001501_MSG1048",
       "style": 1,
-      "name": "No matter how much money you hoard, you\nstill need to be alive to spend it.[ST:wait ]"
+      "name": "All the money in the world\nmeans nothing if you're not\nalive to enjoy your dreams...[ST:wait ]"
     },
     {
       "$id": 48,
       "label": "tev001501_MSG1049",
       "style": 1,
-      "name": "So it's imperative that we complete\nthis mission. ...That's WE. Not\nyou and someone else. We.[ST:wait ]"
+      "name": "We're going to make sure this\nmission succeeds.[ST:wait ]"
     },
     {
       "$id": 49,
       "label": "tev001501_JNK0150",
       "style": 4,
-      "name": "Agree"
+      "name": "Take them along"
     },
     {
       "$id": 50,
@@ -318,7 +318,7 @@
       "$id": 51,
       "label": "tev001501_JNK0160",
       "style": 4,
-      "name": "Refuse"
+      "name": "Don't take them along"
     },
     {
       "$id": 52,
@@ -330,37 +330,37 @@
       "$id": 53,
       "label": "tev001501_MSG1051",
       "style": 1,
-      "name": "Does finding the Central Life\ntake us closer to heaven or\nhell? I can't wait to find out![ST:wait ]"
+      "name": "Will Central Life be heaven or\nhell...? I can't wait to find\nout.[ST:wait ]"
     },
     {
       "$id": 54,
       "label": "tev001501_MSG1052",
       "style": 1,
-      "name": "Hmm. Well then, good luck. Oh,\nand make sure you succeed, okay?\nBecause if you don't...[ST:wait ]"
+      "name": "Fine. Then make sure the\nmission succeeds. If you\nfail...[ST:wait ]"
     },
     {
       "$id": 55,
       "label": "tev001501_MSG1053",
       "style": 1,
-      "name": "...I'll find you in hell\nand kill you again. Ta-ta![ST:wait ]"
+      "name": "Hehe. I'll kill you again, even in hell.[ST:wait ]"
     },
     {
       "$id": 56,
       "label": "tev001501_MSG1058",
       "style": 1,
-      "name": "The war is over, and the attention of Mira's\ninhabitants has turned back to the accumulation\nof wealth. It's about damn time.[ST:wait ]"
+      "name": "Mira's full of chances to make\nmoney today, too.[ST:wait ]"
     },
     {
       "$id": 57,
       "label": "tev001501_MSG1059",
       "style": 1,
-      "name": "And you better BELIEVE I'm\ngetting in on the action. So\ntake me with you already![ST:wait ]"
+      "name": "I'm not missing this\nopportunity. Come on, let's go\ntogether.[ST:wait ]"
     },
     {
       "$id": 58,
       "label": "tev001501_JNK0170",
       "style": 4,
-      "name": "Agree"
+      "name": "Take them along"
     },
     {
       "$id": 59,
@@ -372,7 +372,7 @@
       "$id": 60,
       "label": "tev001501_JNK0180",
       "style": 4,
-      "name": "Refuse"
+      "name": "Don't take them along"
     },
     {
       "$id": 61,
@@ -384,13 +384,13 @@
       "$id": 62,
       "label": "tev001501_MSG1060",
       "style": 1,
-      "name": "Good. For my part, I'll see to\nit that any fools who stand in\nour way are expediently removed.[ST:wait ]"
+      "name": "Don't worry. I'll make anyone\nwho gets in our way disappear,\none by one... okay?[ST:wait ]"
     },
     {
       "$id": 63,
       "label": "tev001501_MSG1061",
       "style": 1,
-      "name": "Shame. We'd have made\nsuch a lucrative team.[ST:wait ]"
+      "name": "Oh, what a shame. I'd hoped we\ncould make another tidy\nprofit.[ST:wait ]"
     }
   ]
 }

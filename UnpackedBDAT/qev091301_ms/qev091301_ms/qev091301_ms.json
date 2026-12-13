@@ -30,7 +30,7 @@
       "$id": 3,
       "label": "qev091301_SEL0011",
       "style": 3,
-      "name": "Tell Fog Christoph that this is a good time to start talking."
+      "name": "Prompt him to speak."
     },
     {
       "$id": 4,
@@ -42,19 +42,19 @@
       "$id": 5,
       "label": "qev091301_SEL0021",
       "style": 3,
-      "name": "Stand still and let Fog Christoph notice you."
+      "name": "Wait for him to start speaking."
     },
     {
       "$id": 6,
       "label": "qev091301_MSG0004",
       "style": 1,
-      "name": "...Talking?[ST:wait ]"
+      "name": "Talk...?[ST:wait ]"
     },
     {
       "$id": 7,
       "label": "qev091301_MSG0005",
       "style": 1,
-      "name": "Um, okay.[ST:wait ]"
+      "name": "Um...[ST:wait ]"
     },
     {
       "$id": 8,
@@ -66,7 +66,7 @@
       "$id": 9,
       "label": "qev091301_MSG0007",
       "style": 1,
-      "name": "The other day, I... Wait, you look like\nI'm babbling. Why are you even here?[ST:wait ]"
+      "name": "You look like you want me\nto skip the small talk.[ST:wait ]"
     },
     {
       "$id": 10,
@@ -78,7 +78,7 @@
       "$id": 11,
       "label": "qev091301_MSG0008_02",
       "style": 1,
-      "name": "You must have seen that posting\non Quest Board, right?[ST:wait ]"
+      "name": "Did you come because\nof my post on the Quest Board?[ST:wait ]"
     },
     {
       "$id": 12,
@@ -90,13 +90,13 @@
       "$id": 13,
       "label": "qev091301_MSG0010",
       "style": 1,
-      "name": "Oh! Hello there.[ST:wait ]"
+      "name": "Oh, I see![ST:wait ]"
     },
     {
       "$id": 14,
       "label": "qev091301_MSG0010_02",
       "style": 1,
-      "name": "You must have seen that posting\non Quest Board, right?[ST:wait ]"
+      "name": "Did you come because\nof my post on the Quest Board?[ST:wait ]"
     },
     {
       "$id": 15,
@@ -114,25 +114,25 @@
       "$id": 17,
       "label": "qev091301_MSG0013",
       "style": 1,
-      "name": "I'm a little surprised, actually. I didn't\nthink anyone would accept my request.[ST:wait ]"
+      "name": "I never imagined there'd be\nsomeone willing to help me...[ST:wait ]"
     },
     {
       "$id": 18,
       "label": "qev091301_MSG0014",
       "style": 1,
-      "name": "This is the best thing that's\nhappened to me all month.[ST:wait ]"
+      "name": "The best thing that's happened\nto me all month... I'm overwhelmed.[ST:wait ]"
     },
     {
       "$id": 19,
       "label": "qev091301_JNK0030",
       "style": 4,
-      "name": "Urge"
+      "name": "Prompt"
     },
     {
       "$id": 20,
       "label": "qev091301_SEL0031",
       "style": 3,
-      "name": "Tell Fog Christoph to make his point."
+      "name": "Prompt him to get to the point."
     },
     {
       "$id": 21,
@@ -144,7 +144,7 @@
       "$id": 22,
       "label": "qev091301_SEL0041",
       "style": 3,
-      "name": "Let Fog Christoph sort his thoughts."
+      "name": "Wait until he gets to the point."
     },
     {
       "$id": 23,
@@ -180,25 +180,25 @@
       "$id": 28,
       "label": "qev091301_MSG0020",
       "style": 1,
-      "name": "Basically, some of the data\nprobes installed by the\nPathfinder have been acting up.[ST:wait ]"
+      "name": "Um, the Data Probes set up by\nthe Pathfinders seem to be malfunctioning.[ST:wait ]"
     },
     {
       "$id": 29,
       "label": "qev091301_MSG0021",
       "style": 1,
-      "name": "Trouble is, they've got their\nhands full with installation.[ST:wait ]"
+      "name": "They're busy installing Data Probes...[ST:wait ]"
     },
     {
       "$id": 30,
       "label": "qev091301_MSG0022",
       "style": 1,
-      "name": "So now it falls to the Landbanker.\nEr, and me, specifically.[ST:wait ]"
+      "name": "So it's fallen to us\nLandbankers to handle it.[ST:wait ]"
     },
     {
       "$id": 31,
       "label": "qev091301_MSG0023",
       "style": 1,
-      "name": "We rely on data from those probes when\ngathering ore and other resources.[ST:wait ]"
+      "name": "We normally use the Data Probes\nto collect ores and other resources...[ST:wait ]"
     },
     {
       "$id": 32,
@@ -210,7 +210,7 @@
       "$id": 33,
       "label": "qev091301_MSG0025",
       "style": 1,
-      "name": "The Landbanker's main job is retrieval, but\nwe've been sent on such a dangerous mission[ST:wide ]―[ST:wait ]"
+      "name": "Landbankers are meant to collect resources,\nyet we're given such a dangerous mission[ST:wide ]―[ST:wait ]"
     },
     {
       "$id": 34,
@@ -222,7 +222,7 @@
       "$id": 35,
       "label": "qev091301_JNK0050",
       "style": 4,
-      "name": "Propose"
+      "name": "Suggest"
     },
     {
       "$id": 36,
@@ -234,13 +234,13 @@
       "$id": 37,
       "label": "qev091301_JNK0060",
       "style": 4,
-      "name": "Chide"
+      "name": "Advise"
     },
     {
       "$id": 38,
       "label": "qev091301_SEL0061",
       "style": 3,
-      "name": "Tell Fog Christoph that he should try it himself before relying on others."
+      "name": "Advise him to try before relying on others."
     },
     {
       "$id": 39,
@@ -252,7 +252,7 @@
       "$id": 40,
       "label": "qev091301_MSG0028",
       "style": 1,
-      "name": "But you're right. We\nshould go have a look.[ST:wait ]"
+      "name": "Then I'll take you up on your offer.\nLet's go right away.[ST:wait ]"
     },
     {
       "$id": 41,
@@ -264,31 +264,31 @@
       "$id": 42,
       "label": "qev091301_MSG0031",
       "style": 1,
-      "name": "We need to check out a few\ndifferent probes, so might as\nwell start with the closest one.[ST:wait ]"
+      "name": "There are several probes reporting errors.\nLet's start with the closest one.[ST:wait ]"
     },
     {
       "$id": 43,
       "label": "qev091301_MSG0032",
       "style": 1,
-      "name": "A valid point, but this will go\nmuch smoother if someone with\nmore experience takes the lead.[ST:wait ]"
+      "name": "You have a point, but I think I need\nsomeone to guide me while I'm inexperienced.[ST:wait ]"
     },
     {
       "$id": 44,
       "label": "qev091301_MSG0033",
       "style": 1,
-      "name": "Apologies if that sounds condescending.[ST:wait ]"
+      "name": "Sorry if I sounded presumptuous.[ST:wait ]"
     },
     {
       "$id": 45,
       "label": "qev091301_MSG0034",
       "style": 1,
-      "name": "Mostly I'm just scared to\ngo alone. So please come?[ST:wait ]"
+      "name": "I wouldn't feel comfortable going alone,\nso I'd like you to come with me.[ST:wait ]"
     },
     {
       "$id": 46,
       "label": "qev091301_MSG0036",
       "style": 1,
-      "name": "We need to check out a few\ndifferent probes, so might as\nwell start with the closest one.[ST:wait ]"
+      "name": "There are several probes reporting errors.\nLet's start with the closest one.[ST:wait ]"
     },
     {
       "$id": 47,
@@ -300,19 +300,19 @@
       "$id": 48,
       "label": "qev091301_MSG0038",
       "style": 1,
-      "name": "If we can resolve the issue, the\nLandbanker can get back to work.[ST:wait ]"
+      "name": "If we can find the cause,\nLandbanker missions will go smoothly again.[ST:wait ]"
     },
     {
       "$id": 49,
       "label": "qev091301_MSG0039",
       "style": 1,
-      "name": "Let's do it for NLA![ST:wait ]"
+      "name": "Let's do our best for NLA...[ST:wait ]"
     },
     {
       "$id": 50,
       "label": "qev091301_MSG0042",
       "style": 1,
-      "name": "They're in Valley of Oblivion.[ST:wait ]"
+      "name": "The location is in the Valley of Oblivion...[ST:wait ]"
     }
   ]
 }

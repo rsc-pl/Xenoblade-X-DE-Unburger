@@ -78,7 +78,7 @@
       "$id": 11,
       "label": "CTRL_status_cancel_camrot",
       "style": 45,
-      "name": "[ST:icon p1=a ] Toggle Display [ST:icon p1=b ] Cancel [ST:icon p1=anar ] Rotate"
+      "name": "[ST:icon p1=a ] Toggle Stats [ST:icon p1=b ] Cancel [ST:icon p1=anar ] Rotate"
     },
     {
       "$id": 12,
@@ -228,13 +228,13 @@
       "$id": 36,
       "label": "CTRL_distribute_cancel",
       "style": 45,
-      "name": "[ST:icon p1=a ] Invest Miranium [ST:icon p1=b ] Cancel"
+      "name": "[ST:icon p1=a ] Deliver Miranium [ST:icon p1=b ] Cancel"
     },
     {
       "$id": 37,
       "label": "CTRL_request_cancel_camrot",
       "style": 45,
-      "name": "[ST:icon p1=a ] Scout [ST:icon p1=b ] Cancel [ST:icon p1=x ] Change Display [ST:icon p1=anar ] Rotate"
+      "name": "[ST:icon p1=a ] Scout [ST:icon p1=b ] Cancel [ST:icon p1=x ] Toggle Display Name [ST:icon p1=anar ] Rotate"
     },
     {
       "$id": 38,
@@ -264,7 +264,7 @@
       "$id": 42,
       "label": "CTRL_enter_cancel_submenu_filter_status_camrot",
       "style": 45,
-      "name": "[ST:icon p1=a ] Confirm [ST:icon p1=b ] Cancel [ST:icon p1=x ] Sub-Menu [ST:icon p1=y ] Filter [ST:icon p1=r ] Toggle Display [ST:icon p1=anar ] Rotate"
+      "name": "[ST:icon p1=a ] Confirm [ST:icon p1=b ] Cancel [ST:icon p1=x ] Sub-Menu [ST:icon p1=y ] Filter [ST:icon p1=r ] Toggle Stats [ST:icon p1=anar ] Rotate"
     },
     {
       "$id": 43,
@@ -474,7 +474,7 @@
       "$id": 77,
       "label": "HUD_AutoCam",
       "style": 45,
-      "name": "[ST:icon p1=l ] Reset Camera"
+      "name": "[ST:icon p1=l ] Rear-follow Camera"
     },
     {
       "$id": 78,
@@ -546,7 +546,7 @@
       "$id": 89,
       "label": "HUD_CMD_KeepTension",
       "style": 45,
-      "name": "[ST:icon p1=crsr ] Build Tension!"
+      "name": "[ST:icon p1=crsr ] Maintain Tension!"
     },
     {
       "$id": 90,
@@ -696,7 +696,7 @@
       "$id": 114,
       "label": "CTRL_enter_cancel_mydollrel_camrot",
       "style": 45,
-      "name": "[ST:icon p1=a ] Confirm [ST:icon p1=b ] Cancel [ST:icon p1=y ] Reset Registration [ST:icon p1=anar ] Rotate"
+      "name": "[ST:icon p1=a ] Confirm [ST:icon p1=b ] Cancel [ST:icon p1=y ] Unregister My Doll [ST:icon p1=anar ] Rotate"
     }
   ]
 }

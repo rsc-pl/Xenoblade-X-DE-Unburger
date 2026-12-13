@@ -18,7 +18,7 @@
       "$id": 1,
       "label": "qev090701_MSG0001",
       "style": 0,
-      "name": "Um, hello? Yes, could you not...[ST:wait ]"
+      "name": "Excuse me, you there.\nCould you wait a moment?[ST:wait ]"
     },
     {
       "$id": 2,
@@ -36,7 +36,7 @@
       "$id": 4,
       "label": "qev090701_SEL0011",
       "style": 3,
-      "name": "Ask the man what he wants."
+      "name": "Respond to the call."
     },
     {
       "$id": 5,
@@ -54,55 +54,55 @@
       "$id": 7,
       "label": "qev090701_MSG0003",
       "style": 0,
-      "name": "Oh, good. You're a sensible sort. I promise\nthis will only take a moment of your time.[ST:wait ]"
+      "name": "Good, you seem easy to talk to.\nThere's something I'd like to discuss.[ST:wait ]"
     },
     {
       "$id": 8,
       "label": "qev090701_MSG0004",
       "style": 0,
-      "name": "You know, non-diplomatic people\nlike you are a real problem.[ST:wait ]"
+      "name": "People who fail to see the importance\nof dialogue, like you...[ST:wait ]"
     },
     {
       "$id": 9,
       "label": "qev090701_MSG0005",
       "style": 0,
-      "name": "You're why we still have war.[ST:wait ]"
+      "name": "...are why conflict will never\ndisappear from human society, I suppose.[ST:wait ]"
     },
     {
       "$id": 10,
       "label": "qev090701_MSG0006",
       "style": 0,
-      "name": "Or maybe you're just hearing-impaired? I\ndon't know. Whatever. I'm continuing.[ST:wait ]"
+      "name": "You can hear me, can't you? I'll continue.[ST:wait ]"
     },
     {
       "$id": 11,
       "label": "qev090701_MSG0007",
       "style": 0,
-      "name": "Now, where was I? Ah, yes. The\nmission you were about to take.[ST:wait ]"
+      "name": "You see...\nAbout that mission you're going to accept...[ST:wait ]"
     },
     {
       "$id": 12,
       "label": "qev090701_MSG0008",
       "style": 0,
-      "name": "I analyzed it based on criteria ranging from\nPathfinder experience, build, intelligence...[ST:wait ]"
+      "name": "Experience as a Pathfinder,\nstamina, and above all, intellect...[ST:wait ]"
     },
     {
       "$id": 13,
       "label": "qev090701_MSG0009",
       "style": 0,
-      "name": "Yes, well. In aggregate, the data clearly indicates\nthat the more qualified candidate is me.[ST:wait ]"
+      "name": "All things considered, I, Hector Birtwhistle,\nshould be the one to take it,[ST:wait ]"
     },
     {
       "$id": 14,
       "label": "qev090701_MSG0010",
       "style": 0,
-      "name": "Hector Birtwhistle.[ST:wait ]"
+      "name": "if you ask me.[ST:wait ]"
     },
     {
       "$id": 15,
       "label": "qev090701_MSG0011",
       "style": 0,
-      "name": "I invite you to set pride aside and allow\nme to handle this. For humanity's sake.[ST:wait ]"
+      "name": "Please put your personal feelings aside\nand let me have it. It will benefit humanity.[ST:wait ]"
     },
     {
       "$id": 16,
@@ -114,7 +114,7 @@
       "$id": 17,
       "label": "qev090701_SEL0031",
       "style": 3,
-      "name": "Tell H.B. to save his breath."
+      "name": "Reject H.B.'s proposal."
     },
     {
       "$id": 18,
@@ -126,13 +126,13 @@
       "$id": 19,
       "label": "qev090701_SEL0041",
       "style": 3,
-      "name": "Ask how such a thing could possibly benefit humanity."
+      "name": "Ask why it would benefit humanity."
     },
     {
       "$id": 20,
       "label": "qev090701_MSG0012",
       "style": 0,
-      "name": "Stubborn and insulting. No surprise.\nLook, just take this mission instead.[ST:wait ]"
+      "name": "How stubborn...\nThen I'll give you this mission.[ST:wait ]"
     },
     {
       "$id": 21,
@@ -144,19 +144,19 @@
       "$id": 22,
       "label": "qev090701_MSG0014",
       "style": 0,
-      "name": "I can offer a total guarantee of\nsuccess, whereas you...well...cannot.[ST:wait ]"
+      "name": "I'll make sure it's a success,\nso please let me take it.[ST:wait ]"
     },
     {
       "$id": 23,
       "label": "qev090701_MSG0015",
       "style": 0,
-      "name": "Here. This other mission should\nbe right up your alley.[ST:wait ]"
+      "name": "Ah, I know.\nI'll give you this mission instead.[ST:wait ]"
     },
     {
       "$id": 24,
       "label": "qev090701_MSG0016",
       "style": 0,
-      "name": "I believe that picking two samples of zesian\nplantain should be well within your abilities.[ST:wait ]"
+      "name": "Collect two Zesian Plantains...\nSurely even you can manage that much?[ST:wait ]"
     },
     {
       "$id": 25,
@@ -168,37 +168,37 @@
       "$id": 26,
       "label": "qev090701_MSG0018",
       "style": 0,
-      "name": "Ah, how tragic. You now insist\non comparing yourself to me.[ST:wait ]"
+      "name": "What a difficult person. Apparently\nyou're determined to compete with me.[ST:wait ]"
     },
     {
       "$id": 27,
       "label": "qev090701_MSG0019",
       "style": 0,
-      "name": "The solution is clear.[ST:wait ]"
+      "name": "Then let's do this.[ST:wait ]"
     },
     {
       "$id": 28,
       "label": "qev090701_MSG0020",
       "style": 0,
-      "name": "We'll both complete the three\nmissions I just accepted.[ST:wait ]"
+      "name": "The three missions I've accepted...\nLet's see who finishes them first.[ST:wait ]"
     },
     {
       "$id": 29,
       "label": "qev090701_MSG0021",
       "style": 0,
-      "name": "Only one of us can finish first.[ST:wait ]"
+      "name": "Shall we make a competition of it?[ST:wait ]"
     },
     {
       "$id": 30,
       "label": "qev090701_MSG0022",
       "style": 0,
-      "name": "This will provide the loser—by which I mean you—\nample chance to understand the gap separating us.[ST:wait ]"
+      "name": "You'll learn firsthand just how\nfar apart our abilities are.[ST:wait ]"
     },
     {
       "$id": 31,
       "label": "qev090701_MSG0023",
       "style": 0,
-      "name": "Whenever you eventually complete those\nmissions, come find me here. I'll be waiting.[ST:wait ]"
+      "name": "Once we've finished, let's meet here.\nNow, if you'll excuse me.[ST:wait ]"
     }
   ]
 }

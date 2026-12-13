@@ -72,13 +72,13 @@
       "$id": 10,
       "label": "TEST_FLD_Console010",
       "style": 113,
-      "name": "Calling elevator...[ST:wait ]"
+      "name": "Calling the elevator to the upper floor.[ST:wait ]"
     },
     {
       "$id": 11,
       "label": "TEST_FLD_Console011",
       "style": 113,
-      "name": "Calling elevator...[ST:wait ]"
+      "name": "Calling the elevator to the lower floor.[ST:wait ]"
     },
     {
       "$id": 12,
@@ -228,19 +228,19 @@
       "$id": 36,
       "label": "AM_02",
       "style": 113,
-      "name": "Initiate Blue Blood modification procedure?[ST:wait ]"
+      "name": "Beginning B.B. reconfiguration.[ST:wait ]"
     },
     {
       "$id": 37,
       "label": "AM_03",
       "style": 113,
-      "name": "Modify your Blue Blood."
+      "name": "Accept"
     },
     {
       "$id": 38,
       "label": "AM_04",
       "style": 113,
-      "name": "Leave things be for now."
+      "name": "Decline"
     },
     {
       "$id": 39,
@@ -288,13 +288,13 @@
       "$id": 46,
       "label": "BLADE_DOOR_03",
       "style": 25,
-      "name": "Exit to the BLADE Area?[ST:wait ]"
+      "name": "Moving to the BLADE Area.[ST:wait ]"
     },
     {
       "$id": 47,
       "label": "BLADE_DOOR_04",
       "style": 25,
-      "name": "Enter the BLADE Home?[ST:wait ]"
+      "name": "Moving to BLADE Home.[ST:wait ]"
     },
     {
       "$id": 48,
@@ -360,19 +360,19 @@
       "$id": 58,
       "label": "menu_program_PopUp_High04",
       "style": 113,
-      "name": "You used your mechanical field skill to\nanalyze the treasure.[ST:wait ]"
+      "name": "You used the Mechanical Field Skill\nto analyze the treasure box.[ST:wait ]"
     },
     {
       "$id": 59,
       "label": "menu_program_PopUp_High05",
       "style": 113,
-      "name": "You used your biological field skill to\nanalyze the treasure.[ST:wait ]"
+      "name": "You used the Biological Field Skill\nto analyze the treasure box.[ST:wait ]"
     },
     {
       "$id": 60,
       "label": "menu_program_PopUp_High06",
       "style": 113,
-      "name": "You used your Search field skill to\nanalyze the treasure.[ST:wait ]"
+      "name": "You used the Search Field Skill\nto analyze the treasure box.[ST:wait ]"
     },
     {
       "$id": 61,
@@ -384,7 +384,7 @@
       "$id": 62,
       "label": "BLADE_DOOR_21",
       "style": 71,
-      "name": "The New White Whale is ready to depart.\nGive the signal to cast off?"
+      "name": "Finish deployment preparations.\nIs that okay?"
     },
     {
       "$id": 63,

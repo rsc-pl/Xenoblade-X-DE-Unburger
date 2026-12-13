@@ -1500,7 +1500,7 @@
       "$id": 248,
       "label": "ITM_SKL_IN_CATCH_FUEL01_DL_OUTLINE",
       "style": 153,
-      "name": "Boosts fuel recovery by a certain value per\nsecond when holding an enemy with catch."
+      "name": "Increases fuel recovered per second by a set\namount while using Catch."
     },
     {
       "$id": 249,
@@ -1590,7 +1590,7 @@
       "$id": 263,
       "label": "ITM_SKL_IN_CTM_RNG01_OUTLINE",
       "style": 153,
-      "name": "Boosts ranged weapon range."
+      "name": "Increases ranged attack range by a set\ndistance."
     },
     {
       "$id": 264,
@@ -1740,7 +1740,7 @@
       "$id": 288,
       "label": "ITM_SKL_IN_REG_TIME01_OUTLINE",
       "style": 153,
-      "name": "Reduces the duration of debuffs."
+      "name": "Shortens the duration of debuffs you receive\nby a set time."
     },
     {
       "$id": 289,
@@ -1794,7 +1794,7 @@
       "$id": 297,
       "label": "ITM_SKL_IN_CRTC_P_STAGE01_OUTLINE",
       "style": 153,
-      "name": "Extends Critical Power effects granted by\nyour Arts."
+      "name": "Extends Critical Power from your Arts by a set\nnumber of seconds."
     },
     {
       "$id": 298,
@@ -1902,73 +1902,73 @@
       "$id": 315,
       "label": "ITM_SKL_IN_F_AT_BLACK01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Black Sight\nwhen melee auto-attacking."
+      "name": "Chance to inflict Black Sight on melee\nauto-attack hits."
     },
     {
       "$id": 316,
       "label": "ITM_SKL_IN_F_AT_POWDN01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Power Down\nwhen melee auto-attacking."
+      "name": "Chance to inflict Power Down on melee\nauto-attack hits."
     },
     {
       "$id": 317,
       "label": "ITM_SKL_IN_F_AT_PH_DN01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Physical Res Down\nwhen melee auto-attacking."
+      "name": "Chance to inflict Physical Res Down on melee\nauto-attack hits."
     },
     {
       "$id": 318,
       "label": "ITM_SKL_IN_F_AT_BM_DN01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Beam Res Down\nwhen melee auto-attacking."
+      "name": "Chance to inflict Beam Res Down on melee\nauto-attack hits."
     },
     {
       "$id": 319,
       "label": "ITM_SKL_IN_F_AT_ET_DN01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Ether Res Down\nwhen melee auto-attacking."
+      "name": "Chance to inflict Ether Res Down on melee\nauto-attack hits."
     },
     {
       "$id": 320,
       "label": "ITM_SKL_IN_F_AT_FR_DN01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Heat Res Down\nwhen melee auto-attacking."
+      "name": "Chance to inflict Heat Res Down on melee\nauto-attack hits."
     },
     {
       "$id": 321,
       "label": "ITM_SKL_IN_F_AT_TH_DN01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Bolt Res Down\nwhen melee auto-attacking."
+      "name": "Chance to inflict Bolt Res Down on melee\nauto-attack hits."
     },
     {
       "$id": 322,
       "label": "ITM_SKL_IN_F_AT_GR_DN01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Gravity Res Down\nwhen melee auto-attacking."
+      "name": "Chance to inflict Gravity Res Down on melee\nauto-attack hits."
     },
     {
       "$id": 323,
       "label": "ITM_SKL_IN_F_AT_FR_DOT01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Blaze\nwhen melee auto-attacking."
+      "name": "Chance to inflict Blaze on melee auto-attack\nhits."
     },
     {
       "$id": 324,
       "label": "ITM_SKL_IN_F_AT_TH_DOT01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Shock\nwhen melee auto-attacking."
+      "name": "Chance to inflict Shock on melee auto-attack\nhits."
     },
     {
       "$id": 325,
       "label": "ITM_SKL_IN_F_AT_HP_HEAL01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of recovering HP\nwhen melee auto-attacking."
+      "name": "High chance to recover HP on melee auto-attack\nhits."
     },
     {
       "$id": 326,
       "label": "ITM_SKL_IN_SLEEP_NO_WAKE01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of not waking\na sleeping enemy when attacking."
+      "name": "Chance that attack hits will not remove Sleep."
     },
     {
       "$id": 327,
@@ -2088,7 +2088,7 @@
       "$id": 346,
       "label": "ITM_SKL_IN_GEAR_ST_TIME01_OUTLINE",
       "style": 153,
-      "name": "Extends Overclock duration."
+      "name": "Extends Overclock duration by a set number of\nseconds."
     },
     {
       "$id": 347,
@@ -2106,7 +2106,7 @@
       "$id": 349,
       "label": "ITM_SKL_IN_AURA_TIME01_OUTLINE",
       "style": 153,
-      "name": "Extends aura effects."
+      "name": "Extends Aura duration by a set number of\nseconds."
     },
     {
       "$id": 350,
@@ -2118,7 +2118,7 @@
       "$id": 351,
       "label": "ITM_SKL_IN_AURA_DOLL01_OUTLINE",
       "style": 153,
-      "name": "Recovers fuel when using an aura."
+      "name": "Restores Doll fuel when using an Aura."
     },
     {
       "$id": 352,
@@ -2142,91 +2142,91 @@
       "$id": 355,
       "label": "ITM_SKL_IN_TIME_EX_TAUNT01_OUTLINE",
       "style": 153,
-      "name": "Extends Taunt effects inflicted by your Arts."
+      "name": "Extends Taunt from your Arts by a set number\nof seconds."
     },
     {
       "$id": 356,
       "label": "ITM_SKL_IN_TIME_EX_CONTROL01_OUTLINE",
       "style": 153,
-      "name": "Extends Control effects inflicted by your Arts."
+      "name": "Extends Control from your Arts by a set number\nof seconds."
     },
     {
       "$id": 357,
       "label": "ITM_SKL_IN_TIME_EX_VIRUS01_OUTLINE",
       "style": 153,
-      "name": "Extends Virus effects inflicted by your Arts."
+      "name": "Extends Virus from your Arts by a set number\nof seconds."
     },
     {
       "$id": 358,
       "label": "ITM_SKL_IN_TIME_EX_BALCK01_OUTLINE",
       "style": 153,
-      "name": "Extends Black Sight effects inflicted by your Arts."
+      "name": "Extends Black Sight from your Arts by a set\nnumber of seconds."
     },
     {
       "$id": 359,
       "label": "ITM_SKL_IN_TIME_EX_POWDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Power Down effects inflicted by your Arts."
+      "name": "Extends Power Down from your Arts by a set\nnumber of seconds."
     },
     {
       "$id": 360,
       "label": "ITM_SKL_IN_TIME_EX_SLOW01_OUTLINE",
       "style": 153,
-      "name": "Extends Arts Slow effects inflicted by your Arts."
+      "name": "Extends Arts Slow from your Arts by a set\nnumber of seconds."
     },
     {
       "$id": 361,
       "label": "ITM_SKL_IN_TIME_EX_RSTDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Debuff Res Down effects inflicted\nby your Arts."
+      "name": "Extends Debuff Res Down from your Arts by a\nset number of seconds."
     },
     {
       "$id": 362,
       "label": "ITM_SKL_IN_TIME_EX_FRDOT01_OUTLINE",
       "style": 153,
-      "name": "Extends Blaze effects inflicted by your Arts."
+      "name": "Extends Blaze from your Arts by a set number\nof seconds."
     },
     {
       "$id": 363,
       "label": "ITM_SKL_IN_TIME_EX_THDOT01_OUTLINE",
       "style": 153,
-      "name": "Extends Shock effects inflicted by your Arts."
+      "name": "Extends Shock from your Arts by a set number\nof seconds."
     },
     {
       "$id": 364,
       "label": "ITM_SKL_IN_TIME_EX_PHDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Physical Res Down effects inflicted\nby your Arts."
+      "name": "Extends Physical Res Down from your Arts by a\nset number of seconds."
     },
     {
       "$id": 365,
       "label": "ITM_SKL_IN_TIME_EX_BMDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Beam Res Down effects inflicted\nby your Arts."
+      "name": "Extends Beam Res Down from your Arts by a set\nnumber of seconds."
     },
     {
       "$id": 366,
       "label": "ITM_SKL_IN_TIME_EX_ETDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Ether Res Down effects inflicted\nby your Arts."
+      "name": "Extends Ether Res Down from your Arts by a set\nnumber of seconds."
     },
     {
       "$id": 367,
       "label": "ITM_SKL_IN_TIME_EX_FRDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Heat Res Down effects inflicted\nby your Arts."
+      "name": "Extends Heat Res Down from your Arts by a set\nnumber of seconds."
     },
     {
       "$id": 368,
       "label": "ITM_SKL_IN_TIME_EX_THDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Bolt Res Down effects inflicted\nby your Arts."
+      "name": "Extends Bolt Res Down from your Arts by a set\nnumber of seconds."
     },
     {
       "$id": 369,
       "label": "ITM_SKL_IN_TIME_EX_GRDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Gravity Res Down effects inflicted\nby your Arts."
+      "name": "Extends Gravity Res Down from your Arts by a\nset number of seconds."
     },
     {
       "$id": 370,
@@ -2292,7 +2292,7 @@
       "$id": 380,
       "label": "ITM_SKL_IN_SOUL_RT_SPEX01_OUTLINE",
       "style": 153,
-      "name": "Boosts chances of triggering the\n\"Art Special Effect\" Soul Voice by a percentage."
+      "name": "Boosts the \"Arts Special Effect\" Soul Voice's\ntrigger chance by a percentage."
     },
     {
       "$id": 381,
@@ -2322,7 +2322,7 @@
       "$id": 385,
       "label": "ITM_SKL_IN_STEALTH_EYE01_OUTLINE",
       "style": 153,
-      "name": "Reduces detection by shrinking enemy\nfield of view by a percentage."
+      "name": "Reduces enemy visual detection range by a\npercentage."
     },
     {
       "$id": 386,
@@ -2346,7 +2346,7 @@
       "$id": 389,
       "label": "ITM_SKL_IN_PARTS_DMG01_OUTLINE",
       "style": 153,
-      "name": "Boosts ranged part damage by\na percentage."
+      "name": "Boosts ranged weapon part damage by a\npercentage."
     },
     {
       "$id": 390,

@@ -24,19 +24,19 @@
       "$id": 2,
       "label": "qev013304_MSG0002",
       "style": 1,
-      "name": "...This is Larry, how is\nthe transmission quality?[ST:wait ]"
+      "name": "...Larry here. Are you receiving me clearly?[ST:wait ]"
     },
     {
       "$id": 3,
       "label": "qev013304_MSG0003",
       "style": 1,
-      "name": "According to Peter, you went to\nsave Bates, but how is it? Is\nthe little chick still alive?[ST:wait ]"
+      "name": "Peter told me you'd gone to save Bates. Well?\nIs our little chick alive and well?[ST:wait ]"
     },
     {
       "$id": 4,
       "label": "qev013304_MSG0004",
       "style": 1,
-      "name": "...Eh... he was already dead when you\narrived!? Hey, where are you right now?[ST:wait ]"
+      "name": "...Huh? He was already down when you got\nthere?! Where are you right now?[ST:wait ]"
     },
     {
       "$id": 5,
@@ -48,19 +48,19 @@
       "$id": 6,
       "label": "qev013304_MSG0006",
       "style": 1,
-      "name": "Why did Bates escape to a place like\nthat...? He must have been done in\nby the toxins filling that area...[ST:wait ]"
+      "name": "Why'd Bates run to a place like that...? The\ntoxins in that area must have got him...[ST:wait ]"
     },
     {
       "$id": 7,
       "label": "qev013304_JNK0010",
       "style": 4,
-      "name": "Refrain"
+      "name": "Stay silent"
     },
     {
       "$id": 8,
       "label": "qev013304_SEL0011",
       "style": 3,
-      "name": "Tell Larry you have no idea."
+      "name": "Don't admit that it was your fault"
     },
     {
       "$id": 9,
@@ -72,7 +72,7 @@
       "$id": 10,
       "label": "qev013304_SEL0021",
       "style": 3,
-      "name": "Admit that you sent Bates that way."
+      "name": "Admit that it was your fault"
     },
     {
       "$id": 11,
@@ -90,7 +90,7 @@
       "$id": 13,
       "label": "qev013304_MSG0009",
       "style": 1,
-      "name": "I... see... you...[ST:wait ]"
+      "name": "I see... It was you...[ST:wait ]"
     },
     {
       "$id": 14,
@@ -144,19 +144,19 @@
       "$id": 22,
       "label": "qev013304_SEL0031",
       "style": 3,
-      "name": "Agree to help no matter what."
+      "name": "Promise to save him"
     },
     {
       "$id": 23,
       "label": "qev013304_JNK0040",
       "style": 4,
-      "name": "Resist"
+      "name": "Unsure"
     },
     {
       "$id": 24,
       "label": "qev013304_SEL0041",
       "style": 3,
-      "name": "Say that you're not confident you can pull it off."
+      "name": "Hesitate, lacking confidence"
     },
     {
       "$id": 25,

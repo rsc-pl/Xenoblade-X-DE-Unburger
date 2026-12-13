@@ -18,25 +18,25 @@
       "$id": 1,
       "label": "tev000194_MSG0001",
       "style": 1,
-      "name": "Well, well. What brings you here, [ST:playername ]?[ST:wait ]"
+      "name": "Oh! [ST:playername ], you came too?[ST:wait ]"
     },
     {
       "$id": 2,
       "label": "tev000194_MSG0002",
       "style": 1,
-      "name": "Care to join us for a drink?[ST:wait ]"
+      "name": "How about it? Having a drink?[ST:wait ]"
     },
     {
       "$id": 3,
       "label": "tev000194_MSG0003",
       "style": 1,
-      "name": "Mmm? You look confused. Perhaps\nyou'd like to hazard a guess as\nto what we're doing here?[ST:wait ]"
+      "name": "Hm? You look like you haven't the faintest\nidea what we're doing here.[ST:wait ]"
     },
     {
       "$id": 4,
       "label": "tev000194_JNK0010",
       "style": 4,
-      "name": "Guess Fundraiser"
+      "name": "Political fundraiser"
     },
     {
       "$id": 5,
@@ -48,7 +48,7 @@
       "$id": 6,
       "label": "tev000194_JNK0020",
       "style": 4,
-      "name": "Guess Reunion"
+      "name": "School reunion"
     },
     {
       "$id": 7,
@@ -60,7 +60,7 @@
       "$id": 8,
       "label": "tev000194_JNK0030",
       "style": 4,
-      "name": "Guess Birthday"
+      "name": "Birthday party"
     },
     {
       "$id": 9,
@@ -90,25 +90,25 @@
       "$id": 13,
       "label": "tev000194_MSG0007",
       "style": 1,
-      "name": "Ha ha. No, my birthday's\nnot for a while yet.[ST:wait ]"
+      "name": "Hahaha! It is a little early for my sixtieth\nbirthday.[ST:wait ]"
     },
     {
       "$id": 14,
       "label": "tev000194_MSG0008",
       "style": 1,
-      "name": "I'm 57 now. If I'm able to celebrate\nlike this in another three years,\nI'll consider it a success.[ST:wait ]"
+      "name": "I am fifty-seven, though. I would be happy if\nyou celebrated like this in three years.[ST:wait ]"
     },
     {
       "$id": 15,
       "label": "tev000194_MSG0009",
       "style": 1,
-      "name": "No, today I'm dining with some prominent\nfigures from Sakuraba Industries.[ST:wait ]"
+      "name": "These are the senior figures of Sakuraba\nIndustries from our days on Earth.[ST:wait ]"
     },
     {
       "$id": 16,
       "label": "tev000194_MSG0010",
       "style": 1,
-      "name": "Although they're officially retired,\nthey remain involved in the management\nof the company's weapons business.[ST:wait ]"
+      "name": "They are no longer on the front lines, but\nstill help manage the Arms companies.[ST:wait ]"
     },
     {
       "$id": 17,
@@ -126,7 +126,7 @@
       "$id": 19,
       "label": "tev000194_MSG0013",
       "style": 1,
-      "name": "I could go on, but I don't want to\nembarrass them by reading off a list\nof their many accomplishments.[ST:wait ]"
+      "name": "He would hate it if I praised him too much,\nso I will stop there...[ST:wait ]"
     },
     {
       "$id": 20,
@@ -150,7 +150,7 @@
       "$id": 23,
       "label": "tev000194_JNK0040",
       "style": 4,
-      "name": "Shake Head"
+      "name": "No"
     },
     {
       "$id": 24,
@@ -162,7 +162,7 @@
       "$id": 25,
       "label": "tev000194_JNK0050",
       "style": 4,
-      "name": "Nod"
+      "name": "Yes"
     },
     {
       "$id": 26,
@@ -180,7 +180,7 @@
       "$id": 28,
       "label": "tev000194_MSG0018",
       "style": 1,
-      "name": "Once we secure the Central\nLife, you should be able to\nreturn to your former body.[ST:wait ]"
+      "name": "Once we secure Central Life, we should be\nable to return to our original bodies.[ST:wait ]"
     },
     {
       "$id": 29,
@@ -192,19 +192,19 @@
       "$id": 30,
       "label": "tev000194_MSG0020",
       "style": 1,
-      "name": "If not, it may be a matter\nthat requires more research.[ST:wait ]"
+      "name": "Otherwise, we will need tests and further\ninvestigation.[ST:wait ]"
     },
     {
       "$id": 31,
       "label": "tev000194_MSG0021",
       "style": 1,
-      "name": "But you have my word, [ST:playername ]...[ST:wait ]"
+      "name": "But rest assured, [ST:playername ].[ST:wait ]"
     },
     {
       "$id": 32,
       "label": "tev000194_MSG0022",
       "style": 1,
-      "name": "I will take full responsibility for\nensuring that we exhaust every possible\nmeans of recovering what you have lost.[ST:wait ]"
+      "name": "I will take responsibility for getting your\nmemories back, you.[ST:wait ]"
     },
     {
       "$id": 33,
@@ -216,7 +216,7 @@
       "$id": 34,
       "label": "tev000194_MSG0024",
       "style": 1,
-      "name": "Thankfully, we've already\nsecured the Central Life.[ST:wait ]"
+      "name": "We have secured Central Life.[ST:wait ]"
     },
     {
       "$id": 35,
@@ -228,13 +228,13 @@
       "$id": 36,
       "label": "tev000194_MSG0026",
       "style": 1,
-      "name": "But even if they are not...[ST:wait ]"
+      "name": "But even if that does not work, do not worry.[ST:wait ]"
     },
     {
       "$id": 37,
       "label": "tev000194_MSG0027",
       "style": 1,
-      "name": "I will take full responsibility for\nensuring that we exhaust every possible\nmeans of recovering what you have lost.[ST:wait ]"
+      "name": "I will take responsibility for getting your\nmemories back, you.[ST:wait ]"
     },
     {
       "$id": 38,
@@ -252,19 +252,19 @@
       "$id": 40,
       "label": "tev000194_MSG0030",
       "style": 1,
-      "name": "It's one way you can still enjoy yourself. Even\non this distant world—and in these different\nbodies— we humans still need such things.[ST:wait ]"
+      "name": "Talking together on a planet other than Earth,\nand in different bodies, could be quite an\nexperience.[ST:wait ]"
     },
     {
       "$id": 41,
       "label": "tev000194_MSG0031",
       "style": 1,
-      "name": "Well, I should be getting\nback to the party.[ST:wait ]"
+      "name": "Well, I should be heading inside.[ST:wait ]"
     },
     {
       "$id": 42,
       "label": "tev000194_MSG0032",
       "style": 1,
-      "name": "After all, it's nearly time to have some\nof Isobe-san's famous handmade soba![ST:wait ]"
+      "name": "It should be about time to enjoy Isobe-san's\nhandmade soba.[ST:wait ]"
     }
   ]
 }

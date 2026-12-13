@@ -60,7 +60,7 @@
       "$id": 8,
       "label": "Te_CmnErr_ItemBoxFull",
       "style": 72,
-      "name": "[ST:col p1=red ]Your inventory is full."
+      "name": "[ST:col p1=red ]The Item Box is full."
     },
     {
       "$id": 9,
@@ -90,7 +90,7 @@
       "$id": 13,
       "label": "Te_CmnErr_EquNot_LvShortage",
       "style": 72,
-      "name": "[ST:col p1=red ]Insufficient level."
+      "name": "[ST:col p1=red ]Inner Level is too low."
     },
     {
       "$id": 14,
@@ -216,37 +216,37 @@
       "$id": 34,
       "label": "Te_EN_SITUATION_MES_M12_011",
       "style": 72,
-      "name": "Lao's chaotic memory has\ndriven him into a manic fit."
+      "name": "Lao is disoriented by his muddled memories."
     },
     {
       "$id": 35,
       "label": "Te_Err_Ready_BHterminal",
       "style": 72,
-      "name": "[ST:col p1=red ]Cannot be used during online missions."
+      "name": "[ST:col p1=red ]Unavailable during a mission."
     },
     {
       "$id": 36,
       "label": "Te_Err_Ready_SQDterminal",
       "style": 72,
-      "name": "[ST:col p1=red ]Cannot be used during online missions."
+      "name": "[ST:col p1=red ]Unavailable during a mission."
     },
     {
       "$id": 37,
       "label": "Te_Err_MultiBHCustom",
       "style": 72,
-      "name": "[ST:col p1=red ]Cannot be used during online missions."
+      "name": "[ST:col p1=red ]Unavailable during a mission."
     },
     {
       "$id": 38,
       "label": "Te_Err_NotReady_NLAdoor",
       "style": 72,
-      "name": "[ST:col p1=red ]Exiting to the BLADE Area is prohibited\nonce an online mission has been accepted."
+      "name": "[ST:col p1=red ]Cannot travel to the BLADE Area during a mission."
     },
     {
       "$id": 39,
       "label": "Te_Err_Ready_NLAdoor",
       "style": 72,
-      "name": "[ST:col p1=red ]Exiting to the BLADE Area is prohibited\nonce an online mission has been accepted."
+      "name": "[ST:col p1=red ]Cannot travel to the BLADE Area during a mission."
     },
     {
       "$id": 40,
@@ -372,7 +372,7 @@
       "$id": 60,
       "label": "Te_SQ_telop_001_002",
       "style": 72,
-      "name": "A milesauro looks to be rampaging!"
+      "name": "The milesauro seems confused!"
     },
     {
       "$id": 61,
@@ -1224,19 +1224,19 @@
       "$id": 202,
       "label": "Te_MultiTelop_partyleave",
       "style": 72,
-      "name": "Mission abandoned."
+      "name": "Left the mission."
     },
     {
       "$id": 203,
       "label": "Te_MultiTelop_HostMove",
       "style": 72,
-      "name": "The host has changed."
+      "name": "Host control has been transferred."
     },
     {
       "$id": 204,
       "label": "Te_MultiTelop_Lefted",
       "style": 72,
-      "name": "A communication error has occurred.\nThe mission has been abandoned."
+      "name": "Left the mission due to a communication error."
     },
     {
       "$id": 205,
@@ -1248,13 +1248,13 @@
       "$id": 206,
       "label": "Te_MultiTelop_TimeUp",
       "style": 72,
-      "name": "The time limit has been exceeded.\nReturning to base."
+      "name": "Time limit exceeded. Withdrawing from the mission."
     },
     {
       "$id": 207,
       "label": "Te_MultiTelop_Failure",
       "style": 72,
-      "name": "You cannot respawn any more.\nAbandoning mission."
+      "name": "No revives remaining. Withdrawing from the\nmission."
     },
     {
       "$id": 208,
@@ -1554,7 +1554,7 @@
       "$id": 257,
       "label": "Te_EN_SITUATION_MES_SP05_001",
       "style": 72,
-      "name": "The pain from its weak fin\nhas enraged Shuravas."
+      "name": "Pain in its reverse scale has enraged Shuravas."
     },
     {
       "$id": 258,
@@ -1578,13 +1578,13 @@
       "$id": 261,
       "label": "Te_SQ_tasktelop_032_001",
       "style": 72,
-      "name": "Enemy with the required materials detected."
+      "name": "Enemy carrying research materials detected."
     },
     {
       "$id": 262,
       "label": "Te_SQ_tasktelop_032_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 263,
@@ -1596,7 +1596,7 @@
       "$id": 264,
       "label": "Te_SQ_tasktelop_040_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 265,
@@ -1608,7 +1608,7 @@
       "$id": 266,
       "label": "Te_SQ_tasktelop_045_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 267,
@@ -1620,43 +1620,43 @@
       "$id": 268,
       "label": "Te_SQ_tasktelop_052_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 269,
       "label": "Te_SQ_tasktelop_054_001",
       "style": 72,
-      "name": "Enemy with the required materials detected."
+      "name": "Enemy carrying research materials detected."
     },
     {
       "$id": 270,
       "label": "Te_SQ_tasktelop_054_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 271,
       "label": "Te_SQ_tasktelop_074_001",
       "style": 72,
-      "name": "Enemy with the required materials detected."
+      "name": "Enemy carrying research materials detected."
     },
     {
       "$id": 272,
       "label": "Te_SQ_tasktelop_074_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 273,
       "label": "Te_SQ_tasktelop_080_001",
       "style": 72,
-      "name": "Enemy with the required materials detected."
+      "name": "Enemy carrying research materials detected."
     },
     {
       "$id": 274,
       "label": "Te_SQ_tasktelop_080_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 275,
@@ -1668,7 +1668,7 @@
       "$id": 276,
       "label": "Te_SQ_tasktelop_087_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 277,
@@ -1680,7 +1680,7 @@
       "$id": 278,
       "label": "Te_SQ_tasktelop_091_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 279,
@@ -1692,31 +1692,31 @@
       "$id": 280,
       "label": "Te_SQ_tasktelop_093_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 281,
       "label": "Te_SQ_tasktelop_101_001",
       "style": 72,
-      "name": "Enemy with the required materials detected."
+      "name": "Enemy carrying research materials detected."
     },
     {
       "$id": 282,
       "label": "Te_SQ_tasktelop_101_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 283,
       "label": "Te_SQ_tasktelop_102_001",
       "style": 72,
-      "name": "Enemy with the required materials detected."
+      "name": "Enemy carrying research materials detected."
     },
     {
       "$id": 284,
       "label": "Te_SQ_tasktelop_102_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 285,
@@ -1728,7 +1728,7 @@
       "$id": 286,
       "label": "Te_SQ_tasktelop_114_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 287,
@@ -1740,7 +1740,7 @@
       "$id": 288,
       "label": "Te_SQ_tasktelop_120_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 289,
@@ -1752,7 +1752,7 @@
       "$id": 290,
       "label": "Te_SQ_tasktelop_122_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 291,
@@ -1764,7 +1764,7 @@
       "$id": 292,
       "label": "Te_SQ_tasktelop_128_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 293,
@@ -1776,7 +1776,7 @@
       "$id": 294,
       "label": "Te_SQ_tasktelop_129_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 295,
@@ -1788,7 +1788,7 @@
       "$id": 296,
       "label": "Te_SQ_tasktelop_131_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 297,
@@ -1800,7 +1800,7 @@
       "$id": 298,
       "label": "Te_SQ_tasktelop_133_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 299,
@@ -1812,7 +1812,7 @@
       "$id": 300,
       "label": "Te_SQ_tasktelop_135_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 301,
@@ -1866,25 +1866,25 @@
       "$id": 309,
       "label": "Te_SQ_tasktelop_160_001",
       "style": 72,
-      "name": "Enemy with the required materials detected."
+      "name": "Enemy carrying research materials detected."
     },
     {
       "$id": 310,
       "label": "Te_SQ_tasktelop_160_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 311,
       "label": "Te_SQ_tasktelop_167_001",
       "style": 72,
-      "name": "Enemy with the required materials detected."
+      "name": "Enemy carrying research materials detected."
     },
     {
       "$id": 312,
       "label": "Te_SQ_tasktelop_167_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 313,
@@ -1896,7 +1896,7 @@
       "$id": 314,
       "label": "Te_SQ_tasktelop_169_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 315,
@@ -1908,19 +1908,19 @@
       "$id": 316,
       "label": "Te_SQ_tasktelop_175_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 317,
       "label": "Te_SQ_tasktelop_179_001",
       "style": 72,
-      "name": "Enemy with the required materials detected."
+      "name": "Enemy carrying research materials detected."
     },
     {
       "$id": 318,
       "label": "Te_SQ_tasktelop_179_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 319,
@@ -1932,7 +1932,7 @@
       "$id": 320,
       "label": "Te_SQ_tasktelop_181_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 321,
@@ -1944,7 +1944,7 @@
       "$id": 322,
       "label": "Te_SQ_tasktelop_182_002",
       "style": 72,
-      "name": "A hidden online mission has been unlocked."
+      "name": "A hidden multiplayer mission has appeared."
     },
     {
       "$id": 323,
@@ -2340,13 +2340,13 @@
       "$id": 388,
       "label": "Te_MultiQuestOrder_join_levelerr",
       "style": 72,
-      "name": "[ST:col p1=red ]Level requirement not met.\nThis quest cannot be accepted."
+      "name": "[ST:col p1=red ]Level requirement not met. Cannot join this Quest."
     },
     {
       "$id": 389,
       "label": "Te_MultiQuestOrder_use_short",
       "style": 72,
-      "name": "[ST:col p1=red ]Insufficient material tickets."
+      "name": "[ST:col p1=red ]Not enough Reward Tickets."
     },
     {
       "$id": 390,
@@ -2442,7 +2442,7 @@
       "$id": 405,
       "label": "Te_CmnErr_MenberChangeNoLeader",
       "style": 72,
-      "name": "Select a character to control."
+      "name": "Please assign a leader."
     },
     {
       "$id": 406,
@@ -2454,7 +2454,7 @@
       "$id": 407,
       "label": "Te_CmnErr_MenberChangeRentalLeaderIn",
       "style": 72,
-      "name": "[ST:col p1=red ]You cannot directly control recruited BLADEs."
+      "name": "[ST:col p1=red ]A hired BLADE cannot be made the leader."
     },
     {
       "$id": 408,
@@ -2556,7 +2556,7 @@
       "$id": 424,
       "label": "Te_CellUpdate_Clear",
       "style": 72,
-      "name": "Segment recon complete."
+      "name": "Segment Topic resolved."
     },
     {
       "$id": 425,
@@ -2604,7 +2604,7 @@
       "$id": 432,
       "label": "Te_CmnErr_AvataMake_Load_Mismatch",
       "style": 72,
-      "name": "[ST:col p1=red ]Cannot load due to gender-specific elements."
+      "name": "[ST:col p1=red ]Cannot load: recorded sex differs from the current\nsex."
     },
     {
       "$id": 433,
@@ -2628,7 +2628,7 @@
       "$id": 436,
       "label": "Te_CmnTelop_DollInsurance",
       "style": 72,
-      "name": "Your insurance has replaced your lost Doll."
+      "name": "Insurance has been applied to the destroyed Doll.\nIt is usable again."
     },
     {
       "$id": 437,
@@ -2658,13 +2658,13 @@
       "$id": 441,
       "label": "Te_CmnTelop_AddCMPoint",
       "style": 72,
-      "name": "Use items designed by a particular AM in battle\nto earn R&D points for that AM and help it grow."
+      "name": "Using items developed by manufacturers in battle\nearns Company Points."
     },
     {
       "$id": 442,
       "label": "Te_CmnTelop_AddPTMember",
       "style": 72,
-      "name": "A new character can now join your party."
+      "name": "A new character has joined the party."
     },
     {
       "$id": 443,
@@ -2760,13 +2760,13 @@
       "$id": 458,
       "label": "Te_Err_PartyBreak",
       "style": 72,
-      "name": "A communication error has occurred.\nThe mission has been abandoned."
+      "name": "Left the mission due to a communication error."
     },
     {
       "$id": 459,
       "label": "Te_Err_PartyLeave",
       "style": 72,
-      "name": "A communication error has occurred.\nThe mission has been abandoned."
+      "name": "Left the mission due to a communication error."
     },
     {
       "$id": 460,
@@ -2940,13 +2940,13 @@
       "$id": 488,
       "label": "Te_ScoutCounter_delete",
       "style": 72,
-      "name": "Registered avatar removed."
+      "name": "Registration deleted."
     },
     {
       "$id": 489,
       "label": "Te_ScoutCounter_err02",
       "style": 72,
-      "name": "[ST:col p1=red ]Nothing to display."
+      "name": "[ST:col p1=red ]No registration found."
     },
     {
       "$id": 490,
@@ -2976,7 +2976,7 @@
       "$id": 494,
       "label": "Te_ScoutCounter_err03",
       "style": 72,
-      "name": "[ST:col p1=red ]You can only scout up to three BLADEs\nat once. Try releasing an active scout."
+      "name": "[ST:col p1=red ]You can Scout up to three BLADEs at once. Return a\nhired BLADE first."
     },
     {
       "$id": 495,
@@ -3144,7 +3144,7 @@
       "$id": 522,
       "label": "Te_PopUp_Error03",
       "style": 72,
-      "name": "[ST:col p1=red ]Connection to Nintendo Switch Online\nhas been lost. Switching to offline mode."
+      "name": "[ST:col p1=red ]Logged out of Nintendo Switch Online. Switching to\nOffline Mode."
     },
     {
       "$id": 523,
@@ -3174,7 +3174,7 @@
       "$id": 527,
       "label": "Te_PopUp_Error01",
       "style": 72,
-      "name": "[ST:col p1=red ]The selected character cannot equip\nthat category of weapon."
+      "name": "[ST:col p1=red ]This character cannot equip this category of\nitems."
     },
     {
       "$id": 528,
@@ -3192,13 +3192,13 @@
       "$id": 530,
       "label": "Te_Telop_Center04",
       "style": 72,
-      "name": "[ST:col p1=red ]You have not scouted any BLADEs."
+      "name": "[ST:col p1=red ]No BLADEs currently hired."
     },
     {
       "$id": 531,
       "label": "Te_Telop_Center05",
       "style": 72,
-      "name": "The BLADE has been released. (You have been\nreimbursed based on remaining scout time.)"
+      "name": "BLADE returned. (Refund based on remaining hire\ntime.)"
     },
     {
       "$id": 532,
@@ -3240,7 +3240,7 @@
       "$id": 538,
       "label": "Te_Telop_Center11",
       "style": 72,
-      "name": "Your Doll has been replaced by your insurance."
+      "name": "The destroyed Doll has been repaired."
     },
     {
       "$id": 539,
@@ -3282,7 +3282,7 @@
       "$id": 545,
       "label": "Te_PopUp_Error08",
       "style": 72,
-      "name": "[ST:col p1=red ]You cannot select this character."
+      "name": "[ST:col p1=red ]This character cannot be swapped."
     },
     {
       "$id": 546,
@@ -3348,7 +3348,7 @@
       "$id": 556,
       "label": "Te_Telop_Center22",
       "style": 72,
-      "name": "The purchased item has been sent to\nyour inventory."
+      "name": "Purchased and sent to the Item Box. (Check the\nItem List.)"
     },
     {
       "$id": 557,
@@ -3360,7 +3360,7 @@
       "$id": 558,
       "label": "Te_Telop_Center24",
       "style": 72,
-      "name": "Doll sold.\n(Equipped augments have been kept.)"
+      "name": "Doll sold. (Attached Augments have been removed.)"
     },
     {
       "$id": 559,
@@ -3450,7 +3450,7 @@
       "$id": 573,
       "label": "Te_Telop_Center36",
       "style": 72,
-      "name": "Recon for nearby segments has been unlocked."
+      "name": "Nearby Segment Topics unlocked."
     },
     {
       "$id": 574,
@@ -3654,37 +3654,37 @@
       "$id": 607,
       "label": "Te_enemy_boss_01_01",
       "style": 72,
-      "name": "The shackle has sealed away\na tiny portion of Void's power."
+      "name": "One Wedge has weakened Void slightly."
     },
     {
       "$id": 608,
       "label": "Te_enemy_boss_01_02",
       "style": 72,
-      "name": "The two shackles have sealed away\na small fraction of Void's power."
+      "name": "Two Wedges have weakened Void a little."
     },
     {
       "$id": 609,
       "label": "Te_enemy_boss_01_03",
       "style": 72,
-      "name": "The three shackles have sealed away\nsome of Void's power."
+      "name": "Three Wedges have weakened Void."
     },
     {
       "$id": 610,
       "label": "Te_enemy_boss_01_04",
       "style": 72,
-      "name": "The four shackles have sealed away\nmuch of Void's power."
+      "name": "Four Wedges have greatly weakened Void."
     },
     {
       "$id": 611,
       "label": "Te_enemy_boss_01_05",
       "style": 72,
-      "name": "The five shackles have sealed away\na great deal of Void's power."
+      "name": "Five Wedges have significantly weakened Void."
     },
     {
       "$id": 612,
       "label": "Te_enemy_boss_01_06",
       "style": 72,
-      "name": "The six shackles have sealed away\nmost of Void's power."
+      "name": "Six Wedges have weakened Void to an extreme\ndegree."
     },
     {
       "$id": 613,
@@ -3714,7 +3714,7 @@
       "$id": 617,
       "label": "Te_Telop_Center54",
       "style": 72,
-      "name": "Point Attack time limit has been changed."
+      "name": "Trial time changed."
     },
     {
       "$id": 618,
@@ -3732,7 +3732,7 @@
       "$id": 620,
       "label": "Te_PopUp_Error23",
       "style": 72,
-      "name": "[ST:col p1=red ]You cannot sell a damaged Doll."
+      "name": "[ST:col p1=red ]This Doll has been destroyed and cannot be sold."
     },
     {
       "$id": 621,
@@ -3768,7 +3768,7 @@
       "$id": 626,
       "label": "Te_PopUp_Error24",
       "style": 72,
-      "name": "[ST:col p1=red ]A player has disconnected."
+      "name": "[ST:col p1=red ]A participating player left the mission."
     },
     {
       "$id": 627,
@@ -3792,13 +3792,13 @@
       "$id": 630,
       "label": "Te_PopUp_Error26",
       "style": 72,
-      "name": "[ST:col p1=red ]The player that accepted the mission has\ndisconnected. The mission has been abandoned."
+      "name": "[ST:col p1=red ]Left the mission because the player who accepted\nit left."
     },
     {
       "$id": 631,
       "label": "Te_PopUp_Error27",
       "style": 72,
-      "name": "[ST:col p1=red ]The player that accepted the mission has \nwithdrawn. The mission has been abandoned."
+      "name": "[ST:col p1=red ]Left the mission because the player who accepted\nit retired."
     },
     {
       "$id": 632,
@@ -3828,7 +3828,7 @@
       "$id": 636,
       "label": "Te_Telop_Center64",
       "style": 72,
-      "name": "[ST:col p1=red ]A communication error has occurred.\nThe mission has been abandoned."
+      "name": "[ST:col p1=red ]Left the mission due to a communication error."
     },
     {
       "$id": 637,
@@ -3846,7 +3846,7 @@
       "$id": 639,
       "label": "Te_Telop_Center65",
       "style": 72,
-      "name": "Your Doll has been replaced free of charge,\nthanks to a successful Soul Challenge."
+      "name": "The destroyed Doll was repaired free of charge.\n(Successful Soul Challenge bonus.)"
     },
     {
       "$id": 640,
@@ -3864,7 +3864,7 @@
       "$id": 642,
       "label": "Te_Telop_Center67",
       "style": 72,
-      "name": "You have equipped a weapon of a different\ncategory. Please confirm your Arts selection."
+      "name": "Equipped weapon category changed. Check Arts\nSetup."
     },
     {
       "$id": 643,
@@ -3924,13 +3924,13 @@
       "$id": 652,
       "label": "Te_Telop_Center76",
       "style": 72,
-      "name": "Your Doll has been replaced free of charge,\nowing to the ongoing emergency mission."
+      "name": "The destroyed Doll was repaired for free. (Special\ntreatment during an emergency mission.)"
     },
     {
       "$id": 653,
       "label": "Te_Telop_Center77",
       "style": 72,
-      "name": "Your Doll has been replaced free of charge,\nowing to your ongoing test flight."
+      "name": "The destroyed Doll was repaired for free. (Special\ntreatment during a test flight.)"
     },
     {
       "$id": 654,
@@ -4002,7 +4002,7 @@
       "$id": 665,
       "label": "Te_Telop_Center87",
       "style": 72,
-      "name": "The Soul Voice has been changed."
+      "name": "Voice type changed."
     },
     {
       "$id": 666,
@@ -4104,7 +4104,7 @@
       "$id": 682,
       "label": "Te_PopUp_Error45",
       "style": 72,
-      "name": "[ST:col p1=red ]Could not connect to server.\nClaimed RP could not be uploaded."
+      "name": "[ST:col p1=red ]Could not send RP Damage from this battle to the\nserver due to a communication failure."
     },
     {
       "$id": 683,

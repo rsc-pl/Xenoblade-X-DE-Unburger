@@ -30,13 +30,13 @@
       "$id": 3,
       "label": "tev001401_MSG0003",
       "style": 1,
-      "name": "Not that you're extra-special or anything—it's\njust one of my duties as a senior officer. Anyway,\nfeel free to bring me along if you want.[ST:wait ]"
+      "name": "I-it's not like I'm doing this\nfor you, okay? I'm just looking\nout for you as your senior![ST:wait ]"
     },
     {
       "$id": 4,
       "label": "tev001401_JNK0010",
       "style": 4,
-      "name": "Agree"
+      "name": "Take her along"
     },
     {
       "$id": 5,
@@ -48,7 +48,7 @@
       "$id": 6,
       "label": "tev001401_JNK0020",
       "style": 4,
-      "name": "Refuse"
+      "name": "Don't take her"
     },
     {
       "$id": 7,
@@ -60,37 +60,37 @@
       "$id": 8,
       "label": "tev001401_MSG0004",
       "style": 1,
-      "name": "Roger that. Leave the hard parts to me.[ST:wait ]"
+      "name": "Okay! Leave it all to me![ST:wait ]"
     },
     {
       "$id": 9,
       "label": "tev001401_MSG0005",
       "style": 1,
-      "name": "Hey if you're sure you can handle\nit, then great. But if you ever\nrun into trouble, come find me.[ST:wait ]"
+      "name": "I see. Well, if you ever need\nanything, just let me know![ST:wait ]"
     },
     {
       "$id": 10,
       "label": "tev001401_MSG0006",
       "style": 1,
-      "name": "Wait, so your next mission is in\nNightglow Forest? Then you'll want\nto leave through the west gate.[ST:wait ]"
+      "name": "Your next mission is in Nightglow\nForest? Then head out through the\nWest Gate.[ST:wait ]"
     },
     {
       "$id": 11,
       "label": "tev001401_MSG0007",
       "style": 1,
-      "name": "You know, I'm between missions\nright now. Why don't I come\nalong and show you the way?[ST:wait ]"
+      "name": "Oh, that's right. I don't have\nany missions right now, so take\nme along![ST:wait ]"
     },
     {
       "$id": 12,
       "label": "tev001401_MSG0008",
       "style": 1,
-      "name": "I've eradicated more than a few\nNightglow Forest indigens. I\ncould be a big help to you.[ST:wait ]"
+      "name": "I've fought the creatures around\nthere plenty of times. I reckon I\ncan help.[ST:wait ]"
     },
     {
       "$id": 13,
       "label": "tev001401_JNK0030",
       "style": 4,
-      "name": "Agree"
+      "name": "Take her along"
     },
     {
       "$id": 14,
@@ -102,7 +102,7 @@
       "$id": 15,
       "label": "tev001401_JNK0040",
       "style": 4,
-      "name": "Refuse"
+      "name": "Don't take her"
     },
     {
       "$id": 16,
@@ -120,7 +120,7 @@
       "$id": 18,
       "label": "tev001401_MSG0010",
       "style": 1,
-      "name": "You sure? Well, if you need more\nbackup, just come find me. Roger that?[ST:wait ]"
+      "name": "I see. Well, let me know anytime\nyou're short on hands.[ST:wait ]"
     },
     {
       "$id": 19,
@@ -132,13 +132,13 @@
       "$id": 20,
       "label": "tev001401_MSG0016",
       "style": 1,
-      "name": "Er, sorry if you were counting on me.\nTry me again next time, all right?[ST:wait ]"
+      "name": "Sorry. Ask me again sometime, okay?[ST:wait ]"
     },
     {
       "$id": 21,
       "label": "tev001401_MSG0021",
       "style": 1,
-      "name": "Don't worry—I'm not going\nto freak out on you again.[ST:wait ]"
+      "name": "Do not worry. I will not lose my head again.[ST:wait ]"
     },
     {
       "$id": 22,
@@ -150,13 +150,13 @@
       "$id": 23,
       "label": "tev001401_MSG0023",
       "style": 1,
-      "name": "And with that out of the way,\nlet's get moving! I've got your\nback, no matter the mission.[ST:wait ]"
+      "name": "Come on, let's go. Whatever the\nmission, you can count on me![ST:wait ]"
     },
     {
       "$id": 24,
       "label": "tev001401_JNK0050",
       "style": 4,
-      "name": "Agree"
+      "name": "Take her along"
     },
     {
       "$id": 25,
@@ -168,7 +168,7 @@
       "$id": 26,
       "label": "tev001401_JNK0060",
       "style": 4,
-      "name": "Refuse"
+      "name": "Don't take her"
     },
     {
       "$id": 27,
@@ -180,19 +180,19 @@
       "$id": 28,
       "label": "tev001401_MSG0024",
       "style": 1,
-      "name": "Right on. Let's team up and\ntake these bastards down.[ST:wait ]"
+      "name": "All right! Let's work together![ST:wait ]"
     },
     {
       "$id": 29,
       "label": "tev001401_MSG0025",
       "style": 1,
-      "name": "You sure? Well, if you need more\nbackup, come find me. Roger that?[ST:wait ]"
+      "name": "I see. Well, let me know anytime\nyou're short on hands.[ST:wait ]"
     },
     {
       "$id": 30,
       "label": "tev001401_MSG0030",
       "style": 1,
-      "name": "We have to find the Central Life soon\nand bring Marcus back to life.[ST:wait ]"
+      "name": "We've got to find Central Life\nand bring Marcus back to life.[ST:wait ]"
     },
     {
       "$id": 31,
@@ -204,7 +204,7 @@
       "$id": 32,
       "label": "tev001401_JNK0070",
       "style": 4,
-      "name": "Agree"
+      "name": "Take her along"
     },
     {
       "$id": 33,
@@ -216,7 +216,7 @@
       "$id": 34,
       "label": "tev001401_JNK0080",
       "style": 4,
-      "name": "Refuse"
+      "name": "Don't take her"
     },
     {
       "$id": 35,
@@ -228,31 +228,31 @@
       "$id": 36,
       "label": "tev001401_MSG0032",
       "style": 1,
-      "name": "Roger that. Leave the hard parts to me.[ST:wait ]"
+      "name": "Okay! Leave it all to me![ST:wait ]"
     },
     {
       "$id": 37,
       "label": "tev001401_MSG0033",
       "style": 1,
-      "name": "You sure? Well, if you need more\nbackup, come find me. Roger that?[ST:wait ]"
+      "name": "I see. Well, let me know anytime\nyou're short on hands.[ST:wait ]"
     },
     {
       "$id": 38,
       "label": "tev001401_MSG0038",
       "style": 1,
-      "name": "Looks like it'll be a while before Lao's\nBlue Blood is in working order again.[ST:wait ]"
+      "name": "Sounds like it'll be a while\nbefore Lao's B.B. is repaired.[ST:wait ]"
     },
     {
       "$id": 39,
       "label": "tev001401_MSG0039",
       "style": 1,
-      "name": "And if he ain't moving, that's just\nmore work we'll have to do in his\nstead. Speaking of, you need any help?[ST:wait ]"
+      "name": "We've got to work hard enough for\nhim while he can't move![ST:wait ]"
     },
     {
       "$id": 40,
       "label": "tev001401_JNK0090",
       "style": 4,
-      "name": "Agree"
+      "name": "Take her along"
     },
     {
       "$id": 41,
@@ -264,7 +264,7 @@
       "$id": 42,
       "label": "tev001401_JNK0100",
       "style": 4,
-      "name": "Refuse"
+      "name": "Don't take her"
     },
     {
       "$id": 43,
@@ -282,25 +282,25 @@
       "$id": 45,
       "label": "tev001401_MSG0041",
       "style": 1,
-      "name": "You sure? Well, if you need more\nbackup, come find me. Roger that?[ST:wait ]"
+      "name": "I see. Well, let me know anytime\nyou're short on hands.[ST:wait ]"
     },
     {
       "$id": 46,
       "label": "tev001401_MSG0046",
       "style": 1,
-      "name": "Hey, wait. You have to take me with you on\nthis one. I won't be satisfied until I can\nlook Lao in the eyes and ask him a question.[ST:wait ]"
+      "name": "Hey... take me with you.[ST:wait ]"
     },
     {
       "$id": 47,
       "label": "tev001401_MSG0047",
       "style": 1,
-      "name": "And if he gives the wrong answer, I won't\nbe satisfied until I can pummel him with\nmy own two fists! So take me along![ST:wait ]"
+      "name": "I need to hear Lao's side of it in\nperson... And if that doesn't work, I\nwon't be satisfied until I've punched him![ST:wait ]"
     },
     {
       "$id": 48,
       "label": "tev001401_JNK0110",
       "style": 4,
-      "name": "Agree"
+      "name": "Take her along"
     },
     {
       "$id": 49,
@@ -312,7 +312,7 @@
       "$id": 50,
       "label": "tev001401_JNK0120",
       "style": 4,
-      "name": "Refuse"
+      "name": "Don't take her"
     },
     {
       "$id": 51,
@@ -324,37 +324,37 @@
       "$id": 52,
       "label": "tev001401_MSG0048",
       "style": 1,
-      "name": "Thanks. If he really did betray\nus, then we're gonna make him\nanswer for what he did.[ST:wait ]"
+      "name": "Thanks. If he really did betray\nus... I'll make sure he answers\nfor it, as one of his comrades![ST:wait ]"
     },
     {
       "$id": 53,
       "label": "tev001401_MSG0049",
       "style": 1,
-      "name": "But the pummeling! I was\ngonna pummel him so hard![ST:wait ]"
+      "name": "All right... Then I'll leave that\nto you. I'm counting on you.[ST:wait ]"
     },
     {
       "$id": 54,
       "label": "tev001401_MSG0054",
       "style": 1,
-      "name": "We have to secure the Central\nLife and give everyone here some\nsemblance of a normal life.[ST:wait ]"
+      "name": "Once we've secured Central Life\nand everyone can live normally\nagain...[ST:wait ]"
     },
     {
       "$id": 55,
       "label": "tev001401_MSG0055",
       "style": 1,
-      "name": "We'll do it for my little brother and\neveryone else we left behind on Earth.[ST:wait ]"
+      "name": "My younger brother, whom I left\nbehind on Earth, would be happy\nfor us too, wouldn't he?[ST:wait ]"
     },
     {
       "$id": 56,
       "label": "tev001401_MSG0056",
       "style": 1,
-      "name": "Right, [ST:playername ]? Let's do this!\nYou and me, baby![ST:wait ]"
+      "name": "Come on, let's go, [ST:playername ]![ST:wait ]"
     },
     {
       "$id": 57,
       "label": "tev001401_JNK0130",
       "style": 4,
-      "name": "Agree"
+      "name": "Take her along"
     },
     {
       "$id": 58,
@@ -366,7 +366,7 @@
       "$id": 59,
       "label": "tev001401_JNK0140",
       "style": 4,
-      "name": "Refuse"
+      "name": "Don't take her"
     },
     {
       "$id": 60,
@@ -378,13 +378,13 @@
       "$id": 61,
       "label": "tev001401_MSG0057",
       "style": 1,
-      "name": "Right on. Let's team up and\ntake these bastards down.[ST:wait ]"
+      "name": "All right! Let's do this together![ST:wait ]"
     },
     {
       "$id": 62,
       "label": "tev001401_MSG0058",
       "style": 1,
-      "name": "All right. If you change your\nmind, let me know ASAP.[ST:wait ]"
+      "name": "I get it. Well, if you change\nyour mind, let me know anytime.[ST:wait ]"
     },
     {
       "$id": 63,
@@ -396,19 +396,19 @@
       "$id": 64,
       "label": "tev001401_MSG0064",
       "style": 1,
-      "name": "Our work in the Interceptor\nwill never be done![ST:wait ]"
+      "name": "The work of us Interceptors will\nnever be done![ST:wait ]"
     },
     {
       "$id": 65,
       "label": "tev001401_MSG0065",
       "style": 1,
-      "name": "What say we get out there right\nnow and do some damage? You know,\nfor the security of NLA?[ST:wait ]"
+      "name": "If you need help, take me along!\nLet's go fight to keep NLA safe\ntoday![ST:wait ]"
     },
     {
       "$id": 66,
       "label": "tev001401_JNK0150",
       "style": 4,
-      "name": "Agree"
+      "name": "Take her along"
     },
     {
       "$id": 67,
@@ -420,7 +420,7 @@
       "$id": 68,
       "label": "tev001401_JNK0160",
       "style": 4,
-      "name": "Refuse"
+      "name": "Don't take her"
     },
     {
       "$id": 69,
@@ -438,7 +438,7 @@
       "$id": 71,
       "label": "tev001401_MSG0067",
       "style": 1,
-      "name": "You sure? Well, if you need more\nbackup, come find me. Understand?[ST:wait ]"
+      "name": "I see. Well, let me know anytime\nyou're short on hands.[ST:wait ]"
     },
     {
       "$id": 72,
@@ -450,7 +450,7 @@
       "$id": 73,
       "label": "tev001401_MSG0069",
       "style": 1,
-      "name": "Afraid I can't right now—I've got\na mission that just won't quit. But\nhit me up next time, all right?[ST:wait ]"
+      "name": "Sorry, but I've got a mission I\njust can't leave. Ask me next\ntime, okay?[ST:wait ]"
     }
   ]
 }

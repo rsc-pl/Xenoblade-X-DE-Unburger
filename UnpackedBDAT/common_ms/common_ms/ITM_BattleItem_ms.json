@@ -192,13 +192,13 @@
       "$id": 30,
       "label": "ITEM_BTL_0004_Caption",
       "style": 108,
-      "name": "Restores HP to maximum.\nAffects all party members, but not Dolls."
+      "name": "Fully restores HP for all Inners in the\nparty."
     },
     {
       "$id": 31,
       "label": "ITEM_BTL_0005_Caption",
       "style": 108,
-      "name": "Raises Tension by 1000.\nAffects all party members."
+      "name": "Raises TP by 1,000 for all Inners in the\nparty."
     },
     {
       "$id": 32,
@@ -210,7 +210,7 @@
       "$id": 33,
       "label": "ITEM_BTL_0007_Caption",
       "style": 108,
-      "name": "Raises Tension by 3000.\nAffects all party members."
+      "name": "Raises TP by 3,000 for all Inners in the\nparty."
     },
     {
       "$id": 34,
@@ -324,7 +324,7 @@
       "$id": 52,
       "label": "ITEM_COM_0006_Caption",
       "style": 108,
-      "name": "Salvages a single Doll after its insurance\nhas expired. Use it at the Doll Garage."
+      "name": "Recovers and repairs one uninsured Doll.\nUse in the Doll Garage."
     }
   ]
 }

@@ -1308,19 +1308,19 @@
       "$id": 216,
       "label": "ITM_SKL_DL_FUEL_STAND_UP01_OUTLINE",
       "style": 153,
-      "name": "Boosts fuel recovered every 10 seconds\nwhen your Doll is parked."
+      "name": "Boosts fuel recovered every 10 seconds by a\nset amount while the Doll is parked."
     },
     {
       "$id": 217,
       "label": "ITM_SKL_DL_FUEL_CATCH_UP01_OUTLINE",
       "style": 153,
-      "name": "Boosts fuel recovered every second when\nyour Doll is holding an enemy with catch."
+      "name": "Boosts fuel recovered per second by a set\namount while using Catch in a Doll."
     },
     {
       "$id": 218,
       "label": "ITM_SKL_DL_FUEL_GEAR_UP01_OUTLINE",
       "style": 153,
-      "name": "Recovers fuel when activating Overclock."
+      "name": "Restores a set amount of fuel upon Overclock\nactivation."
     },
     {
       "$id": 219,
@@ -1362,7 +1362,7 @@
       "$id": 225,
       "label": "ITM_SKL_DL_CTM_RNG01_OUTLINE",
       "style": 153,
-      "name": "Boosts Doll ranged weapon range."
+      "name": "Increases Doll ranged weapon range by a set\ndistance."
     },
     {
       "$id": 226,
@@ -1512,7 +1512,7 @@
       "$id": 250,
       "label": "ITM_SKL_DL_REG_ALL01_OUTLINE",
       "style": 153,
-      "name": "Reduces the duration of debuffs your Doll\nincurs."
+      "name": "Shortens the duration of debuffs received by\nyour Doll by a set time."
     },
     {
       "$id": 251,
@@ -1674,73 +1674,73 @@
       "$id": 277,
       "label": "ITM_SKL_DL_F_AT_BLACK01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Black Sight\nwhen melee auto-attacking with your Doll."
+      "name": "Chance to inflict Black Sight on Doll melee\nauto-attack hits."
     },
     {
       "$id": 278,
       "label": "ITM_SKL_DL_F_AT_POWDN01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Power Down\nwhen melee auto-attacking with your Doll."
+      "name": "Chance to inflict Power Down on Doll melee\nauto-attack hits."
     },
     {
       "$id": 279,
       "label": "ITM_SKL_DL_F_AT_PH_DN01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Physical Res Down\nwhen melee auto-attacking with your Doll."
+      "name": "Chance to inflict Physical Res Down on Doll\nmelee auto-attack hits."
     },
     {
       "$id": 280,
       "label": "ITM_SKL_DL_F_AT_BM_DN01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Beam Res Down\nwhen melee auto-attacking with your Doll."
+      "name": "Chance to inflict Beam Res Down on Doll melee\nauto-attack hits."
     },
     {
       "$id": 281,
       "label": "ITM_SKL_DL_F_AT_ET_DN01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Ether Res Down\nwhen melee auto-attacking with your Doll."
+      "name": "Chance to inflict Ether Res Down on Doll melee\nauto-attack hits."
     },
     {
       "$id": 282,
       "label": "ITM_SKL_DL_F_AT_FR_DN01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Heat Res Down\nwhen melee auto-attacking with your Doll."
+      "name": "Chance to inflict Heat Res Down on Doll melee\nauto-attack hits."
     },
     {
       "$id": 283,
       "label": "ITM_SKL_DL_F_AT_TH_DN01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Bolt Res Down\nwhen melee auto-attacking with your Doll."
+      "name": "Chance to inflict Bolt Res Down on Doll melee\nauto-attack hits."
     },
     {
       "$id": 284,
       "label": "ITM_SKL_DL_F_AT_GR_DN01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Gravity Res Down\nwhen melee auto-attacking with your Doll."
+      "name": "Chance to inflict Gravity Res Down on Doll\nmelee auto-attack hits."
     },
     {
       "$id": 285,
       "label": "ITM_SKL_DL_F_AT_FR_DOT01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Blaze\nwhen melee auto-attacking with your Doll."
+      "name": "Chance to inflict Blaze on Doll melee\nauto-attack hits."
     },
     {
       "$id": 286,
       "label": "ITM_SKL_DL_F_AT_TH_DOT01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of inflicting Shock\nwhen melee auto-attacking with your Doll."
+      "name": "Chance to inflict Shock on Doll melee\nauto-attack hits."
     },
     {
       "$id": 287,
       "label": "ITM_SKL_DL_F_AT_HP_HEAL01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of recovering HP\nwhen melee auto-attacking with your Doll."
+      "name": "Chance to restore a set amount of HP on Doll\nmelee auto-attack hits."
     },
     {
       "$id": 288,
       "label": "ITM_SKL_DL_CT_TP01_OUTLINE",
       "style": 153,
-      "name": "Grants a chance of receiving GP\nwhen taking Doll damage."
+      "name": "Chance to gain a set amount of GP when the\nDoll takes damage."
     },
     {
       "$id": 289,
@@ -1752,7 +1752,7 @@
       "$id": 290,
       "label": "ITM_SKL_DL_JAMMING01_OUTLINE",
       "style": 153,
-      "name": "Boosts Doll evasion against homing\nattacks by a percentage."
+      "name": "Chance to increase Doll evasion against homing\nattacks."
     },
     {
       "$id": 291,
@@ -1770,7 +1770,7 @@
       "$id": 293,
       "label": "ITM_SKL_DL_LOST_REVENGE01_OUTLINE",
       "style": 153,
-      "name": "Prevents GP loss and boosts GP\nwhen a part is destroyed."
+      "name": "Prevents GP loss from part destruction and\ngrants a set amount of GP."
     },
     {
       "$id": 294,
@@ -1836,97 +1836,97 @@
       "$id": 304,
       "label": "ITM_SKL_DL_ARTS_ST_TP01_OUTLINE",
       "style": 153,
-      "name": "Boosts GP when using Doll Arts."
+      "name": "Grants a set amount of GP when using Doll\nArts."
     },
     {
       "$id": 305,
       "label": "ITM_SKL_DL_TIME_EX_TAUNT01_OUTLINE",
       "style": 153,
-      "name": "Extends Taunt effects inflicted by your Arts."
+      "name": "Extends Taunt from your Arts by a set number\nof seconds."
     },
     {
       "$id": 306,
       "label": "ITM_SKL_DL_TIME_EX_SLEEP01_OUTLINE",
       "style": 153,
-      "name": "Extends Sleep effects inflicted by your Arts."
+      "name": "Extends Sleep from your Arts by a set number\nof seconds."
     },
     {
       "$id": 307,
       "label": "ITM_SKL_DL_TIME_EX_VIRUS01_OUTLINE",
       "style": 153,
-      "name": "Extends Virus effects inflicted by your Arts."
+      "name": "Extends Virus from your Arts by a set number\nof seconds."
     },
     {
       "$id": 308,
       "label": "ITM_SKL_DL_TIME_EX_BALCK01_OUTLINE",
       "style": 153,
-      "name": "Extends Black Sight effects inflicted by your Arts."
+      "name": "Extends Black Sight from your Arts by a set\nnumber of seconds."
     },
     {
       "$id": 309,
       "label": "ITM_SKL_DL_TIME_EX_POWDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Power Down effects inflicted by your Arts."
+      "name": "Extends Power Down from your Arts by a set\nnumber of seconds."
     },
     {
       "$id": 310,
       "label": "ITM_SKL_DL_TIME_EX_SLOW01_OUTLINE",
       "style": 153,
-      "name": "Extends Arts Slow effects inflicted by your Arts."
+      "name": "Extends Arts Slow from your Arts by a set\nnumber of seconds."
     },
     {
       "$id": 311,
       "label": "ITM_SKL_DL_TIME_EX_RSTDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Debuff Res Down effects inflicted\nby your Arts."
+      "name": "Extends Debuff Res Down from your Arts by a\nset number of seconds."
     },
     {
       "$id": 312,
       "label": "ITM_SKL_DL_TIME_EX_FRDOT01_OUTLINE",
       "style": 153,
-      "name": "Extends Blaze effects inflicted by your Arts."
+      "name": "Extends Blaze from your Arts by a set number\nof seconds."
     },
     {
       "$id": 313,
       "label": "ITM_SKL_DL_TIME_EX_THDOT01_OUTLINE",
       "style": 153,
-      "name": "Extends Shock effects inflicted by your Arts."
+      "name": "Extends Shock from your Arts by a set number\nof seconds."
     },
     {
       "$id": 314,
       "label": "ITM_SKL_DL_TIME_EX_PHDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Physical Res Down effects inflicted\nby your Arts."
+      "name": "Extends Physical Res Down from your Arts by a\nset number of seconds."
     },
     {
       "$id": 315,
       "label": "ITM_SKL_DL_TIME_EX_BMDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Beam Res Down effects inflicted\nby your Arts."
+      "name": "Extends Beam Res Down from your Arts by a set\nnumber of seconds."
     },
     {
       "$id": 316,
       "label": "ITM_SKL_DL_TIME_EX_ETDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Ether Res Down effects inflicted\nby your Arts."
+      "name": "Extends Ether Res Down from your Arts by a set\nnumber of seconds."
     },
     {
       "$id": 317,
       "label": "ITM_SKL_DL_TIME_EX_FRDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Heat Res Down effects inflicted\nby your Arts."
+      "name": "Extends Heat Res Down from your Arts by a set\nnumber of seconds."
     },
     {
       "$id": 318,
       "label": "ITM_SKL_DL_TIME_EX_THDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Bolt Res Down effects inflicted\nby your Arts."
+      "name": "Extends Bolt Res Down from your Arts by a set\nnumber of seconds."
     },
     {
       "$id": 319,
       "label": "ITM_SKL_DL_TIME_EX_GRDN01_OUTLINE",
       "style": 153,
-      "name": "Extends Gravity Res Down effects inflicted\nby your Arts."
+      "name": "Extends Gravity Res Down from your Arts by a\nset number of seconds."
     },
     {
       "$id": 320,
@@ -1938,7 +1938,7 @@
       "$id": 321,
       "label": "ITM_SKL_DL_STEALTH_EYE01_OUTLINE",
       "style": 153,
-      "name": "Reduces detection by shrinking enemy\nfield of view when in your Doll."
+      "name": "Reduces enemy visual detection range by a set\ndistance while in a Doll."
     },
     {
       "$id": 322,
@@ -1950,7 +1950,7 @@
       "$id": 323,
       "label": "ITM_SKL_DL_PARTS_TP01_OUTLINE",
       "style": 153,
-      "name": "Boosts GP when destroying an\nenemy part with your Doll."
+      "name": "Grants a set amount of GP when destroying a\npart with a Doll."
     },
     {
       "$id": 324,
@@ -1974,7 +1974,7 @@
       "$id": 327,
       "label": "ITM_SKL_DL_CAR_DEF_FRAME01_OUTLINE",
       "style": 153,
-      "name": "Reduces primary damage by a percentage\nwhen in Doll vehicle mode."
+      "name": "Reduces damage to the Doll body by a\npercentage in vehicle mode."
     },
     {
       "$id": 328,

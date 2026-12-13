@@ -18,7 +18,7 @@
       "$id": 1,
       "label": "tev001393_MSG0001",
       "style": 1,
-      "name": "Good day to you, [ST:playername ]. Are\nyou doing some shopping?[ST:wait ]"
+      "name": "Hello, [ST:playername ]-san. Out shopping?[ST:wait ]"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "$id": 6,
       "label": "tev001393_JNK0010",
       "style": 4,
-      "name": "Suggest Boutiques"
+      "name": "Clothing store"
     },
     {
       "$id": 7,
@@ -60,7 +60,7 @@
       "$id": 8,
       "label": "tev001393_JNK0020",
       "style": 4,
-      "name": "Suggest Lu's"
+      "name": "Lu's shop"
     },
     {
       "$id": 9,
@@ -72,7 +72,7 @@
       "$id": 10,
       "label": "tev001393_JNK0030",
       "style": 4,
-      "name": "Suggest Toys"
+      "name": "Toy store"
     },
     {
       "$id": 11,
@@ -84,19 +84,19 @@
       "$id": 12,
       "label": "tev001393_MSG0006",
       "style": 1,
-      "name": "You humans certainly\ndo enjoy dressing up![ST:wait ]"
+      "name": "Earthlings really do dress so stylishly.[ST:wait ]"
     },
     {
       "$id": 13,
       "label": "tev001393_MSG0007",
       "style": 1,
-      "name": "It is rather fun just to look through\nthe windows at all the beautiful\nclothes your boutiques sell.[ST:wait ]"
+      "name": "All the clothes in the windows\nare lovely. It is fun just to\nlook.[ST:wait ]"
     },
     {
       "$id": 14,
       "label": "tev001393_MSG0008",
       "style": 1,
-      "name": "I would very much like\nto try them on one day.[ST:wait ]"
+      "name": "I'd love to try some on myself, but...[ST:wait ]"
     },
     {
       "$id": 15,
@@ -114,13 +114,13 @@
       "$id": 17,
       "label": "tev001393_JNK0050",
       "style": 4,
-      "name": "Hesitate"
+      "name": "Concern"
     },
     {
       "$id": 18,
       "label": "tev001393_SEL0051",
       "style": 3,
-      "name": "Worry that they won't have matching clothes for Rock."
+      "name": "Ask if she worries about matching clothes for Rock."
     },
     {
       "$id": 19,
@@ -150,25 +150,25 @@
       "$id": 23,
       "label": "tev001393_MSG0013",
       "style": 1,
-      "name": "Hmm... Oh! Perhaps I could\ninvite Lin-san to join me![ST:wait ]"
+      "name": "Maybe I'll invite Lin-san to go\nshopping with me next time.[ST:wait ]"
     },
     {
       "$id": 24,
       "label": "tev001393_MSG0014",
       "style": 1,
-      "name": "Of course, it would be all the more\nfun if you were to come as well, [ST:playername ].[ST:wait ]"
+      "name": "Please come along then too, [ST:playername ]-san.[ST:wait ]"
     },
     {
       "$id": 25,
       "label": "tev001393_MSG0015",
       "style": 1,
-      "name": "Dear me, that's hardly a concern![ST:wait ]"
+      "name": "Th-that's not what I'm worried about![ST:wait ]"
     },
     {
       "$id": 26,
       "label": "tev001393_MSG0016",
       "style": 1,
-      "name": "If I was to dress as Rock does, I'd\nbe clad in nothing but a cloak! That\nwould be quite embarrassing.[ST:wait ]"
+      "name": "If Rock and I dressed alike, I'd\nbe wearing nothing but a cloak.\nHow embarrassing![ST:wait ]"
     },
     {
       "$id": 27,
@@ -186,13 +186,13 @@
       "$id": 29,
       "label": "tev001393_MSG0019",
       "style": 1,
-      "name": "Hmm... Oh! Perhaps I could\ninvite Lin-san to join me![ST:wait ]"
+      "name": "Maybe I'll invite Lin-san to go\nshopping with me next time.[ST:wait ]"
     },
     {
       "$id": 30,
       "label": "tev001393_MSG0020",
       "style": 1,
-      "name": "Of course, it would be all the more\nfun if you were to come as well, [ST:playername ].[ST:wait ]"
+      "name": "Please come along then too, [ST:playername ]-san.[ST:wait ]"
     },
     {
       "$id": 31,
@@ -204,19 +204,19 @@
       "$id": 32,
       "label": "tev001393_MSG0022",
       "style": 1,
-      "name": "He's a delightfully odd creature, and his\nshop has so many interesting things![ST:wait ]"
+      "name": "He has so many interesting\nthings, doesn't he?[ST:wait ]"
     },
     {
       "$id": 33,
       "label": "tev001393_MSG0023",
       "style": 1,
-      "name": "I was surprised to see a peeler that only worked on\nstapples. He said it cannot peel potatoes or\ncarrots or anything else. Only stapples.[ST:wait ]"
+      "name": "I was amazed to find a peeler just\nfor Stapples. But it apparently\ncannot peel apples or potatoes.[ST:wait ]"
     },
     {
       "$id": 34,
       "label": "tev001393_MSG0024",
       "style": 1,
-      "name": "Of course, there's little call for\nsuch a specific item. Poor Lu-san said\nhe hadn't sold a single one.[ST:wait ]"
+      "name": "Lu-san was upset because it\nhardly sells. It's just not\nversatile enough.[ST:wait ]"
     },
     {
       "$id": 35,
@@ -234,25 +234,25 @@
       "$id": 37,
       "label": "tev001393_MSG0027",
       "style": 1,
-      "name": "That sounds like fun. I don't think\nI've ever seen any human toys before.[ST:wait ]"
+      "name": "I've never seen toys made on\nEarth before. That sounds fun![ST:wait ]"
     },
     {
       "$id": 38,
       "label": "tev001393_MSG0028",
       "style": 1,
-      "name": "But there aren't any children here\nin NLA, are there? So I suppose these\ntoys must be intended for adults.[ST:wait ]"
+      "name": "But there aren't any children in\nthis city, are there? Are they\ntoys for adults?[ST:wait ]"
     },
     {
       "$id": 39,
       "label": "tev001393_MSG0029",
       "style": 1,
-      "name": "Or perhaps they're for Nopon\nand Ma-non customers?[ST:wait ]"
+      "name": "Or perhaps they're for Nopon or Ma-non?[ST:wait ]"
     },
     {
       "$id": 40,
       "label": "tev001393_MSG0030",
       "style": 1,
-      "name": "Well, I'm quite curious\nto find out for myself.[ST:wait ]"
+      "name": "Now I'm really curious![ST:wait ]"
     },
     {
       "$id": 41,
@@ -264,13 +264,13 @@
       "$id": 42,
       "label": "tev001393_MSG0032",
       "style": 1,
-      "name": "We shall go pay this toy\nshop a visit right now![ST:wait ]"
+      "name": "I will go take a look right away![ST:wait ]"
     },
     {
       "$id": 43,
       "label": "tev001393_MSG0033",
       "style": 1,
-      "name": "Could you point us in\nthe right direction?[ST:wait ]"
+      "name": "Oh, by the way, where is it again?[ST:wait ]"
     },
     {
       "$id": 44,
@@ -294,7 +294,7 @@
       "$id": 47,
       "label": "tev001393_SEL0071",
       "style": 3,
-      "name": "Direct Celica to Moby Street."
+      "name": "Tell her it is north of Moby Street."
     },
     {
       "$id": 48,
@@ -306,7 +306,7 @@
       "$id": 49,
       "label": "tev001393_MSG0035",
       "style": 1,
-      "name": "Moby Street? I understand.\nThank you so much![ST:wait ]"
+      "name": "North of Moby Street. Got it! Thank you.[ST:wait ]"
     }
   ]
 }

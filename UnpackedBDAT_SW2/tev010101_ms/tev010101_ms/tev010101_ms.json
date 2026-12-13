@@ -18,7 +18,7 @@
       "$id": 1,
       "label": "tev010101_JNK0010",
       "style": 4,
-      "name": "Inquire[ST:wait ]"
+      "name": "Question[ST:wait ]"
     },
     {
       "$id": 2,
@@ -30,13 +30,13 @@
       "$id": 3,
       "label": "tev010101_JNK0020",
       "style": 4,
-      "name": "Discuss[ST:wait ]"
+      "name": "Interest[ST:wait ]"
     },
     {
       "$id": 4,
       "label": "tev010101_SEL0021",
       "style": 3,
-      "name": "Find out what Adelbert is upset about.[ST:wait ]"
+      "name": "Ask if anything is troubling him[ST:wait ]"
     },
     {
       "$id": 5,
@@ -48,7 +48,7 @@
       "$id": 6,
       "label": "tev010101_SEL0011",
       "style": 3,
-      "name": "Ask Adelbert about the Avalanche."
+      "name": "Ask about Avalanche"
     },
     {
       "$id": 7,
@@ -96,7 +96,7 @@
       "$id": 14,
       "label": "tev010101_SEL0051",
       "style": 3,
-      "name": "Ask Adelbert about your bonding with your comrades."
+      "name": "Ask about bonds between companions"
     },
     {
       "$id": 15,
@@ -150,7 +150,7 @@
       "$id": 23,
       "label": "tev010101_MSG0011",
       "style": 1,
-      "name": "Kid's so green, he smells\nlike fresh-cut grass.[ST:wait ]"
+      "name": "He came from civilian life\nand still acts like a\nstudent...[ST:wait ]"
     },
     {
       "$id": 24,
@@ -162,7 +162,7 @@
       "$id": 25,
       "label": "tev010101_MSG0013",
       "style": 1,
-      "name": "Apparently he was some sort of expert marksman in\ncollege, but we're not shooting hay bales here. I\ndon't know how he'll perform in a real fight.[ST:wait ]"
+      "name": "He was a fine competitive rifle\nshooter in college. How much good\nwill that do in a real fight?[ST:wait ]"
     },
     {
       "$id": 26,
@@ -174,49 +174,49 @@
       "$id": 27,
       "label": "tev010101_MSG0020",
       "style": 1,
-      "name": "As Avalanche, our job is to\nexterminate the especially dangerous\nindigens that roam this world.[ST:wait ]"
+      "name": "Our job in Avalanche is to\nhunt the dangerous native\ncreatures roaming Mira.[ST:wait ]"
     },
     {
       "$id": 28,
       "label": "tev010101_MSG0021",
       "style": 1,
-      "name": "Some of 'em are so tough, it\nwould take a full squad of BLADEs\njust to make it a fair fight.[ST:wait ]"
+      "name": "Some are so dangerous that\none alone can rival a whole\nplatoon.[ST:wait ]"
     },
     {
       "$id": 29,
       "label": "tev010101_MSG0022",
       "style": 1,
-      "name": "Most of the Coalition's veteran\nfighters were assigned to this Union.[ST:wait ]"
+      "name": "A lot of our Union members\nare combat veterans from the\nformer Coalition forces.[ST:wait ]"
     },
     {
       "$id": 30,
       "label": "tev010101_MSG0023",
       "style": 1,
-      "name": "On my own team, I'm lucky to serve with\nFine and Grette—two career soldiers that\nmay well have been born wearing camo.[ST:wait ]"
+      "name": "Fine and Grette on my team\nare career soldiers through\nand through.[ST:wait ]"
     },
     {
       "$id": 31,
       "label": "tev010101_MSG0024",
       "style": 1,
-      "name": "They both have mouths that would make a sailor\nblush, but there's no one you'd rather have watching\nyour back when you're bringing down a monster.[ST:wait ]"
+      "name": "Heh, they have foul mouths, but I\ncan count on them. With them, I can\nface those monsters again and again.[ST:wait ]"
     },
     {
       "$id": 32,
       "label": "tev010101_MSG0030",
       "style": 1,
-      "name": "Oh, I got some stories. There's a mutant crogos that\nlives just north of Rust Lake in Nightglow Forest,\nfor one. It's an unimaginably vicious piece of work.[ST:wait ]"
+      "name": "There's a lake called Rust Lake\nin Nightglow Forest. North of it\nlives a vicious mutant Crogos.[ST:wait ]"
     },
     {
       "$id": 33,
       "label": "tev010101_MSG0031",
       "style": 1,
-      "name": "We pumped that thing full of enough\nlead to supply a pencil factory,\nand it STILL wouldn't go down![ST:wait ]"
+      "name": "We tried taking it down, but no\nmatter how many bullets we put\ninto it, it just would not die.[ST:wait ]"
     },
     {
       "$id": 34,
       "label": "tev010101_MSG0032",
       "style": 1,
-      "name": "Eventually it went berserk—got even\nstronger than before. Turned into a\nflurry of death and destruction.[ST:wait ]"
+      "name": "Then it went berserk and\nunleashed attacks with\ndevastating power...[ST:wait ]"
     },
     {
       "$id": 35,
@@ -228,7 +228,7 @@
       "$id": 36,
       "label": "tev010101_MSG0034",
       "style": 1,
-      "name": "Overeds are in a whole different league from normal\nindigens. If you're thinking of challenging one, you\nbetter make damn sure you know what you're doing.[ST:wait ]"
+      "name": "Overeds are nothing like\nordinary native creatures. If\nyou challenge one, be prepared.[ST:wait ]"
     },
     {
       "$id": 37,
@@ -240,19 +240,19 @@
       "$id": 38,
       "label": "tev010101_MSG0041",
       "style": 1,
-      "name": "As a result, we're an order of magnitude\nstronger whenever we fight together.[ST:wait ]"
+      "name": "Thanks to those bonds, I can\nfight with several times the\nstrength I had before.[ST:wait ]"
     },
     {
       "$id": 39,
       "label": "tev010101_MSG0042",
       "style": 1,
-      "name": "Bonding is the strongest weapon you\nhave, and more powerful than any piece\nof gear you can buy— including a Doll.[ST:wait ]"
+      "name": "Those bonds are a stronger\nweapon than any expensive\npiece of equipment or Doll.[ST:wait ]"
     },
     {
       "$id": 40,
       "label": "tev010101_MSG0043",
       "style": 1,
-      "name": "When you're fighting alongside Elma and the\nother trusted comrades on your team, it's\na weapon you all must forge together.[ST:wait ]"
+      "name": "You on Elma's team should build\nthat weapon through battles\nalongside companions you trust.[ST:wait ]"
     }
   ]
 }

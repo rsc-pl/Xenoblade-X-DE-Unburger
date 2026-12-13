@@ -48,7 +48,7 @@
       "$id": 6,
       "label": "tev026601_SEL0051",
       "style": 3,
-      "name": "Ask Sati about Doll insurance.[ST:wait ]"
+      "name": "Ask Sati how to manage Dolls.[ST:wait ]"
     },
     {
       "$id": 7,
@@ -66,13 +66,13 @@
       "$id": 9,
       "label": "tev026601_MSG0001",
       "style": 1,
-      "name": "You want to pilot one of these?\nThen you must be a fellow Doll\nlover! I like you already.[ST:wait ]"
+      "name": "You want to pilot a Doll-chan? ...It's\nwonderful that you love Doll-chans![ST:wait ]"
     },
     {
       "$id": 10,
       "label": "tev026601_MSG0002",
       "style": 1,
-      "name": "If you prove yourself as a BLADE, you'll\nget a crack behind the stick one day.[ST:wait ]"
+      "name": "Once your skills as a BLADE are recognized, I\nthink you'll qualify to have your own\nDoll-chan too.[ST:wait ]"
     },
     {
       "$id": 11,
@@ -84,25 +84,25 @@
       "$id": 12,
       "label": "tev026601_MSG0004",
       "style": 1,
-      "name": "Oh, and if you have any combat\nquestions, Wolf-san's your guy.[ST:wait ]"
+      "name": "Oh, and if you have questions about fighting,\nask Wolf-san![ST:wait ]"
     },
     {
       "$id": 13,
       "label": "tev026601_MSG0005",
       "style": 1,
-      "name": "Just watch your tone, all right? He's a great\ninstructor, but they don't call him \"the\nNutcracker\" for nothing. ...Or I don't, anyway.[ST:wait ]"
+      "name": "They call him the demon instructor, so be very\ncareful how you ask him.[ST:wait ]"
     },
     {
       "$id": 14,
       "label": "tev026601_MSG0008",
       "style": 1,
-      "name": "There you are, [ST:playername ]. Thanks for\ndelivering those supplies.[ST:wait ]"
+      "name": "I hear you delivered those\nsupplies to Metz, [ST:playername ]![ST:wait ]"
     },
     {
       "$id": 15,
       "label": "tev026601_MSG0009",
       "style": 1,
-      "name": "Metz tells me that you're quite the\nBLADE. I think you inspired him.[ST:wait ]"
+      "name": "Metz got in touch to thank me for sending him\na good BLADE.[ST:wait ]"
     },
     {
       "$id": 16,
@@ -114,37 +114,37 @@
       "$id": 17,
       "label": "tev026601_MSG0011",
       "style": 1,
-      "name": "I just hope he doesn't trash his\nDoll. It's fit for combat, but I\ndon't know about the pilot...[ST:wait ]"
+      "name": "I'm worried about Metz's Doll-chan. I hope\nit's doing well in battle... Metz is such a\nrough pilot...[ST:wait ]"
     },
     {
       "$id": 18,
       "label": "tev026601_MSG0012",
       "style": 1,
-      "name": "I mean, would it kill him to treat Dolls\nwith just a sliver of the respect someone\nlike me or Christopher-san has for them?[ST:wait ]"
+      "name": "I wish he'd be even a fraction as careful as\nChristopher-san, who loves Doll-chans as much\nas I do...[ST:wait ]"
     },
     {
       "$id": 19,
       "label": "tev026601_MSG0020",
       "style": 1,
-      "name": "Hang on. Let me have a closer look at\nyou... Yeah... Mmm-hmm... Okay...[ST:wait ]"
+      "name": "Hmm... Hmm, hmm... You pass! As far as I'm\nconcerned![ST:wait ]"
     },
     {
       "$id": 20,
       "label": "tev026601_MSG0021",
       "style": 1,
-      "name": "Yessir! I'd say you're a\nwinner! I'd trust you behind\nthe stick of a Doll any day.[ST:wait ]"
+      "name": "I think I can safely entrust a Doll-chan to\nyou![ST:wait ]"
     },
     {
       "$id": 21,
       "label": "tev026601_MSG0022",
       "style": 1,
-      "name": "I bet Wolf-san would give you his\nNutcracker stamp of approval, too.[ST:wait ]"
+      "name": "Even Wolf-san, the demon instructor, will\ngive you his seal of approval![ST:wait ]"
     },
     {
       "$id": 22,
       "label": "tev026601_MSG0023",
       "style": 1,
-      "name": "Why don't you drop by the Home\nand talk to Commander Vandham\nabout getting a license?[ST:wait ]"
+      "name": "Ask Commander Vandham about getting your Doll\nLicense.[ST:wait ]"
     },
     {
       "$id": 23,
@@ -162,13 +162,13 @@
       "$id": 25,
       "label": "tev026601_MSG0031",
       "style": 1,
-      "name": "For example, did you know you can find\nthe alnajics you need for the\nCollepedian test in Nightglow Forest?[ST:wait ]"
+      "name": "For instance, you can find the Alnajic needed\nfor the Collepedian test in Nightglow Forest![ST:wait ]"
     },
     {
       "$id": 26,
       "label": "tev026601_MSG0032",
       "style": 1,
-      "name": "And the gi-dou pumpkins are near\nLake Basel in Valley of Oblivion.\nBut they're really hard to find...[ST:wait ]"
+      "name": "And Gi-Dou Pumpkins are in Valley of\nOblivion, near Lake Basel, I hear! They're\npretty rare, though.[ST:wait ]"
     },
     {
       "$id": 27,
@@ -186,7 +186,7 @@
       "$id": 29,
       "label": "tev026601_MSG0040",
       "style": 1,
-      "name": "All our Dolls are insured. If you check\nthe \"Doll Insurance\" column at the shop\nterminal, you'll see a number.[ST:wait ]"
+      "name": "Each Doll-chan is insured. When you buy one\nat a shop terminal, you can check the number\nunder Doll Insurance.[ST:wait ]"
     },
     {
       "$id": 30,
@@ -198,67 +198,67 @@
       "$id": 31,
       "label": "tev026601_MSG0042",
       "style": 1,
-      "name": "But don't take that as a license to\nbe reckless! Dolls are pricey, and\nyou need to take care of them.[ST:wait ]"
+      "name": "That doesn't mean you can treat Doll-chan\ncarelessly![ST:wait ]"
     },
     {
       "$id": 32,
       "label": "tev026601_MSG0043",
       "style": 1,
-      "name": "Break that pricey new Doll in Primordial\nWilderness like Metz, and harsh\ninstructor Wolf-san will chew you out![ST:wait ]"
+      "name": "Wreck your pricey Doll-chan in Primordial\nWilderness like Metz, and demon instructor\nWolf-san will really let you have it![ST:wait ]"
     },
     {
       "$id": 33,
       "label": "tev026601_MSG0048",
       "style": 1,
-      "name": "Is Lin-chan actually a god? How did\nshe manage to come up with something\nlike that? It's incredible![ST:wait ]"
+      "name": "She actually made something like that...\nAmazing! Absolutely amazing! Lin-chan is a\ngoddess![ST:wait ]"
     },
     {
       "$id": 34,
       "label": "tev026601_MSG0049",
       "style": 1,
-      "name": "With flight mode, you'll be able\nto go just about anywhere, no\nmatter how out of reach it seems.[ST:wait ]"
+      "name": "With that, you can fly your Doll-chan to the\nmost inaccessible places![ST:wait ]"
     },
     {
       "$id": 35,
       "label": "tev026601_MSG0050",
       "style": 1,
-      "name": "And those nasty indigens that gave\nyou trouble before? Now you can fire\non them from above with impunity![ST:wait ]"
+      "name": "Even those vicious enemies you couldn't beat\nbefore—you can attack them from above without\nthem hitting back, and...[ST:wait ]"
     },
     {
       "$id": 36,
       "label": "tev026601_MSG0051",
       "style": 1,
-      "name": "Also, your shots will be way more\naccurate because of the vantage. I\ncan't wait till I get a crack at it![ST:wait ]"
+      "name": "Attacking from above makes your shots far\nmore accurate, so you can finally beat them!\nI can't wait to tinker with one myself![ST:wait ]"
     },
     {
       "$id": 37,
       "label": "tev026601_MSG0056",
       "style": 1,
-      "name": "Wolf-san finally caught wind that I'd\nbeen calling him \"the Nutcracker.\" I was\nready to get drawn and quartered...[ST:wait ]"
+      "name": "I'd been secretly calling Wolf-san the demon\ninstructor over and over, and...[ST:wait ]"
     },
     {
       "$id": 38,
       "label": "tev026601_MSG0057",
       "style": 1,
-      "name": "But it was weird. He didn't\nget mad. Like, at all.[ST:wait ]"
+      "name": "He finally found out... I thought he'd blow\nup at me, but strangely enough, he didn't get\nmad![ST:wait ]"
     },
     {
       "$id": 39,
       "label": "tev026601_MSG0058",
       "style": 1,
-      "name": "Instead, he flashed this sort of agonized\ngrimace and mumbled something about how I was\nprobably right. Then he just...walked off.[ST:wait ]"
+      "name": "Instead he looked sad and muttered, 'I really\nam a demon, aren't I?'...[ST:wait ]"
     },
     {
       "$id": 40,
       "label": "tev026601_MSG0059",
       "style": 1,
-      "name": "He looked totally\ndefeated. It was scary.[ST:wait ]"
+      "name": "Then he wandered off somewhere.[ST:wait ]"
     },
     {
       "$id": 41,
       "label": "tev026601_MSG0060",
       "style": 1,
-      "name": "Did something finally\ncrack the Nutcracker?[ST:wait ]"
+      "name": "Maybe the demon instructor lost his horns and\nran out of strength...?[ST:wait ]"
     }
   ]
 }

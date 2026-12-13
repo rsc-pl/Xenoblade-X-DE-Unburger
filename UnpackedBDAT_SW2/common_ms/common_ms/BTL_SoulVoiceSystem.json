@@ -186,13 +186,13 @@
       "$id": 29,
       "label": "SVT_P01_TriggerCaption",
       "style": 64,
-      "name": "Trigger: Character starts a battle\n by drawing melee weapon"
+      "name": "Trigger: Character draws a melee\n weapon to start battle"
     },
     {
       "$id": 30,
       "label": "SVT_P02_TriggerCaption",
       "style": 64,
-      "name": "Trigger: Character starts a battle\n by drawing ranged weapon"
+      "name": "Trigger: Character draws a ranged\n weapon to start battle"
     },
     {
       "$id": 31,
@@ -204,13 +204,13 @@
       "$id": 32,
       "label": "SVT_P04_TriggerCaption",
       "style": 64,
-      "name": "Trigger: Character's HP falls\n below 60%"
+      "name": "Trigger: Character's HP falls to\n 60% or less"
     },
     {
       "$id": 33,
       "label": "SVT_P05_TriggerCaption",
       "style": 64,
-      "name": "Trigger: Character's HP falls\n below 30%"
+      "name": "Trigger: Character's HP falls to\n 30% or less"
     },
     {
       "$id": 34,
@@ -234,13 +234,13 @@
       "$id": 37,
       "label": "SVT_P09_TriggerCaption",
       "style": 64,
-      "name": "Trigger: Character halves the\n HP of a much larger enemy"
+      "name": "Trigger: Character reduces a\n larger enemy to 50% HP or less"
     },
     {
       "$id": 38,
       "label": "SVT_P10_TriggerCaption",
       "style": 64,
-      "name": "Trigger: Character successfully\n uses an Art's special effect"
+      "name": "Trigger: Character triggers an\n Art's special effect"
     },
     {
       "$id": 39,
@@ -282,7 +282,7 @@
       "$id": 45,
       "label": "SVT_C05_TriggerCaption",
       "style": 64,
-      "name": "Trigger: Character sprints for\n three or more seconds"
+      "name": "Trigger: Character begins a dash\n and three seconds pass"
     },
     {
       "$id": 46,
@@ -300,7 +300,7 @@
       "$id": 48,
       "label": "SVT_C08_TriggerCaption",
       "style": 64,
-      "name": "Trigger: Character attacks with\n an Art while HP is below 30%"
+      "name": "Trigger: Character uses an attack\n Art at 30% HP or less"
     },
     {
       "$id": 49,
@@ -348,7 +348,7 @@
       "$id": 56,
       "label": "SVT_C16_TriggerCaption",
       "style": 64,
-      "name": "Trigger: Fuel of character's Doll\n falls below 30% in combat"
+      "name": "Trigger: Character's Doll fuel\n falls to 30% or less"
     }
   ]
 }

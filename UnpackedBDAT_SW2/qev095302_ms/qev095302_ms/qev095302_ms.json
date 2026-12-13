@@ -18,7 +18,7 @@
       "$id": 1,
       "label": "qev095302_MSG0001",
       "style": 1,
-      "name": "I think you should go first. *fsssh*[ST:wait ]"
+      "name": "I think you should go first.[ST:wait ]"
     },
     {
       "$id": 2,
@@ -30,7 +30,7 @@
       "$id": 3,
       "label": "qev095302_MSG0003",
       "style": 1,
-      "name": "Now wait a minute! *fsssh*\nAny of us who goes out alone\nis just going to be eaten.[ST:wait ]"
+      "name": "Wait! If any of us goes out alone,\nwe'll just get eaten.[ST:wait ]"
     },
     {
       "$id": 4,
@@ -42,7 +42,7 @@
       "$id": 5,
       "label": "qev095302_MSG0005",
       "style": 1,
-      "name": "Yes. *fsssh* That way\nALL of us can be eaten![ST:wait ]"
+      "name": "Then we'll all get eaten![ST:wait ]"
     },
     {
       "$id": 6,
@@ -54,7 +54,7 @@
       "$id": 7,
       "label": "qev095302_MSG0007",
       "style": 1,
-      "name": "If we show up empty-handed with\nzero survey results, the Growth\nwill have our hides! *fsssh*[ST:wait ]"
+      "name": "If we return without investigating\nand with nothing to show for it,\nthe Growth won't forgive us.[ST:wait ]"
     },
     {
       "$id": 8,
@@ -66,55 +66,55 @@
       "$id": 9,
       "label": "qev095302_MSG0009",
       "style": 1,
-      "name": "Ooo, I know! *fsssh* Why don't\nwe just stay huddled here?[ST:wait ]"
+      "name": "I've got it!\nWhy don't we just stay here indefinitely?[ST:wait ]"
     },
     {
       "$id": 10,
       "label": "qev095302_MSG0010",
       "style": 1,
-      "name": "*fsssh* Oh ho! A creative solution![ST:wait ]"
+      "name": "I see! What a brilliant idea![ST:wait ]"
     },
     {
       "$id": 11,
       "label": "qev095302_MSG0011",
       "style": 1,
-      "name": "And a feat only a race as\nadaptable to any environment\nas we are could manage. *fsssh*[ST:wait ]"
+      "name": "Only our kind could manage that, since\nwe can withstand almost any environment.[ST:wait ]"
     },
     {
       "$id": 12,
       "label": "qev095302_MSG0012",
       "style": 1,
-      "name": "We'll wait them out here, whether it\ntakes a century or two or thr—WAUGH![ST:wait ]"
+      "name": "We'll stay here for a hundred or two\nhundred years if we must... Ah![ST:wait ]"
     },
     {
       "$id": 13,
       "label": "qev095302_MSG0013",
       "style": 1,
-      "name": "H-h-human! Over there! Human![ST:wait ]"
+      "name": "Th-there's an Earthling over there...!?[ST:wait ]"
     },
     {
       "$id": 14,
       "label": "qev095302_MSG0014",
       "style": 1,
-      "name": "Then it's all over... *fsssh*[ST:wait ]"
+      "name": "So this is the end...[ST:wait ]"
     },
     {
       "$id": 15,
       "label": "qev095302_JNK0010",
       "style": 4,
-      "name": "Assure"
+      "name": "Be friendly"
     },
     {
       "$id": 16,
       "label": "qev095302_SEL0011",
       "style": 3,
-      "name": "Tell them that you mean no harm."
+      "name": "Say you mean no harm; ask their purpose."
     },
     {
       "$id": 17,
       "label": "qev095302_JNK0020",
       "style": 4,
-      "name": "Interrogate"
+      "name": "Complete the mission"
     },
     {
       "$id": 18,
@@ -126,19 +126,19 @@
       "$id": 19,
       "label": "qev095302_MSG0015",
       "style": 1,
-      "name": "It seems like a...friendly\nhuman? *fsssh*[ST:wait ]"
+      "name": "Th-they seem to be a friendly Earthling.[ST:wait ]"
     },
     {
       "$id": 20,
       "label": "qev095302_MSG0016",
       "style": 1,
-      "name": "Perhaps if we obey the human, [ST:gender p1=he p2=she ] will\nsave us from this predicament?[ST:wait ]"
+      "name": "Perhaps if we follow the Earthling,\n[ST:gender p1=he p2=she ] will help us?[ST:wait ]"
     },
     {
       "$id": 21,
       "label": "qev095302_MSG0017",
       "style": 1,
-      "name": "Bah! And then we exchange one master\nfor another! *fsssh* What makes\nthis one any more trustworthy?[ST:wait ]"
+      "name": "But that could mean being subjugated again.\nCan we really trust this Earthling?[ST:wait ]"
     },
     {
       "$id": 22,
@@ -150,19 +150,19 @@
       "$id": 23,
       "label": "qev095302_MSG0019",
       "style": 1,
-      "name": "Hey! What are you slackers doing?![ST:wait ]"
+      "name": "Hey! What are you doing,\nstanding around instead of investigating?![ST:wait ]"
     },
     {
       "$id": 24,
       "label": "qev095302_MSG0020",
       "style": 1,
-      "name": "You're Growth soldiers, aren't you?!\nSo take up your guns and fight![ST:wait ]"
+      "name": "If you're with the Growth, stop standing\naround, grab your guns and fight![ST:wait ]"
     },
     {
       "$id": 25,
       "label": "qev095302_MSG0021",
       "style": 1,
-      "name": "Er, but we're noncombatants. Running\naway is sort of what we...do. *fsssh*[ST:wait ]"
+      "name": "We're noncombatants.\nWe'll take this opportunity to retreat.[ST:wait ]"
     },
     {
       "$id": 26,
@@ -180,13 +180,13 @@
       "$id": 28,
       "label": "qev095302_MSG0024",
       "style": 1,
-      "name": "Those are the eyes of someone\nwho walked here over a thousand\nGrowth corpses! *fsssh*[ST:wait ]"
+      "name": "They've slaughtered\nthousands of Growth soldiers.\nNo wonder they're so intimidating...![ST:wait ]"
     },
     {
       "$id": 29,
       "label": "qev095302_MSG0025",
       "style": 1,
-      "name": "Why are you cowards\nstanding there sniveling?![ST:wait ]"
+      "name": "Hey!\nThis is no time to stand there trembling![ST:wait ]"
     },
     {
       "$id": 30,
@@ -198,13 +198,13 @@
       "$id": 31,
       "label": "qev095302_MSG0027",
       "style": 1,
-      "name": "You're Growth soldiers, aren't you?\nSo take up your guns and fight![ST:wait ]"
+      "name": "If you're with the Growth,\npick up a gun and fight![ST:wait ]"
     },
     {
       "$id": 32,
       "label": "qev095302_MSG0028",
       "style": 1,
-      "name": "Er, but we're noncombatants. Running\naway is sort of what we...do. *fsssh*[ST:wait ]"
+      "name": "We're noncombatants.\nWe'll take this opportunity to retreat.[ST:wait ]"
     },
     {
       "$id": 33,

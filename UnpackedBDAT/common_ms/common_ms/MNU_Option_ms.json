@@ -354,7 +354,7 @@
       "$id": 57,
       "label": "Option_title057",
       "style": 32,
-      "name": "Segment Recon"
+      "name": "Segment Topics"
     },
     {
       "$id": 58,
@@ -684,19 +684,19 @@
       "$id": 112,
       "label": "Option_Caption010",
       "style": 173,
-      "name": "Choose how the camera behaves when [ST:icon p1=anar ] is tilted up or down."
+      "name": "Invert vertical camera controls when tilting [ST:icon p1=anar ]."
     },
     {
       "$id": 113,
       "label": "Option_Caption011",
       "style": 173,
-      "name": "Choose how the camera behaves when [ST:icon p1=anar ] is tilted left or right."
+      "name": "Invert horizontal camera controls when tilting [ST:icon p1=anar ]."
     },
     {
       "$id": 114,
       "label": "Option_Caption012",
       "style": 173,
-      "name": "Adjust how quickly the manual camera reacts to tilting [ST:icon p1=anar ].\nSlow: The camera will accelerate and decelerate slowly.\nAverage: The camera will instantly start and stop."
+      "name": "Adjust how quickly the manual camera reacts to tilting [ST:icon p1=anar ].\nSlow: The camera will accelerate and decelerate slowly.\nNormal: The camera will instantly start and stop."
     },
     {
       "$id": 115,
@@ -708,7 +708,7 @@
       "$id": 116,
       "label": "Option_Caption014",
       "style": 173,
-      "name": "Adjust the tracking speed of the automatic camera.\n(This applies in the following situations:\n- following behind characters in the field\n- keeping the targeted enemy on-screen in combat)"
+      "name": "Adjust the tracking speed of the auto camera.\n(Applies to the following functions:)\n- Rear follow camera: Automatically moves behind the player in the\nfield.\n- Lock-on camera: Keeps the targeted enemy in view."
     },
     {
       "$id": 117,
@@ -786,13 +786,13 @@
       "$id": 129,
       "label": "Option_Caption027",
       "style": 173,
-      "name": "Choose the type of camera used when piloting the Hraesvelg\nin cruise mode.\n(\"Locked Camera\" keeps the camera behind the Doll.)"
+      "name": "Choose the type of camera used when piloting the Hraesvelg\nin cruise mode.\n(\"Dedicated Camera\" keeps the camera behind the Doll.)"
     },
     {
       "$id": 130,
       "label": "Option_Caption028",
       "style": 173,
-      "name": "Adjust the brightness of the game world to improve visibility.\nThe higher the setting, the brighter the environment."
+      "name": "Adjust brightness to improve visibility.\nLower values darken the image; higher values brighten it."
     },
     {
       "$id": 131,
@@ -804,7 +804,7 @@
       "$id": 132,
       "label": "Option_Caption030",
       "style": 173,
-      "name": "Choose whether headgear can be seen.\n(Set to Off if you'd like to be able to see your party members' faces.)"
+      "name": "Choose whether to display Inner headgear."
     },
     {
       "$id": 133,
@@ -882,7 +882,7 @@
       "$id": 145,
       "label": "Option_Caption043",
       "style": 173,
-      "name": "Choose whether to restrict target cycling to enemies already in battle.\n(Useful for players who prefer not to aggro unwanted enemies.)"
+      "name": "Restrict target cycling to enemies already in battle.\n(Useful if you do not want to target enemies outside battle.)"
     },
     {
       "$id": 146,
@@ -966,7 +966,7 @@
       "$id": 159,
       "label": "Option_Caption057",
       "style": 173,
-      "name": "Choose whether to display segment recon updates."
+      "name": "Choose whether to show Segment Topic updates."
     },
     {
       "$id": 160,
@@ -1086,7 +1086,7 @@
       "$id": 179,
       "label": "Option_Caption077",
       "style": 173,
-      "name": "Choose whether to display social information for when\nthe World Enemy Telethia Plume has spawned."
+      "name": "Choose whether to display social information while the World Enemy\nTelethia Plume is present."
     },
     {
       "$id": 180,
@@ -1098,7 +1098,7 @@
       "$id": 181,
       "label": "Option_Caption079",
       "style": 173,
-      "name": "Choose whether to display social information for when\nthe RP of the World Enemy Telethia Plume has\ndropped below a certain point."
+      "name": "Choose whether to display social information when Telethia Plume's\nRP falls to a set threshold."
     },
     {
       "$id": 182,
@@ -1110,7 +1110,7 @@
       "$id": 183,
       "label": "Option_Caption081",
       "style": 173,
-      "name": "Choose whether to display social information for when\nthe World Enemy Yegiras, the Zero Emperor has spawned."
+      "name": "Choose whether to display social information while the World Enemy\nYegiras, the Zero Emperor, is present."
     },
     {
       "$id": 184,
@@ -1122,7 +1122,7 @@
       "$id": 185,
       "label": "Option_Caption083",
       "style": 173,
-      "name": "Choose whether to display social information for when\nthe RP of the World Enemy Yegiras, the Zero Emperor has\ndropped below a certain point."
+      "name": "Choose whether to display social information when Yegiras, the Zero\nEmperor, reaches a set RP threshold."
     },
     {
       "$id": 186,
@@ -1134,7 +1134,7 @@
       "$id": 187,
       "label": "Option_Caption085",
       "style": 173,
-      "name": "Open the tips screen each time you recieve a new tip.\nOff: You will only receive notifications of new tips,\nwhich can be viewed as needed."
+      "name": "Choose whether to display new tips on screen.\nOff: Only new-tip notifications are displayed."
     },
     {
       "$id": 188,

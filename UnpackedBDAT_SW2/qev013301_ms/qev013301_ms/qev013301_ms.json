@@ -24,7 +24,7 @@
       "$id": 2,
       "label": "qev013301_MSG0002",
       "style": 1,
-      "name": "With Captain Corondas gone... You're\nthe only one I can rely on now.[ST:wait ]"
+      "name": "Captain Corondas is missing too... Now you're\nthe only one I can turn to.[ST:wait ]"
     },
     {
       "$id": 3,
@@ -48,13 +48,13 @@
       "$id": 6,
       "label": "qev013301_JNK0020",
       "style": 4,
-      "name": "Assist[ST:wait ]"
+      "name": "Agree[ST:wait ]"
     },
     {
       "$id": 7,
       "label": "qev013301_SEL0021",
       "style": 3,
-      "name": "Agree to help.[ST:wait ]"
+      "name": "Gladly accept Larry's request[ST:wait ]"
     },
     {
       "$id": 8,
@@ -114,7 +114,7 @@
       "$id": 17,
       "label": "qev013301_SEL0031",
       "style": 3,
-      "name": "Show gratitude for Larry's kind words."
+      "name": "Say you're honored she turned to you"
     },
     {
       "$id": 18,
@@ -126,7 +126,7 @@
       "$id": 19,
       "label": "qev013301_SEL0041",
       "style": 3,
-      "name": "Complain that Larry only remembers you when it's convenient."
+      "name": "Say you can't help just because she needs you"
     },
     {
       "$id": 20,
@@ -192,25 +192,25 @@
       "$id": 30,
       "label": "qev013301_JNK0050",
       "style": 4,
-      "name": "Boast[ST:wait ]"
+      "name": "Optimistic[ST:wait ]"
     },
     {
       "$id": 31,
       "label": "qev013301_SEL0051",
       "style": 3,
-      "name": "Assure Larry that you can take it.[ST:wait ]"
+      "name": "Express optimism[ST:wait ]"
     },
     {
       "$id": 32,
       "label": "qev013301_JNK0060",
       "style": 4,
-      "name": "Agree[ST:wait ]"
+      "name": "Cautious[ST:wait ]"
     },
     {
       "$id": 33,
       "label": "qev013301_SEL0061",
       "style": 3,
-      "name": "Tell Larry you'll avoid it if possible.[ST:wait ]"
+      "name": "Advise caution and avoiding combat[ST:wait ]"
     },
     {
       "$id": 34,
@@ -276,7 +276,7 @@
       "$id": 44,
       "label": "qev013301_MSG0028",
       "style": 1,
-      "name": "...No... I have to look forward\nright now. Mourning the dead\ncomes after... right.[ST:wait ]"
+      "name": "...No... I've got to look ahead now. I can\nmourn the dead afterward...[ST:wait ]"
     },
     {
       "$id": 45,
@@ -300,7 +300,7 @@
       "$id": 48,
       "label": "qev013301_SEL0071",
       "style": 3,
-      "name": "Take responsibility for Corondas's death.[ST:wait ]"
+      "name": "Tell her Corondas died and apologize[ST:wait ]"
     },
     {
       "$id": 49,
@@ -318,7 +318,7 @@
       "$id": 51,
       "label": "qev013301_MSG0035",
       "style": 1,
-      "name": "There's no need for you to apologize...\nanywhere. Even so, you're the type\nto apologize, aren't you...[ST:wait ]"
+      "name": "You've nothing to apologize for... But I know\nyou'll apologize anyway...[ST:wait ]"
     },
     {
       "$id": 52,
@@ -330,7 +330,7 @@
       "$id": 53,
       "label": "qev013301_MSG0037",
       "style": 1,
-      "name": "...Ugh... For the Captain to be\ngone... It's not all my fault...[ST:wait ]"
+      "name": "...Ugh... To think the captain's gone...\nIsn't this all my fault...?[ST:wait ]"
     },
     {
       "$id": 54,
@@ -354,7 +354,7 @@
       "$id": 57,
       "label": "qev013301_MSG0041",
       "style": 1,
-      "name": "............I'm sorry... The\nsorrow is too strong... I\ncan't think of anything...[ST:wait ]"
+      "name": "...I'm sorry... I'm too overcome with grief\nto think about anything...[ST:wait ]"
     },
     {
       "$id": 58,

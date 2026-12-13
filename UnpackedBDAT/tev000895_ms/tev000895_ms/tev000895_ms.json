@@ -18,13 +18,13 @@
       "$id": 1,
       "label": "tev000895_MSG0001",
       "style": 1,
-      "name": "Hey, [ST:playername ].[ST:wait ]"
+      "name": "[ST:playername ], huh...[ST:wait ]"
     },
     {
       "$id": 2,
       "label": "tev000895_MSG0002",
       "style": 1,
-      "name": "So did you live in a house like\nthis when you were back on Earth?[ST:wait ]"
+      "name": "Hey, back on Earth, everybody\nlived in houses like this, right?[ST:wait ]"
     },
     {
       "$id": 3,
@@ -48,19 +48,19 @@
       "$id": 6,
       "label": "tev000895_SEL0021",
       "style": 3,
-      "name": "Say you probably lived in an apartment.[ST:wait ]"
+      "name": "Say you might have lived in an apartment[ST:wait ]"
     },
     {
       "$id": 7,
       "label": "tev000895_JNK0030",
       "style": 4,
-      "name": "Shrug[ST:wait ]"
+      "name": "Don't remember[ST:wait ]"
     },
     {
       "$id": 8,
       "label": "tev000895_SEL0031",
       "style": 3,
-      "name": "Say you have no idea.[ST:wait ]"
+      "name": "Shake your head and say you don't recall[ST:wait ]"
     },
     {
       "$id": 9,
@@ -72,19 +72,19 @@
       "$id": 10,
       "label": "tev000895_MSG0011",
       "style": 1,
-      "name": "I bet you lived in a big house, played with\nyour dog in the yard, and held house parties\non weekends. You probably tore it UP![ST:wait ]"
+      "name": "You probably lived in a big house\nwith a yard, played with your dog\nand threw parties at home.[ST:wait ]"
     },
     {
       "$id": 11,
       "label": "tev000895_MSG0012",
       "style": 1,
-      "name": "I don't really remember doing anything like\nthat. When I try to think back to how I used\nto live, I get a big old pile of crap.[ST:wait ]"
+      "name": "I barely remember any of it. I\ncan't really imagine what ordinary\nlife was like.[ST:wait ]"
     },
     {
       "$id": 12,
       "label": "tev000895_MSG0013",
       "style": 1,
-      "name": "I don't remember playin' basketball\nin the yard, or riding around in a\ncar my parents bought for me...[ST:wait ]"
+      "name": "I don't remember shooting hoops in\nthe yard or driving around in a\ncar somebody bought me.[ST:wait ]"
     },
     {
       "$id": 13,
@@ -96,19 +96,19 @@
       "$id": 14,
       "label": "tev000895_MSG0016",
       "style": 1,
-      "name": "Yeah, that's a possibility.[ST:wait ]"
+      "name": "Right... You might have lived in\nan apartment.[ST:wait ]"
     },
     {
       "$id": 15,
       "label": "tev000895_MSG0017",
       "style": 1,
-      "name": "I don't remember much, but I know I\nnever lived in a house like this.[ST:wait ]"
+      "name": "I barely remember anything. I\ncan't imagine having lived in a\nhouse like this.[ST:wait ]"
     },
     {
       "$id": 16,
       "label": "tev000895_MSG0018",
       "style": 1,
-      "name": "I don't remember playin' basketball\nin the yard, or riding around in a\ncar my parents bought for me...[ST:wait ]"
+      "name": "I don't remember shooting hoops in\nthe yard or driving around in a\ncar somebody bought me.[ST:wait ]"
     },
     {
       "$id": 17,
@@ -120,25 +120,25 @@
       "$id": 18,
       "label": "tev000895_MSG0020",
       "style": 1,
-      "name": "Yeah, that sounds kinda familiar. Heh. I think I used\nto get in fights with the rocker next door for playin'\nhis crappy guitar at all goddamn hours of the night![ST:wait ]"
+      "name": "I feel like I used to get into fights with\nthe rocker next door, yelling, \"Quit playing\nthat awful guitar! You're too loud!\"[ST:wait ]"
     },
     {
       "$id": 19,
       "label": "tev000895_MSG0022",
       "style": 1,
-      "name": "Ah, you don't remember neither, huh?[ST:wait ]"
+      "name": "I see... You don't remember either.[ST:wait ]"
     },
     {
       "$id": 20,
       "label": "tev000895_MSG0023",
       "style": 1,
-      "name": "There must be some sort of glitch in the\nway the Lifepoint preserves memories.[ST:wait ]"
+      "name": "Maybe there's a problem with the\nLife system's ability to preserve\nmemories.[ST:wait ]"
     },
     {
       "$id": 21,
       "label": "tev000895_MSG0024",
       "style": 1,
-      "name": "If everyone loses their memories like us,\nthen the Earthlife Colonization Project won't mean squat! They\nbetter get the damn thing fixed...[ST:wait ]"
+      "name": "If everyone had lost their memories, the\nEarthlife Colonization Project would be finished.\nThey'd better make sure the system works.[ST:wait ]"
     },
     {
       "$id": 22,
@@ -150,19 +150,19 @@
       "$id": 23,
       "label": "tev000895_MSG0027",
       "style": 1,
-      "name": "I gotta go talk to Eleonora. I've\nbeen asked if I'd be interested in\na transfer to the Avalanche Union.[ST:wait ]"
+      "name": "I've got to see Eleonora. She\nasked if I'd consider joining\nAvalanche from now on.[ST:wait ]"
     },
     {
       "$id": 24,
       "label": "tev000895_MSG0028",
       "style": 1,
-      "name": "And yeah, I'm open to it. This\nseems like a good time to get\nout of the debris-hunting game.[ST:wait ]"
+      "name": "I've pretty much wrapped up my search\nfor White Whale wreckage, so changing\nUnions might not be a bad idea.[ST:wait ]"
     },
     {
       "$id": 25,
       "label": "tev000895_MSG0029",
       "style": 1,
-      "name": "But I've also made some close friends in the\nTestament. So I'm gonna talk it over with\nEleonora and then give it a good think.[ST:wait ]"
+      "name": "But I've grown attached to the\nTestament Union, too. I'll talk it\nover with Eleonora and decide.[ST:wait ]"
     },
     {
       "$id": 26,
@@ -174,7 +174,7 @@
       "$id": 27,
       "label": "tev000895_MSG0031",
       "style": 1,
-      "name": "Let's keep on kickin' this planet's ass![ST:wait ]"
+      "name": "So let's keep raising hell on this planet![ST:wait ]"
     }
   ]
 }

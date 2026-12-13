@@ -1554,13 +1554,13 @@
       "$id": 257,
       "label": "menu_program_miss02",
       "style": 185,
-      "name": "IMMUNE"
+      "name": "INVALID"
     },
     {
       "$id": 258,
       "label": "menu_program_miss03",
       "style": 185,
-      "name": "RESISTANT"
+      "name": "RESIST"
     },
     {
       "$id": 259,
@@ -2688,7 +2688,7 @@
       "$id": 446,
       "label": "menu_program_Chat04",
       "style": 67,
-      "name": "Cannot send because\nBLADE Report Sharing is disabled."
+      "name": "Not sent because BLADE Reports\nare disabled in Options."
     },
     {
       "$id": 447,
@@ -3492,7 +3492,7 @@
       "$id": 580,
       "label": "menu_program_PartyChange13",
       "style": 152,
-      "name": "Exit without saving?"
+      "name": "Discard the current party\nformation and exit?"
     },
     {
       "$id": 581,
@@ -4620,7 +4620,7 @@
       "$id": 768,
       "label": "menu_program_RentalChara26",
       "style": 152,
-      "name": "Scout this BLADE for a limited time?"
+      "name": "Scout this BLADE?\nThey will return after the allotted\ntime expires."
     },
     {
       "$id": 769,
@@ -5094,7 +5094,7 @@
       "$id": 847,
       "label": "menu_program_WorksGuide20",
       "style": 88,
-      "name": "There are restricted characters in your party."
+      "name": "An excluded character is in your battle party."
     },
     {
       "$id": 848,
@@ -5898,7 +5898,7 @@
       "$id": 981,
       "label": "menu_program_ArtsPalette08",
       "style": 185,
-      "name": "Morale Level"
+      "name": "Soul Stage"
     },
     {
       "$id": 982,
@@ -6258,7 +6258,7 @@
       "$id": 1041,
       "label": "menu_program_DollGarage18",
       "style": 152,
-      "name": "Any currently equipped weapons or armor\nwill be sold as well. Proceed anyway?"
+      "name": "Equipped weapons and the frame will be\nsold as well. Proceed?"
     },
     {
       "$id": 1042,
@@ -6492,7 +6492,7 @@
       "$id": 1080,
       "label": "menu_program_DollGarage57",
       "style": 152,
-      "name": "Exit without saving?"
+      "name": "Cancel color changes?"
     },
     {
       "$id": 1081,
@@ -7578,7 +7578,7 @@
       "$id": 1261,
       "label": "menu_program_ArmsCompany38",
       "style": 152,
-      "name": "Create this gear?"
+      "name": "Develop this item?"
     },
     {
       "$id": 1262,
@@ -8478,13 +8478,13 @@
       "$id": 1411,
       "label": "menu_program_ReturnLandmark03",
       "style": 152,
-      "name": "Use one of your retries to\nrevive and continue the fight?"
+      "name": "Use a remaining revival to get\nback up here."
     },
     {
       "$id": 1412,
       "label": "menu_program_ReturnLandmark04",
       "style": 152,
-      "name": "No retries left.\nAdmit defeat and give up?"
+      "name": "No revivals remaining!\nAdmit defeat and get back up."
     },
     {
       "$id": 1413,
@@ -9366,7 +9366,7 @@
       "$id": 1559,
       "label": "menu_program_NewAvatarMake81",
       "style": 152,
-      "name": "Save this character?"
+      "name": "Save your current settings?"
     },
     {
       "$id": 1560,
@@ -9384,7 +9384,7 @@
       "$id": 1562,
       "label": "menu_program_NewAvatarMake84",
       "style": 152,
-      "name": "Overwrite the previously saved character?"
+      "name": "Overwrite existing save data?"
     },
     {
       "$id": 1563,
@@ -9462,7 +9462,7 @@
       "$id": 1575,
       "label": "menu_program_NewAvatarMake97",
       "style": 71,
-      "name": "Discard current edits and return\nto the base selection menu?"
+      "name": "Discard your current edits?"
     },
     {
       "$id": 1576,
@@ -10926,7 +10926,7 @@
       "$id": 1819,
       "label": "menu_program_NewShop074",
       "style": 152,
-      "name": "Your level is insufficient."
+      "name": "Inner level is too low."
     },
     {
       "$id": 1820,
@@ -10962,7 +10962,7 @@
       "$id": 1825,
       "label": "menu_program_NewShop080",
       "style": 152,
-      "name": "You won't be able to equip this at\nyour current level. Proceed anyway?"
+      "name": "Your Inner level is too low to\nequip this. Proceed anyway?"
     },
     {
       "$id": 1826,
@@ -15018,7 +15018,7 @@
       "$id": 2501,
       "label": "common_Colepedia17",
       "style": 190,
-      "name": "Row Complete"
+      "name": "Line Complete"
     },
     {
       "$id": 2502,
@@ -15030,7 +15030,7 @@
       "$id": 2503,
       "label": "common_Colepedia19",
       "style": 190,
-      "name": "Region Complete"
+      "name": "Zone Complete"
     },
     {
       "$id": 2504,
@@ -16248,7 +16248,7 @@
       "$id": 2706,
       "label": "drc_Segment53",
       "style": 184,
-      "name": "COMPLETE"
+      "name": "CLEAR"
     },
     {
       "$id": 2707,
@@ -17226,19 +17226,19 @@
       "$id": 2869,
       "label": "hud_KizunaAction02",
       "style": 189,
-      "name": "Treasure Found"
+      "name": "Treasure Box"
     },
     {
       "$id": 2870,
       "label": "hud_KizunaAction03",
       "style": 189,
-      "name": "Combat Device"
+      "name": "Battle Gimmick"
     },
     {
       "$id": 2871,
       "label": "hud_KizunaAction04",
       "style": 189,
-      "name": "Field Device"
+      "name": "Map Gimmick"
     },
     {
       "$id": 2872,
@@ -17256,7 +17256,7 @@
       "$id": 2874,
       "label": "hud_KizunaAction07",
       "style": 189,
-      "name": "FrontierNET Site"
+      "name": "FrontierNET Spot"
     },
     {
       "$id": 2875,
@@ -18096,19 +18096,19 @@
       "$id": 3014,
       "label": "hud_AreaTelop08",
       "style": 193,
-      "name": "Unexplored Territory Discovered"
+      "name": "Discovery of Unexplored Region"
     },
     {
       "$id": 3015,
       "label": "hud_AreaTelop09",
       "style": 193,
-      "name": "Scenic Viewpoint Discovered"
+      "name": "Discovery of Superb View"
     },
     {
       "$id": 3016,
       "label": "hud_AreaTelop10",
       "style": 193,
-      "name": "Miranium Deposit Discovered"
+      "name": "Discovery of Miranium Vein"
     },
     {
       "$id": 3017,
@@ -18120,7 +18120,7 @@
       "$id": 3018,
       "label": "hud_AreaTelop12",
       "style": 193,
-      "name": "Region Discovered"
+      "name": "Discovery of Zone"
     },
     {
       "$id": 3019,
@@ -20412,7 +20412,7 @@
       "$id": 3400,
       "label": "room_ClassChange05",
       "style": 183,
-      "name": "Current Rank:"
+      "name": "RANK"
     },
     {
       "$id": 3401,
@@ -20796,13 +20796,13 @@
       "$id": 3464,
       "label": "hud_SquadMissionHUD_04",
       "style": 30,
-      "name": "Hunt: %s (%d)"
+      "name": "Hunt: %s Species (%d)"
     },
     {
       "$id": 3465,
       "label": "hud_SquadMissionHUD_05",
       "style": 30,
-      "name": "Hunt: %s (%d)"
+      "name": "Hunt: %s Genus (%d)"
     },
     {
       "$id": 3466,
@@ -20814,7 +20814,7 @@
       "$id": 3467,
       "label": "hud_SquadMissionHUD_07",
       "style": 30,
-      "name": "Collect: %s (%d)"
+      "name": "Collect: %s Category (%d)"
     },
     {
       "$id": 3468,
@@ -24036,7 +24036,7 @@
       "$id": 4004,
       "label": "menu_program_MultiQuestOrder22",
       "style": 37,
-      "name": "World Record (as of 0:00 each day, refreshed at login)"
+      "name": "World Records (Tallied around midnight daily; updated\nat login)"
     },
     {
       "$id": 4005,
@@ -24372,7 +24372,7 @@
       "$id": 4060,
       "label": "menu_program_MultiQuestOrder78",
       "style": 152,
-      "name": "Please claim battle spoils at\nthe Network Console first."
+      "name": "The World Enemy battle results\nare in. You cannot accept\ninvitations until you settle the\nresults."
     },
     {
       "$id": 4061,
@@ -24498,7 +24498,7 @@
       "$id": 4081,
       "label": "menu_program_MultiQuestResult03",
       "style": 188,
-      "name": "Online Mission"
+      "name": "Multi Mission"
     },
     {
       "$id": 4082,
@@ -24540,7 +24540,7 @@
       "$id": 4088,
       "label": "menu_program_MultiQuestResult10",
       "style": 152,
-      "name": "You will be assessed based on the number\nof World Enemy RP you can claim.\nThe awarded points are doubled when\na World Enemy is defeated."
+      "name": "Your rating is based on how much RP you\nreduce.\nIt doubles if the World Enemy is\ndefeated."
     },
     {
       "$id": 4089,
@@ -24858,7 +24858,7 @@
       "$id": 4141,
       "label": "menu_program_DollGarage_Dialog_SLV_Disposal",
       "style": 152,
-      "name": "Any currently equipped weapons, armor, and\naugments will also be lost. Proceed anyway?"
+      "name": "Equipped weapons, the frame and Augments\nwill be discarded too. Proceed?"
     },
     {
       "$id": 4142,
@@ -25686,7 +25686,7 @@
       "$id": 4279,
       "label": "common_SquadSelect_tobatsuhelptxt",
       "style": 78,
-      "name": "Your request to join this squad has been approved.\nHelp further Mira's conquest by defeating dangerous indigens!"
+      "name": "Your squad membership has been accepted. Defeat dangerous\nindigenous creatures and explore planet Mira!"
     },
     {
       "$id": 4280,
@@ -25710,13 +25710,13 @@
       "$id": 4283,
       "label": "common_SquadSelect_lastmenacehelptxt",
       "style": 114,
-      "name": "A global nemesis has emerged to terrorize Mira!\nAccess the Network Console in the BLADE Home\nfor more information on how to counter this threat."
+      "name": "The last threat to humanity's colonization of Mira\nhas appeared. Access the Network Console in BLADE\nHome."
     },
     {
       "$id": 4284,
       "label": "common_SquadSelect_clpsearchsquad_E",
       "style": 20,
-      "name": "Lifepoint Squads\n"
+      "name": "Search LP Squad\n"
     },
     {
       "$id": 4285,
@@ -25782,13 +25782,13 @@
       "$id": 4295,
       "label": "menu_program_NewAvatarMake148",
       "style": 71,
-      "name": "Exit without saving?"
+      "name": "Discard your edits and exit?"
     },
     {
       "$id": 4296,
       "label": "menu_program_WorksGuide21",
       "style": 88,
-      "name": "Bonding requirements not met."
+      "name": "You do not meet the Bonding Rank\nrequirement."
     },
     {
       "$id": 4297,
@@ -26622,7 +26622,7 @@
       "$id": 4435,
       "label": "menu_program_WorksGuide24",
       "style": 88,
-      "name": "You cannot accept this mission as your current party exceeds the maximum party size."
+      "name": "You cannot accept this quest because your battle party exceeds the member limit."
     },
     {
       "$id": 4436,
@@ -27132,7 +27132,7 @@
       "$id": 4520,
       "label": "menu_Option_HUDSET_Reset",
       "style": 152,
-      "name": "Restore all display settings\nto their default values?"
+      "name": "Reset HUD settings to defaults?"
     },
     {
       "$id": 4521,
@@ -27306,7 +27306,7 @@
       "$id": 4549,
       "label": "menu_program_NewAvatarMake149",
       "style": 152,
-      "name": "Discard changes and return to previous menu?"
+      "name": "Discard your edits and return to the initial\nsetup screen?"
     },
     {
       "$id": 4550,
@@ -27444,7 +27444,7 @@
       "$id": 4572,
       "label": "menu_Option_AutoPowerOff_Save",
       "style": 172,
-      "name": "Save these settings?\nYou can change them again later\nfrom the Settings menu."
+      "name": "Save this setting?\nYou can change it later in\nOptions even if you do not save\nit now."
     },
     {
       "$id": 4573,
@@ -27528,7 +27528,7 @@
       "$id": 4586,
       "label": "SquadMissionHUD_CtrInfo",
       "style": 14,
-      "name": "[ST:icon p1=l ]  Task Details"
+      "name": "[ST:icon p1=l ] Mission Details"
     },
     {
       "$id": 4587,
@@ -28086,7 +28086,7 @@
       "$id": 4679,
       "label": "Eff_Message_LevelUp_06",
       "style": 186,
-      "name": "EXP"
+      "name": "Inner EXP"
     },
     {
       "$id": 4680,
@@ -28098,7 +28098,7 @@
       "$id": 4681,
       "label": "Eff_Message_LevelUp_08",
       "style": 197,
-      "name": "Level Up!"
+      "name": "Inner Lv. Up!"
     },
     {
       "$id": 4682,
@@ -28134,7 +28134,7 @@
       "$id": 4687,
       "label": "hud_BtnChallenge_103",
       "style": 187,
-      "name": "Hold on!"
+      "name": "Holding !"
     },
     {
       "$id": 4688,
@@ -28188,13 +28188,13 @@
       "$id": 4696,
       "label": "menu_program_Tips_Error01",
       "style": 75,
-      "name": "There is nothing to display here yet."
+      "name": "Not registered."
     },
     {
       "$id": 4697,
       "label": "menu_program_Tips_Error02",
       "style": 75,
-      "name": "There is nothing to display here yet."
+      "name": "Not registered."
     },
     {
       "$id": 4698,
@@ -28380,7 +28380,7 @@
       "$id": 4728,
       "label": "menu_program_CurrentPurpose02",
       "style": 14,
-      "name": "Segment Recon"
+      "name": "Segment Topics"
     },
     {
       "$id": 4729,
@@ -28434,13 +28434,13 @@
       "$id": 4737,
       "label": "menu_program_CurrentPurpose_Cap03",
       "style": 171,
-      "name": "Segment Recon Unavailable"
+      "name": "No Segment Topics."
     },
     {
       "$id": 4738,
       "label": "menu_program_CurrentPurpose_Cap04",
       "style": 171,
-      "name": "Set materials to be tracked\nat the AM terminal."
+      "name": "Register Material Tracking\ntargets at the Arms\nManufacturers terminal."
     },
     {
       "$id": 4739,
@@ -28548,7 +28548,7 @@
       "$id": 4756,
       "label": "menu_program_OGC_Guide_02",
       "style": 16,
-      "name": "[ST:icon p1=mns_l ] Overclock Guidance"
+      "name": "[ST:icon p1=mns_l ] Show Overclock Guide"
     },
     {
       "$id": 4757,
@@ -28824,7 +28824,7 @@
       "$id": 4802,
       "label": "menu_program_PopUp_huge08",
       "style": 152,
-      "name": "There is no space in your party.\nRemove a member first."
+      "name": "Your battle party is full.\nRemove a battle member first."
     },
     {
       "$id": 4803,
@@ -28836,7 +28836,7 @@
       "$id": 4804,
       "label": "menu_program_PopUp_huge10",
       "style": 152,
-      "name": "Your avatar is already being automatically\nregistered, as per System > Settings > Online >\nAuto-register Avatar. Do you want to update\nyour avatar registration manually right now?"
+      "name": "Automatic avatar registration is ON in Options.\nRegister now?"
     },
     {
       "$id": 4805,
@@ -28848,7 +28848,7 @@
       "$id": 4806,
       "label": "menu_program_PopUp_huge12",
       "style": 152,
-      "name": "Avatar auto-registration is currently disabled.\nWould you like to enable this setting now?\n(You can change this at any time via System >\nSettings > Online > Auto-register Avatar.)"
+      "name": "Automatic avatar registration is OFF. Turn it\nON?\n(You can also change this in Options.)"
     },
     {
       "$id": 4807,
@@ -28860,7 +28860,7 @@
       "$id": 4808,
       "label": "menu_program_PopUp_huge14",
       "style": 152,
-      "name": "Avatar auto-registration has been disabled.\n(You can change this at any time via System > \nSettings > Online > Auto-register Avatar.)"
+      "name": "Automatic avatar registration has been turned\nOFF.\n(You can also change this in Options.)"
     },
     {
       "$id": 4809,
@@ -29016,7 +29016,7 @@
       "$id": 4834,
       "label": "menu_program_PopUp_huge16",
       "style": 152,
-      "name": "Would you like to be given this choice\nwhenever you load the game?\n(You can change this setting at any time\nin Settings.)"
+      "name": "Show this message whenever you load the\ngame?\n(You can change this later in Options.)"
     },
     {
       "$id": 4835,
@@ -29046,7 +29046,7 @@
       "$id": 4839,
       "label": "menu_program_SquadSelect05",
       "style": 113,
-      "name": "You will be matched with a squad that fits\nyour level. Recommended for players who\nwant to enjoy the game at their own pace."
+      "name": "You will automatically be matched with a\nsuitable squad. Recommended for players\nwho enjoy playing at their own pace."
     },
     {
       "$id": 4840,
@@ -29292,7 +29292,7 @@
       "$id": 4880,
       "label": "menu_program_PopUp_huge31",
       "style": 71,
-      "name": "(You can still cancel the order at any point\nbefore the timer reaches zero.)"
+      "name": "You can cancel your retreat before it is\ncarried out."
     },
     {
       "$id": 4881,
@@ -29346,7 +29346,7 @@
       "$id": 4889,
       "label": "menu_program_PopUp_Squad04",
       "style": 191,
-      "name": "Mission Abandoned"
+      "name": "Mission Retire"
     },
     {
       "$id": 4890,
@@ -29514,7 +29514,7 @@
       "$id": 4917,
       "label": "menu_program_PlayerList16",
       "style": 34,
-      "name": "BLADEs Scouted"
+      "name": "Hired BLADEs"
     },
     {
       "$id": 4918,
@@ -29772,7 +29772,7 @@
       "$id": 4960,
       "label": "menu_program_NetworkConsole06",
       "style": 174,
-      "name": "There are currently no online missions\nthat you can join.\n\nMore will be listed as other squad\nmembers take on online missions\nthemselves."
+      "name": "No Multi Missions are currently\navailable to join.\n\nMissions will appear here when other\nsquad members accept them and recruit\nparticipants."
     },
     {
       "$id": 4961,
@@ -29814,13 +29814,13 @@
       "$id": 4967,
       "label": "menu_program_NetworkConsole13",
       "style": 148,
-      "name": "No online missions\ncurrently available."
+      "name": "No Multi Missions are currently\navailable to accept."
     },
     {
       "$id": 4968,
       "label": "menu_program_NetworkConsole14",
       "style": 148,
-      "name": "No time attack missions\ncurrently available."
+      "name": "No Time Attack Missions are\ncurrently available to accept."
     },
     {
       "$id": 4969,
@@ -29916,7 +29916,7 @@
       "$id": 4984,
       "label": "menu_program_NetworkConsole25",
       "style": 67,
-      "name": "The number of material tickets\ndistributed to the rest of the squad."
+      "name": "Number of Material Tickets\ndistributed to the squad"
     },
     {
       "$id": 4985,
@@ -30078,7 +30078,7 @@
       "$id": 5011,
       "label": "menu_program_CurrentPurpose_Cap06",
       "style": 171,
-      "name": "Preparing new squad missions.\nPlease wait..."
+      "name": "Preparing new Squad Missions.\n\nPlease wait..."
     },
     {
       "$id": 5012,
@@ -30210,7 +30210,7 @@
       "$id": 5033,
       "label": "menu_program_PopUp_huge47",
       "style": 71,
-      "name": "Set out with the current party?"
+      "name": "Depart with the current battle\nparty?"
     },
     {
       "$id": 5034,
@@ -30450,7 +30450,7 @@
       "$id": 5073,
       "label": "menu_program_PopUp_huge52",
       "style": 152,
-      "name": "This Doll is currently registered, and is\nequipped with items that you've favorited.\nAre you sure you want to sell it?"
+      "name": "This Doll is registered as My Doll and has\nfavorited equipment. Sell anyway?"
     },
     {
       "$id": 5074,
@@ -30468,7 +30468,7 @@
       "$id": 5076,
       "label": "menu_program_PopUp_huge55",
       "style": 152,
-      "name": "Abandon this mission?\n(If the host player leaves, the entire mission\nwill be called off.)"
+      "name": "Leave this mission?\n(If the player who accepted it leaves, the\nmission will disband.)"
     },
     {
       "$id": 5077,
@@ -30480,7 +30480,7 @@
       "$id": 5078,
       "label": "menu_program_PopUp_huge57",
       "style": 152,
-      "name": "Remove one of this item from your inventory\nand register it in the Collepedia?\n[ST:col p1=red ](It is needed for a quest in progress.)"
+      "name": "Use one to register it in the Collepedia?\n[ST:col p1=red ](This item is required for a quest.)"
     },
     {
       "$id": 5079,
@@ -30666,7 +30666,7 @@
       "$id": 5109,
       "label": "menu_program_DropResult12",
       "style": 18,
-      "name": "[ST:icon p1=a_l ]: Select/Deselect"
+      "name": "[ST:icon p1=a_l ] Obtain/Sell"
     },
     {
       "$id": 5110,
@@ -30684,7 +30684,7 @@
       "$id": 5112,
       "label": "menu_program_CockpitMode01",
       "style": 192,
-      "name": "Cockpit Time"
+      "name": "Cockpit Mode"
     },
     {
       "$id": 5113,
@@ -30954,7 +30954,7 @@
       "$id": 5157,
       "label": "menu_program_OperationGuide_Caption15",
       "style": 67,
-      "name": "Toggle Auto-Camera"
+      "name": "Follow Camera from Behind"
     },
     {
       "$id": 5158,
@@ -30978,7 +30978,7 @@
       "$id": 5161,
       "label": "menu_program_OperationGuide_Caption19",
       "style": 67,
-      "name": "Toggle Target-locked Camera"
+      "name": "Toggle Target Lock"
     },
     {
       "$id": 5162,
@@ -31014,13 +31014,13 @@
       "$id": 5167,
       "label": "menu_program_OperationGuide_Caption25",
       "style": 67,
-      "name": "Target Part (Left)"
+      "name": "Target Appendage (Left)"
     },
     {
       "$id": 5168,
       "label": "menu_program_OperationGuide_Caption26",
       "style": 67,
-      "name": "Target Part (Right)"
+      "name": "Target Appendage (Right)"
     },
     {
       "$id": 5169,
@@ -31056,7 +31056,7 @@
       "$id": 5174,
       "label": "menu_program_OperationGuide_Caption32",
       "style": 67,
-      "name": "Transform\nBoost (During Flight)"
+      "name": "Transform\nBoost (In the Air)"
     },
     {
       "$id": 5175,
@@ -31074,13 +31074,13 @@
       "$id": 5177,
       "label": "menu_program_OperationGuide_Caption35",
       "style": 67,
-      "name": "Jump/Flight Mode (During Jump)/\nAscend (During Flight Mode)"
+      "name": "Jump\nFlight Mode (In the Air) / Ascend\n(Flight Mode)"
     },
     {
       "$id": 5178,
       "label": "menu_program_OperationGuide_Caption36",
       "style": 67,
-      "name": "Free Fall (During Flight)"
+      "name": "Dive (In the Air)"
     },
     {
       "$id": 5179,
@@ -31218,7 +31218,7 @@
       "$id": 5201,
       "label": "menu_program_S_MultiQuestResult02",
       "style": 187,
-      "name": "Mission Failed"
+      "name": "Mission Failure"
     },
     {
       "$id": 5202,
@@ -31410,7 +31410,7 @@
       "$id": 5233,
       "label": "menu_program_QuickRecast01",
       "style": 189,
-      "name": "Quick Cooldown"
+      "name": "Quick Recast"
     },
     {
       "$id": 5234,
@@ -31458,7 +31458,7 @@
       "$id": 5241,
       "label": "menu_program_PopUp_huge62",
       "style": 152,
-      "name": "Your changes have been applied.\nWould you like to additionally back up\nyour avatar data to a slot?"
+      "name": "No free avatar data save slots.\nSave your edits and start the game?"
     },
     {
       "$id": 5242,
@@ -31488,7 +31488,7 @@
       "$id": 5246,
       "label": "menu_program_PopUp_huge64",
       "style": 152,
-      "name": "Your changes have been applied.\nWould you like to additionally back up\nyour avatar data to a slot?"
+      "name": "No free avatar data save slots.\nSave your edits and resume the game?"
     },
     {
       "$id": 5247,
@@ -31590,7 +31590,7 @@
       "$id": 5263,
       "label": "menu_program_PopUp_huge68",
       "style": 71,
-      "name": "Erase all markers of this color?"
+      "name": "All markers of the selected color will be deleted."
     },
     {
       "$id": 5264,
@@ -31614,7 +31614,7 @@
       "$id": 5267,
       "label": "menu_program_PopUp_huge69",
       "style": 71,
-      "name": "Equip the suggested gear?"
+      "name": "Switch to Auto Equip?"
     },
     {
       "$id": 5268,
@@ -31626,7 +31626,7 @@
       "$id": 5269,
       "label": "menu_program_CurrentPurpose06",
       "style": 171,
-      "name": "Look for an FN Spot nearby and\ninstall a data probe there."
+      "name": "Find a nearby FN Spot and install a\nData Probe."
     },
     {
       "$id": 5270,
@@ -31668,7 +31668,7 @@
       "$id": 5276,
       "label": "menu_program_CurrentPurpose13",
       "style": 24,
-      "name": "[ST:icon p1=l_l ] + [ST:icon p1=y_l ] Show Start Point"
+      "name": "[ST:icon p1=l_l ] + [ST:icon p1=y_l ] Show Quest Start"
     },
     {
       "$id": 5277,
@@ -31746,19 +31746,19 @@
       "$id": 5289,
       "label": "menu_program_PopUp_huge73",
       "style": 152,
-      "name": "This frame will be scrapped. Are you sure?\n(Frame augments and items equipped to it\nwill be kept.)"
+      "name": "Discard this Doll frame?\n(Frame Augments and equipped items will be\nunequipped.)"
     },
     {
       "$id": 5290,
       "label": "menu_program_QuestAcceptance03",
       "style": 100,
-      "name": "For this mission, your\nparty must consist of\nyou, Elma, and Lin."
+      "name": "Elma and Lin required when accepting.\nNo other members allowed."
     },
     {
       "$id": 5291,
       "label": "menu_program_PopUp_huge74",
       "style": 152,
-      "name": "Some actions will be restricted while this\nmission is active. Are you sure?"
+      "name": "Some actions will be restricted once you\naccept this quest. Proceed?"
     },
     {
       "$id": 5292,
@@ -31956,7 +31956,7 @@
       "$id": 5324,
       "label": "menu_program_PopUp_huge75",
       "style": 152,
-      "name": "These settings are not compatible\nwith the current voice language.\nPlease select a different voice."
+      "name": "The voice language differs from your\noptions.\nSelect the voice to use."
     },
     {
       "$id": 5325,
@@ -32010,7 +32010,7 @@
       "$id": 5333,
       "label": "menu_program_PopUp_huge79",
       "style": 71,
-      "name": "There is no space in your party.\nRemove a member first."
+      "name": "No space in your battle party.\nRemove a battle member."
     },
     {
       "$id": 5334,
@@ -32022,13 +32022,13 @@
       "$id": 5335,
       "label": "menu_program_CurrentPurpose15",
       "style": 187,
-      "name": "Navigation Ball On"
+      "name": "Navi On"
     },
     {
       "$id": 5336,
       "label": "menu_program_CurrentPurpose16",
       "style": 187,
-      "name": "Navigation Ball Off"
+      "name": "Navi Off"
     },
     {
       "$id": 5337,
@@ -32058,7 +32058,7 @@
       "$id": 5341,
       "label": "menu_program_PopUp_CompanyLevelUp01",
       "style": 191,
-      "name": "AM Level Up!"
+      "name": "Company Level Up !"
     },
     {
       "$id": 5342,
@@ -32082,13 +32082,13 @@
       "$id": 5345,
       "label": "menu_program_CombatTraining02",
       "style": 195,
-      "name": "Begin!"
+      "name": "Damage Trial Start"
     },
     {
       "$id": 5346,
       "label": "menu_program_CombatTraining03",
       "style": 197,
-      "name": "Challenge Over"
+      "name": "Damage Trial Finish"
     },
     {
       "$id": 5347,
@@ -32130,49 +32130,49 @@
       "$id": 5353,
       "label": "menu_program_CombatTraining10",
       "style": 221,
-      "name": "1 Minute"
+      "name": "1:00"
     },
     {
       "$id": 5354,
       "label": "menu_program_CombatTraining11",
       "style": 221,
-      "name": "2 Minutes"
+      "name": "2:00"
     },
     {
       "$id": 5355,
       "label": "menu_program_CombatTraining12",
       "style": 221,
-      "name": "3 Minutes"
+      "name": "3:00"
     },
     {
       "$id": 5356,
       "label": "menu_program_CombatTraining13",
       "style": 221,
-      "name": "4 Minutes"
+      "name": "4:00"
     },
     {
       "$id": 5357,
       "label": "menu_program_CombatTraining14",
       "style": 221,
-      "name": "5 Minutes"
+      "name": "5:00"
     },
     {
       "$id": 5358,
       "label": "menu_program_CombatTraining15",
       "style": 221,
-      "name": "6 Minutes"
+      "name": "6:00"
     },
     {
       "$id": 5359,
       "label": "menu_program_CombatTraining16",
       "style": 221,
-      "name": "7 Minutes"
+      "name": "7:00"
     },
     {
       "$id": 5360,
       "label": "menu_program_CombatTraining17",
       "style": 221,
-      "name": "8 Minutes"
+      "name": "8:00"
     },
     {
       "$id": 5361,
@@ -32376,7 +32376,7 @@
       "$id": 5394,
       "label": "menu_program_PopUp_huge86",
       "style": 152,
-      "name": "This frame and items equipped to it will be\nscrapped. Are you sure?\n(Frame augments and Doll augments\nwill be kept.)"
+      "name": "Discard the Doll frame and equipped items?\n(Frame and Doll Augments will be\nunequipped.)"
     },
     {
       "$id": 5395,
@@ -32400,19 +32400,19 @@
       "$id": 5398,
       "label": "menu_program_S_Shop03",
       "style": 72,
-      "name": "Purchase weapons for your party members.\nDevelop AMs to expand the selection."
+      "name": "Buy Inner weapons here.\nSupport Arms Manufacturers to expand the\nselection."
     },
     {
       "$id": 5399,
       "label": "menu_program_S_Shop04",
       "style": 72,
-      "name": "Purchase armor for your party members.\nDevelop AMs to expand the selection."
+      "name": "Buy Inner armor here.\nSupport Arms Manufacturers to expand\nthe selection."
     },
     {
       "$id": 5400,
       "label": "menu_program_S_Shop05",
       "style": 72,
-      "name": "Purchase Doll frames with minimal equipment."
+      "name": "Buy Doll frames (Doll bodies) with minimal equipment."
     },
     {
       "$id": 5401,
@@ -32460,7 +32460,7 @@
       "$id": 5408,
       "label": "menu_program_OperationGuide_Caption39",
       "style": 67,
-      "name": "Quick Cooldown"
+      "name": "Quick Recast"
     },
     {
       "$id": 5409,
@@ -32484,7 +32484,7 @@
       "$id": 5412,
       "label": "menu_program_SoulVoice02",
       "style": 187,
-      "name": "[ST:col p1=red ]Not editable"
+      "name": "[ST:col p1=red ]non-editable"
     },
     {
       "$id": 5413,
@@ -32508,7 +32508,7 @@
       "$id": 5416,
       "label": "menu_program_CurrentPurpose17",
       "style": 171,
-      "name": "Segment recon data unavailable."
+      "name": "Unable to retrieve Segment Topic information."
     },
     {
       "$id": 5417,
@@ -32556,7 +32556,7 @@
       "$id": 5424,
       "label": "menu_program_DropResult14",
       "style": 65,
-      "name": "[ST:col p1=red ]Sell all items."
+      "name": "[ST:col p1=red ]All items will be sold"
     },
     {
       "$id": 5425,
@@ -32592,13 +32592,13 @@
       "$id": 5430,
       "label": "menu_program_MainMenu_under05",
       "style": 186,
-      "name": "EXP"
+      "name": "Inner EXP"
     },
     {
       "$id": 5431,
       "label": "menu_program_MainMenu_under06",
       "style": 181,
-      "name": "Rank"
+      "name": "Rank."
     },
     {
       "$id": 5432,
@@ -32862,7 +32862,7 @@
       "$id": 5475,
       "label": "menu_program_PopUp_huge89",
       "style": 152,
-      "name": "Participate in this mission?\n[ST:col p1=red ](If you're in offline mode, your results will not\nbe reflected in the world record rankings.)"
+      "name": "Join this mission?\n[ST:col p1=red ](Time Attack records earned offline will not\ncount toward rankings or world records.)"
     },
     {
       "$id": 5476,
@@ -33018,25 +33018,25 @@
       "$id": 5501,
       "label": "menu_program_CurrentPurpose_Warning06",
       "style": 108,
-      "name": "You cannot use the Navigation Ball for\nsegment recon."
+      "name": "Navigation is unavailable for Segment\nTopics."
     },
     {
       "$id": 5502,
       "label": "menu_program_CurrentPurpose_Warning07",
       "style": 108,
-      "name": "No materials are being tracked."
+      "name": "No Material Tracking targets registered."
     },
     {
       "$id": 5503,
       "label": "menu_program_CurrentPurpose_Warning08",
       "style": 108,
-      "name": "Rare Resources cannot be tracked\nin the navigation panel.\n(Obtain them via FrontierNET.)"
+      "name": "Navigation is unavailable for Rare\nResources.\n(Mine them via FrontierNET.)"
     },
     {
       "$id": 5504,
       "label": "menu_program_CurrentPurpose_Warning09",
       "style": 108,
-      "name": "The tracked materials have already\nbeen obtained."
+      "name": "Material Tracking objective already\ncomplete."
     },
     {
       "$id": 5505,
@@ -33066,7 +33066,7 @@
       "$id": 5509,
       "label": "menu_program_CurrentPurpose_Warning14",
       "style": 108,
-      "name": "The tracked materials could not\nbe found."
+      "name": "Material Tracking navigation target\nnot found."
     },
     {
       "$id": 5510,
@@ -33078,19 +33078,19 @@
       "$id": 5511,
       "label": "menu_program_CurrentPurpose_Warning16",
       "style": 108,
-      "name": "No squad missions are available.\n(Go online to take part in squad missions.)"
+      "name": "No Squad Missions registered.\n(They are registered when you connect\nonline.)"
     },
     {
       "$id": 5512,
       "label": "menu_program_CurrentPurpose_Warning17",
       "style": 108,
-      "name": "New squad missions will be available\nshortly. Please hold..."
+      "name": "Preparing a new Squad Mission.\nPlease wait..."
     },
     {
       "$id": 5513,
       "label": "menu_program_CurrentPurpose_Warning18",
       "style": 108,
-      "name": "All squad mission objectives have already\nbeen achieved."
+      "name": "Squad Mission objective already complete."
     },
     {
       "$id": 5514,
@@ -33102,7 +33102,7 @@
       "$id": 5515,
       "label": "menu_program_KizunaTalk02",
       "style": 67,
-      "name": "(Note: The member cannot be in the\nactive party. Please check conditions.)"
+      "name": "(Remove the specified character from\nyour battle party.)"
     },
     {
       "$id": 5516,
@@ -33168,7 +33168,7 @@
       "$id": 5526,
       "label": "menu_program_PopUp_huge97",
       "style": 71,
-      "name": "Close Union rewards screen\nand collect all rewards?"
+      "name": "Close Union Rewards?"
     },
     {
       "$id": 5527,
@@ -33192,7 +33192,7 @@
       "$id": 5530,
       "label": "menu_program_OperationGuide_Caption42",
       "style": 67,
-      "name": "Command Shortcut:\nDo as you please!"
+      "name": "Command Shortcut:\nUse Your Own Judgment!"
     },
     {
       "$id": 5531,
@@ -33204,7 +33204,7 @@
       "$id": 5532,
       "label": "menu_program_OperationGuide_Caption44",
       "style": 67,
-      "name": "Command Shortcut:\nKeep your tension up!"
+      "name": "Command Shortcut:\nMaintain Tension!"
     },
     {
       "$id": 5533,
@@ -33300,7 +33300,7 @@
       "$id": 5548,
       "label": "menu_program_OGC_12",
       "style": 182,
-      "name": "Hits"
+      "name": "Hit"
     },
     {
       "$id": 5549,
@@ -33342,19 +33342,19 @@
       "$id": 5555,
       "label": "menu_program_OGC_Damage_03",
       "style": 183,
-      "name": "Total Damage"
+      "name": "TOTAL"
     },
     {
       "$id": 5556,
       "label": "menu_program_OGC_Damage_04",
       "style": 193,
-      "name": "Total Party Damage"
+      "name": "PARTY TOTAL"
     },
     {
       "$id": 5557,
       "label": "menu_program_PopUp_huge102",
       "style": 152,
-      "name": "Accept this mission?\n[ST:col p1=red ](You're playing in offline mode, so your\nresults will not be uploaded to the rankings.)"
+      "name": "Accept this mission?\n[ST:col p1=red ](Time Attack records earned offline will\nnot be registered in the rankings.)"
     },
     {
       "$id": 5558,

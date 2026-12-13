@@ -18,7 +18,7 @@
       "$id": 1,
       "label": "qev095101_MSG0001",
       "style": 1,
-      "name": "I have a top-secret mission for you, [ST:playername ].[ST:wait ]"
+      "name": "[ST:playername ]-san, I have a top-secret mission for you.[ST:wait ]"
     },
     {
       "$id": 2,
@@ -30,19 +30,19 @@
       "$id": 3,
       "label": "qev095101_JNK0010",
       "style": 4,
-      "name": "Ask about Mission"
+      "name": "Interested"
     },
     {
       "$id": 4,
       "label": "qev095101_SEL0011",
       "style": 3,
-      "name": "Press Stella for a detailed briefing."
+      "name": "Ask for the details of the mission."
     },
     {
       "$id": 5,
       "label": "qev095101_JNK0020",
       "style": 4,
-      "name": "Ask about Stella"
+      "name": "Question"
     },
     {
       "$id": 6,
@@ -54,7 +54,7 @@
       "$id": 7,
       "label": "qev095101_MSG0003",
       "style": 1,
-      "name": "Zero hesitation. You\nBLADEs don't mess around.[ST:wait ]"
+      "name": "Just what I'd expect from a brave BLADE.\nYou're eager to get started.[ST:wait ]"
     },
     {
       "$id": 8,
@@ -78,7 +78,7 @@
       "$id": 11,
       "label": "qev095101_MSG0007",
       "style": 1,
-      "name": "Just think of me as your friendly\nneighborhood message girl.[ST:wait ]"
+      "name": "I'm basically a messenger girl.[ST:wait ]"
     },
     {
       "$id": 12,
@@ -96,25 +96,25 @@
       "$id": 14,
       "label": "qev095101_MSG0010",
       "style": 1,
-      "name": "Perhaps you're familiar with the Bias\nvillage in southern Valley of Oblivion?[ST:wait ]"
+      "name": "Did you know there's a Bias settlement\nin the south of Valley of Oblivion?[ST:wait ]"
     },
     {
       "$id": 15,
       "label": "qev095101_MSG0011",
       "style": 1,
-      "name": "We've learned there are xenoforms in that\nvillage being held as forced laborers.[ST:wait ]"
+      "name": "Apparently,\nsome people are being forced to work there.[ST:wait ]"
     },
     {
       "$id": 16,
       "label": "qev095101_MSG0012",
       "style": 1,
-      "name": "They are neither human nor Nopon—it's\nan entirely new alien race.[ST:wait ]"
+      "name": "They're neither Earthlings nor Nopon,\nbut an entirely different alien race.[ST:wait ]"
     },
     {
       "$id": 17,
       "label": "qev095101_MSG0013",
       "style": 1,
-      "name": "If we can free them and win them\nover to our side, we stand to gain\na mountain of intel on the Bias.[ST:wait ]"
+      "name": "If we can rescue them and get\nthem on our side, they should be\nable to tell us about the Bias.[ST:wait ]"
     },
     {
       "$id": 18,
@@ -126,7 +126,7 @@
       "$id": 19,
       "label": "qev095101_MSG0015",
       "style": 1,
-      "name": "You can see how this opportunity\nis too tasty for us to pass up.\nSo, how about it then?[ST:wait ]"
+      "name": "We can't let this opportunity slip away,\ncan we?[ST:wait ]"
     },
     {
       "$id": 20,
@@ -138,7 +138,7 @@
       "$id": 21,
       "label": "qev095101_MSG0017",
       "style": 1,
-      "name": "Judging from our maps, this is a\npretty large Bias settlement, so\nexpect some heavy resistance.[ST:wait ]"
+      "name": "Judging from the map,\nthat Bias settlement is enormous.\nYou'll likely face plenty of enemies.[ST:wait ]"
     },
     {
       "$id": 22,
@@ -162,7 +162,7 @@
       "$id": 25,
       "label": "qev095101_MSG0021",
       "style": 1,
-      "name": "Your job is to liberate\nthem, whatever the cost.[ST:wait ]"
+      "name": "Please rescue them![ST:wait ]"
     },
     {
       "$id": 26,
@@ -174,7 +174,7 @@
       "$id": 27,
       "label": "qev095101_MSG0023",
       "style": 1,
-      "name": "Dammit! How did they break\nthrough our defenses?! We\nneed the Avalanche here NOW![ST:wait ]"
+      "name": "We let Bias infiltrate NLA...\nI have to call Avalanche immediately![ST:wait ]"
     },
     {
       "$id": 28,
@@ -216,7 +216,7 @@
       "$id": 34,
       "label": "qev095101_MSG0026",
       "style": 1,
-      "name": "But they're BIAS! We can't\nlet bloodthirsty animals like\nthat just waltz in here and—[ST:wait ]"
+      "name": "But they are Bias! They are so violent...![ST:wait ]"
     },
     {
       "$id": 35,
@@ -228,7 +228,7 @@
       "$id": 36,
       "label": "qev095101_MSG0028",
       "style": 1,
-      "name": "We are Tree Clan. We fight Cavern Clan.[ST:wait ]"
+      "name": "We are the Tree Clan,\na people opposed to the Cavern Clan.[ST:wait ]"
     },
     {
       "$id": 37,
@@ -246,7 +246,7 @@
       "$id": 39,
       "label": "qev095101_MSG0031",
       "style": 1,
-      "name": "So the tribes are called\nCavern Clan and Tree Clan.[ST:wait ]"
+      "name": "The Cavern Clan and the Tree Clan...[ST:wait ]"
     },
     {
       "$id": 40,
@@ -276,13 +276,13 @@
       "$id": 44,
       "label": "qev095101_MSG0036",
       "style": 1,
-      "name": "I'll also inform Defense Secretary\nNagi and the others, and take care\nof the necessary paperwork.[ST:wait ]"
+      "name": "I'll speak to Nagi and the others.\nLet's get the paperwork started.[ST:wait ]"
     },
     {
       "$id": 45,
       "label": "qev095101_MSG0037",
       "style": 1,
-      "name": "I give thanks to Great\nTree. And to Earth aliens![ST:wait ]"
+      "name": "I thank the Spirit of the Great\nTree and the Earthlings, zo![ST:wait ]"
     },
     {
       "$id": 46,
@@ -294,7 +294,7 @@
       "$id": 47,
       "label": "qev095101_MSG0039",
       "style": 1,
-      "name": "Does it win Tree Clan\nfreedom? Then I will help.[ST:wait ]"
+      "name": "I'll gladly help if it means restoring\nthe Tree Clan's standing, zo![ST:wait ]"
     },
     {
       "$id": 48,
@@ -312,13 +312,13 @@
       "$id": 50,
       "label": "qev095101_MSG0042",
       "style": 1,
-      "name": "My name is Stella. If there is\nanything you need, please don't\nhesitate to mention it, Mr...um...Bias.[ST:wait ]"
+      "name": "I'm Stella. If there's anything you need,\njust ask me... Um...[ST:wait ]"
     },
     {
       "$id": 51,
       "label": "qev095101_MSG0043",
       "style": 1,
-      "name": "I am Sevvy Bergazas. Proud\nleader of Tree Clan![ST:wait ]"
+      "name": "I am Sevvy Bergazas,\nchief of the proud Tree Clan, da![ST:wait ]"
     },
     {
       "$id": 52,

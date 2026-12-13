@@ -18,7 +18,7 @@
       "$id": 1,
       "label": "tev000793_MSG0001",
       "style": 1,
-      "name": "Hey, [ST:playername ]. You see what's\ngoing on over there?[ST:wait ]"
+      "name": "Hey, [ST:playername ]![ST:wait ]"
     },
     {
       "$id": 2,
@@ -48,25 +48,25 @@
       "$id": 6,
       "label": "tev000793_JNK0020",
       "style": 4,
-      "name": "Preach Tolerance"
+      "name": "Accept"
     },
     {
       "$id": 7,
       "label": "tev000793_SEL0021",
       "style": 3,
-      "name": "Ask Doug to explore the merits of the xenoforms' ways."
+      "name": "Agree the aliens have a point about using it that way"
     },
     {
       "$id": 8,
       "label": "tev000793_MSG0004",
       "style": 1,
-      "name": "Nope! Nope nope nope. Not gonna happen.[ST:wait ]"
+      "name": "I'll pass.[ST:wait ]"
     },
     {
       "$id": 9,
       "label": "tev000793_MSG0005",
       "style": 1,
-      "name": "If I start teaching 'em how\nto play, they'll be all over\nme. There'd be no end to it![ST:wait ]"
+      "name": "If I taught them, I'd become popular\novernight, wouldn't I?[ST:wait ]"
     },
     {
       "$id": 10,
@@ -84,13 +84,13 @@
       "$id": 12,
       "label": "tev000793_MSG0008",
       "style": 1,
-      "name": "So you're saying I should think of tennis\nlike a deck of cards? Something with a common\nset of pieces, but lots of ways to play?[ST:wait ]"
+      "name": "It's like a deck of cards. One set of\nequipment, but lots of ways to play\nwith it.[ST:wait ]"
     },
     {
       "$id": 13,
       "label": "tev000793_MSG0009",
       "style": 1,
-      "name": "I don't know if I buy that, but if\nthey're having fun, more power to 'em.[ST:wait ]"
+      "name": "If they're having fun, maybe that's enough.[ST:wait ]"
     },
     {
       "$id": 14,
@@ -156,7 +156,7 @@
       "$id": 24,
       "label": "tev000793_MSG0014",
       "style": 1,
-      "name": "If you can sink a basket while I'm\nblocking you, I'll buy you a drink.[ST:wait ]"
+      "name": "If you score past my block, I'll\ntreat you to something.[ST:wait ]"
     },
     {
       "$id": 25,
@@ -180,7 +180,7 @@
       "$id": 28,
       "label": "tev000793_MSG0018",
       "style": 1,
-      "name": "I'll let you know next time I'll be\nhere. If you're free, come on down![ST:wait ]"
+      "name": "I'll invite you next time. Come along\nif you're free.[ST:wait ]"
     },
     {
       "$id": 29,
@@ -210,13 +210,13 @@
       "$id": 33,
       "label": "tev000793_MSG0023",
       "style": 1,
-      "name": "Well, I'll make sure to tell my fellow\nBLADEs back in the Home that balancing on\ntennis-net posts is blowing up right now.[ST:wait ]"
+      "name": "Okay, I'll tell the other BLADEs when\nI get back.[ST:wait ]"
     },
     {
       "$id": 34,
       "label": "tev000793_MSG0024",
       "style": 1,
-      "name": "That way they won't make\nthe same mistake I did...[ST:wait ]"
+      "name": "Balancing on top of net posts is all\nthe rage in NLA now![ST:wait ]"
     }
   ]
 }

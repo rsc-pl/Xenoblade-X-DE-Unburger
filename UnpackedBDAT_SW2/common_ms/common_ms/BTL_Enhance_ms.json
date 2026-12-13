@@ -60,7 +60,7 @@
       "$id": 8,
       "label": "ARTS_SWORD_SP10_LEV1_CAP",
       "style": 148,
-      "name": "Ignores enemy attribute resistances."
+      "name": "Ignores attribute resistance on hit."
     },
     {
       "$id": 9,
@@ -150,7 +150,7 @@
       "$id": 23,
       "label": "ARTS_KNIFE_SP03_LEV1_CAP",
       "style": 148,
-      "name": "Increases HP by <<enp1>>% and TP by <<enp2>>%.\nAdditionally, sometimes destroys the target."
+      "name": "Increases HP by <<enp1>>% and TP by <<enp2>>%.\nAlso rarely defeats an enemy."
     },
     {
       "$id": 24,
@@ -168,13 +168,13 @@
       "$id": 26,
       "label": "ARTS_KNIFE_SP08_LEV1_CAP",
       "style": 148,
-      "name": "Removes a random buff from the target."
+      "name": "Removes one random buff from the target\non hit."
     },
     {
       "$id": 27,
       "label": "ARTS_KNIFE_SP09_LEV1_CAP",
       "style": 148,
-      "name": "Decreases the target's aura duration\nby <<enp1>> second(s)."
+      "name": "Reduces the target's Aura duration\nby <<enp1>> sec. on hit."
     },
     {
       "$id": 28,
@@ -258,7 +258,7 @@
       "$id": 41,
       "label": "ARTS_SHIELD_SP03_LEV1_CAP",
       "style": 148,
-      "name": "Increases TP by <<enp1>> x Soul Stage."
+      "name": "At Soul Stage 1 or higher,\ngain <<enp1>> x Soul Stage TP."
     },
     {
       "$id": 42,
@@ -420,7 +420,7 @@
       "$id": 68,
       "label": "ARTS_ASSAULT_SP01_LEV1_CAP",
       "style": 148,
-      "name": "Increases TP by <<enp1>> x Soul Stage."
+      "name": "At Soul Stage 1 or higher,\ngain <<enp1>> x Soul Stage TP."
     },
     {
       "$id": 69,
@@ -864,7 +864,7 @@
       "$id": 142,
       "label": "ARTS_PHYCHO_SP02_LEV1_CAP",
       "style": 148,
-      "name": "Deals +<<enp1>>% more damage when\nyou have an aura active."
+      "name": "Deals +<<enp1>>% more damage on hit\nwhen you have an Aura active."
     },
     {
       "$id": 143,
@@ -1320,7 +1320,7 @@
       "$id": 218,
       "label": "CLASS_ASSAULT_SKL06_LEV1_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of\ndealing +<<enp1>>% more damage\nto parts with Melee Arts."
+      "name": "On a Melee Art hit, <<enp0>>% chance\nto boost part damage by +<<enp1>>%."
     },
     {
       "$id": 219,
@@ -1440,19 +1440,19 @@
       "$id": 238,
       "label": "CLASS_SPARTAN_SKL06_LEV1_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of\ninflicting Blaze I when melee\nauto-attacking."
+      "name": "On a melee auto-attack hit,\n<<enp0>>% chance to inflict Blaze I."
     },
     {
       "$id": 239,
       "label": "CLASS_SPARTAN_SKL06_LEV3_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of\ninflicting Blaze II when melee\nauto-attacking."
+      "name": "On a melee auto-attack hit,\n<<enp0>>% chance to inflict Blaze II."
     },
     {
       "$id": 240,
       "label": "CLASS_SPARTAN_SKL06_LEV5_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of\ninflicting Blaze III when melee\nauto-attacking."
+      "name": "On a melee auto-attack hit,\n<<enp0>>% chance to inflict Blaze III."
     },
     {
       "$id": 241,
@@ -1482,7 +1482,7 @@
       "$id": 245,
       "label": "CLASS_SENTINEL_SKL03_LEV1_CAP",
       "style": 148,
-      "name": "Reduces damage by <<enp1>>%\nwhen wielding a shield."
+      "name": "Reduces damage taken by <<enp1>>%\nwhen wielding a shield."
     },
     {
       "$id": 246,
@@ -1494,7 +1494,7 @@
       "$id": 247,
       "label": "CLASS_SENTINEL_SKL05_LEV1_CAP",
       "style": 148,
-      "name": "Extends Topple effects by\n<<enp2>> second(s)."
+      "name": "Extends the duration of Topple\ninflicted by Arts by <<enp2>> sec."
     },
     {
       "$id": 248,
@@ -1554,7 +1554,7 @@
       "$id": 257,
       "label": "CLASS_TWOHAND_SKL03_LEV1_CAP",
       "style": 148,
-      "name": "Reduces an Art's cooldown\nby <<enp1>>% when triggering\na ranged combo."
+      "name": "Reduces the cooldown of the Art used\nby <<enp1>>% when triggering\na ranged combo."
     },
     {
       "$id": 258,
@@ -1596,19 +1596,19 @@
       "$id": 264,
       "label": "CLASS_LONGLANCER_SKL04_LEV1_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nShock I when using Melee Arts."
+      "name": "On a Melee Art hit, <<enp0>>% chance\nto inflict Shock I."
     },
     {
       "$id": 265,
       "label": "CLASS_LONGLANCER_SKL04_LEV3_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nShock II when using Melee Arts."
+      "name": "On a Melee Art hit, <<enp0>>% chance\nto inflict Shock II."
     },
     {
       "$id": 266,
       "label": "CLASS_LONGLANCER_SKL04_LEV5_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nShock III when using Melee Arts."
+      "name": "On a Melee Art hit, <<enp0>>% chance\nto inflict Shock III."
     },
     {
       "$id": 267,
@@ -1656,7 +1656,7 @@
       "$id": 274,
       "label": "CLASS_DARKWATCHER_SKL06_LEV1_CAP",
       "style": 148,
-      "name": "Grants a <<enp1>>% chance of not\nwaking a sleeping enemy when\nattacking with an Art."
+      "name": "On an Art hit, <<enp1>>% chance\nnot to wake a sleeping enemy."
     },
     {
       "$id": 275,
@@ -1668,13 +1668,13 @@
       "$id": 276,
       "label": "CLASS_DARKWATCHER_SKL08_LEV1_CAP",
       "style": 148,
-      "name": "Ether-attribute attacks deal no part damage, but\ndeal +<<enp1>>% damage to the main body."
+      "name": "Ether attacks deal no part damage, but\ndeal +<<enp1>>% more damage to the main body."
     },
     {
       "$id": 277,
       "label": "CLASS_BLASTFENCER_SKL01_LEV1_CAP",
       "style": 148,
-      "name": "Grants a <<enp1>>% chance of not\nwaking a sleeping enemy when\nauto-attacking."
+      "name": "On an auto-attack hit, <<enp1>>% chance\nnot to wake a sleeping enemy."
     },
     {
       "$id": 278,
@@ -1806,7 +1806,7 @@
       "$id": 299,
       "label": "CLASS_ASSASIGN_SKL05_LEV1_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of\nconverting <<enp1>>% of damage dealt\nto HP when melee auto-attacking."
+      "name": "On a melee auto-attack hit, <<enp0>>%\nchance to recover <<enp1>>% of damage\ndealt as HP."
     },
     {
       "$id": 300,
@@ -1818,7 +1818,7 @@
       "$id": 301,
       "label": "CLASS_CRUSEIDER_SKL01_LEV1_CAP",
       "style": 148,
-      "name": "Boosts ranged weapon range\nby <<enp1>>m."
+      "name": "Increases ranged attack range\nby <<enp1>> m."
     },
     {
       "$id": 302,
@@ -1872,7 +1872,7 @@
       "$id": 310,
       "label": "CLASS_CRUSEIDER_SKL06_LEV1_CAP",
       "style": 148,
-      "name": "Boosts TP by <<enp1>> when using\nan Art while in Overclock."
+      "name": "Gain <<enp1>> TP when starting an Art\nduring Overclock."
     },
     {
       "$id": 311,
@@ -1956,7 +1956,7 @@
       "$id": 324,
       "label": "CLASS_GALAXY_SKL02_LEV1_CAP",
       "style": 148,
-      "name": "Reduces an Art's cooldown by\n<<enp1>>% when triggering a\nmelee combo."
+      "name": "Reduces the cooldown of the Art used\nby <<enp1>>% when triggering\na melee combo."
     },
     {
       "$id": 325,
@@ -2208,7 +2208,7 @@
       "$id": 366,
       "label": "ITM_SKL_IN_CTM_RNG01_CAP",
       "style": 148,
-      "name": "Boosts ranged weapon range by <<enp1>>m."
+      "name": "Increases ranged attack range\nby <<enp1>> m."
     },
     {
       "$id": 367,
@@ -2358,7 +2358,7 @@
       "$id": 391,
       "label": "ITM_SKL_IN_REG_TIME01_CAP",
       "style": 148,
-      "name": "Reduces the duration of debuffs by <<enp1>>%."
+      "name": "Reduces the duration of debuffs\nyou receive by <<enp1>>%."
     },
     {
       "$id": 392,
@@ -2520,1243 +2520,1243 @@
       "$id": 418,
       "label": "ITM_SKL_IN_F_AT_BLACK01_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBlack Sight I when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Black Sight I."
     },
     {
       "$id": 419,
       "label": "ITM_SKL_IN_F_AT_BLACK012_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBlack Sight I when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Black Sight I."
     },
     {
       "$id": 420,
       "label": "ITM_SKL_IN_F_AT_BLACK013_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBlack Sight I when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Black Sight I."
     },
     {
       "$id": 421,
       "label": "ITM_SKL_IN_F_AT_BLACK014_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBlack Sight I when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Black Sight I."
     },
     {
       "$id": 422,
       "label": "ITM_SKL_IN_F_AT_BLACK015_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBlack Sight I when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Black Sight I."
     },
     {
       "$id": 423,
       "label": "ITM_SKL_IN_F_AT_BLACK06_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBlack Sight II when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Black Sight II."
     },
     {
       "$id": 424,
       "label": "ITM_SKL_IN_F_AT_BLACK062_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBlack Sight II when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Black Sight II."
     },
     {
       "$id": 425,
       "label": "ITM_SKL_IN_F_AT_BLACK063_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBlack Sight II when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Black Sight II."
     },
     {
       "$id": 426,
       "label": "ITM_SKL_IN_F_AT_BLACK064_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBlack Sight II when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Black Sight II."
     },
     {
       "$id": 427,
       "label": "ITM_SKL_IN_F_AT_BLACK065_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBlack Sight II when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Black Sight II."
     },
     {
       "$id": 428,
       "label": "ITM_SKL_IN_F_AT_BLACK11_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBlack Sight III when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Black Sight III."
     },
     {
       "$id": 429,
       "label": "ITM_SKL_IN_F_AT_BLACK112_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBlack Sight III when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Black Sight III."
     },
     {
       "$id": 430,
       "label": "ITM_SKL_IN_F_AT_BLACK113_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBlack Sight III when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Black Sight III."
     },
     {
       "$id": 431,
       "label": "ITM_SKL_IN_F_AT_BLACK114_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBlack Sight III when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Black Sight III."
     },
     {
       "$id": 432,
       "label": "ITM_SKL_IN_F_AT_BLACK115_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBlack Sight III when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Black Sight III."
     },
     {
       "$id": 433,
       "label": "ITM_SKL_IN_F_AT_BLACK16_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBlack Sight IV when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Black Sight IV."
     },
     {
       "$id": 434,
       "label": "ITM_SKL_IN_F_AT_BLACK162_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBlack Sight IV when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Black Sight IV."
     },
     {
       "$id": 435,
       "label": "ITM_SKL_IN_F_AT_BLACK163_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBlack Sight IV when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Black Sight IV."
     },
     {
       "$id": 436,
       "label": "ITM_SKL_IN_F_AT_BLACK164_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBlack Sight IV when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Black Sight IV."
     },
     {
       "$id": 437,
       "label": "ITM_SKL_IN_F_AT_BLACK165_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBlack Sight IV when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Black Sight IV."
     },
     {
       "$id": 438,
       "label": "ITM_SKL_IN_F_AT_POWDN01_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nPower Down I when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Power Down I."
     },
     {
       "$id": 439,
       "label": "ITM_SKL_IN_F_AT_POWDN012_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nPower Down I when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Power Down I."
     },
     {
       "$id": 440,
       "label": "ITM_SKL_IN_F_AT_POWDN013_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nPower Down I when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Power Down I."
     },
     {
       "$id": 441,
       "label": "ITM_SKL_IN_F_AT_POWDN014_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nPower Down I when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Power Down I."
     },
     {
       "$id": 442,
       "label": "ITM_SKL_IN_F_AT_POWDN015_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nPower Down I when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Power Down I."
     },
     {
       "$id": 443,
       "label": "ITM_SKL_IN_F_AT_POWDN06_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nPower Down II when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Power Down II."
     },
     {
       "$id": 444,
       "label": "ITM_SKL_IN_F_AT_POWDN062_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nPower Down II when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Power Down II."
     },
     {
       "$id": 445,
       "label": "ITM_SKL_IN_F_AT_POWDN063_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nPower Down II when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Power Down II."
     },
     {
       "$id": 446,
       "label": "ITM_SKL_IN_F_AT_POWDN064_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nPower Down II when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Power Down II."
     },
     {
       "$id": 447,
       "label": "ITM_SKL_IN_F_AT_POWDN065_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nPower Down II when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Power Down II."
     },
     {
       "$id": 448,
       "label": "ITM_SKL_IN_F_AT_POWDN11_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nPower Down III when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Power Down III."
     },
     {
       "$id": 449,
       "label": "ITM_SKL_IN_F_AT_POWDN112_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nPower Down III when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Power Down III."
     },
     {
       "$id": 450,
       "label": "ITM_SKL_IN_F_AT_POWDN113_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nPower Down III when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Power Down III."
     },
     {
       "$id": 451,
       "label": "ITM_SKL_IN_F_AT_POWDN114_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nPower Down III when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Power Down III."
     },
     {
       "$id": 452,
       "label": "ITM_SKL_IN_F_AT_POWDN115_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nPower Down III when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Power Down III."
     },
     {
       "$id": 453,
       "label": "ITM_SKL_IN_F_AT_POWDN16_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nPower Down IV when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Power Down IV."
     },
     {
       "$id": 454,
       "label": "ITM_SKL_IN_F_AT_POWDN162_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nPower Down IV when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Power Down IV."
     },
     {
       "$id": 455,
       "label": "ITM_SKL_IN_F_AT_POWDN163_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nPower Down IV when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Power Down IV."
     },
     {
       "$id": 456,
       "label": "ITM_SKL_IN_F_AT_POWDN164_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nPower Down IV when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Power Down IV."
     },
     {
       "$id": 457,
       "label": "ITM_SKL_IN_F_AT_POWDN165_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nPower Down IV when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Power Down IV."
     },
     {
       "$id": 458,
       "label": "ITM_SKL_IN_F_AT_PH_DN01_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nPhysical Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Physical Res Down I."
     },
     {
       "$id": 459,
       "label": "ITM_SKL_IN_F_AT_PH_DN012_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nPhysical Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Physical Res Down I."
     },
     {
       "$id": 460,
       "label": "ITM_SKL_IN_F_AT_PH_DN013_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nPhysical Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Physical Res Down I."
     },
     {
       "$id": 461,
       "label": "ITM_SKL_IN_F_AT_PH_DN014_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nPhysical Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Physical Res Down I."
     },
     {
       "$id": 462,
       "label": "ITM_SKL_IN_F_AT_PH_DN015_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nPhysical Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Physical Res Down I."
     },
     {
       "$id": 463,
       "label": "ITM_SKL_IN_F_AT_PH_DN06_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nPhysical Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Physical Res Down II."
     },
     {
       "$id": 464,
       "label": "ITM_SKL_IN_F_AT_PH_DN062_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nPhysical Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Physical Res Down II."
     },
     {
       "$id": 465,
       "label": "ITM_SKL_IN_F_AT_PH_DN063_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nPhysical Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Physical Res Down II."
     },
     {
       "$id": 466,
       "label": "ITM_SKL_IN_F_AT_PH_DN064_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nPhysical Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Physical Res Down II."
     },
     {
       "$id": 467,
       "label": "ITM_SKL_IN_F_AT_PH_DN065_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nPhysical Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Physical Res Down II."
     },
     {
       "$id": 468,
       "label": "ITM_SKL_IN_F_AT_PH_DN11_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nPhysical Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Physical Res Down III."
     },
     {
       "$id": 469,
       "label": "ITM_SKL_IN_F_AT_PH_DN112_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nPhysical Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Physical Res Down III."
     },
     {
       "$id": 470,
       "label": "ITM_SKL_IN_F_AT_PH_DN113_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nPhysical Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Physical Res Down III."
     },
     {
       "$id": 471,
       "label": "ITM_SKL_IN_F_AT_PH_DN114_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nPhysical Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Physical Res Down III."
     },
     {
       "$id": 472,
       "label": "ITM_SKL_IN_F_AT_PH_DN115_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nPhysical Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Physical Res Down III."
     },
     {
       "$id": 473,
       "label": "ITM_SKL_IN_F_AT_PH_DN16_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nPhysical Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Physical Res Down IV."
     },
     {
       "$id": 474,
       "label": "ITM_SKL_IN_F_AT_PH_DN162_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nPhysical Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Physical Res Down IV."
     },
     {
       "$id": 475,
       "label": "ITM_SKL_IN_F_AT_PH_DN163_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nPhysical Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Physical Res Down IV."
     },
     {
       "$id": 476,
       "label": "ITM_SKL_IN_F_AT_PH_DN164_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nPhysical Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Physical Res Down IV."
     },
     {
       "$id": 477,
       "label": "ITM_SKL_IN_F_AT_PH_DN165_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nPhysical Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Physical Res Down IV."
     },
     {
       "$id": 478,
       "label": "ITM_SKL_IN_F_AT_BM_DN01_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBeam Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Beam Res Down I."
     },
     {
       "$id": 479,
       "label": "ITM_SKL_IN_F_AT_BM_DN012_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBeam Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Beam Res Down I."
     },
     {
       "$id": 480,
       "label": "ITM_SKL_IN_F_AT_BM_DN013_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBeam Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Beam Res Down I."
     },
     {
       "$id": 481,
       "label": "ITM_SKL_IN_F_AT_BM_DN014_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBeam Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Beam Res Down I."
     },
     {
       "$id": 482,
       "label": "ITM_SKL_IN_F_AT_BM_DN015_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBeam Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Beam Res Down I."
     },
     {
       "$id": 483,
       "label": "ITM_SKL_IN_F_AT_BM_DN06_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBeam Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Beam Res Down II."
     },
     {
       "$id": 484,
       "label": "ITM_SKL_IN_F_AT_BM_DN062_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBeam Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Beam Res Down II."
     },
     {
       "$id": 485,
       "label": "ITM_SKL_IN_F_AT_BM_DN063_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBeam Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Beam Res Down II."
     },
     {
       "$id": 486,
       "label": "ITM_SKL_IN_F_AT_BM_DN064_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBeam Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Beam Res Down II."
     },
     {
       "$id": 487,
       "label": "ITM_SKL_IN_F_AT_BM_DN065_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBeam Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Beam Res Down II."
     },
     {
       "$id": 488,
       "label": "ITM_SKL_IN_F_AT_BM_DN11_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBeam Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Beam Res Down III."
     },
     {
       "$id": 489,
       "label": "ITM_SKL_IN_F_AT_BM_DN112_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBeam Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Beam Res Down III."
     },
     {
       "$id": 490,
       "label": "ITM_SKL_IN_F_AT_BM_DN113_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBeam Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Beam Res Down III."
     },
     {
       "$id": 491,
       "label": "ITM_SKL_IN_F_AT_BM_DN114_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBeam Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Beam Res Down III."
     },
     {
       "$id": 492,
       "label": "ITM_SKL_IN_F_AT_BM_DN115_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBeam Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Beam Res Down III."
     },
     {
       "$id": 493,
       "label": "ITM_SKL_IN_F_AT_BM_DN16_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBeam Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Beam Res Down IV."
     },
     {
       "$id": 494,
       "label": "ITM_SKL_IN_F_AT_BM_DN162_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBeam Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Beam Res Down IV."
     },
     {
       "$id": 495,
       "label": "ITM_SKL_IN_F_AT_BM_DN163_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBeam Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Beam Res Down IV."
     },
     {
       "$id": 496,
       "label": "ITM_SKL_IN_F_AT_BM_DN164_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBeam Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Beam Res Down IV."
     },
     {
       "$id": 497,
       "label": "ITM_SKL_IN_F_AT_BM_DN165_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBeam Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Beam Res Down IV."
     },
     {
       "$id": 498,
       "label": "ITM_SKL_IN_F_AT_ET_DN01_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nEther Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Ether Res Down I."
     },
     {
       "$id": 499,
       "label": "ITM_SKL_IN_F_AT_ET_DN012_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nEther Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Ether Res Down I."
     },
     {
       "$id": 500,
       "label": "ITM_SKL_IN_F_AT_ET_DN013_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nEther Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Ether Res Down I."
     },
     {
       "$id": 501,
       "label": "ITM_SKL_IN_F_AT_ET_DN014_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nEther Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Ether Res Down I."
     },
     {
       "$id": 502,
       "label": "ITM_SKL_IN_F_AT_ET_DN015_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nEther Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Ether Res Down I."
     },
     {
       "$id": 503,
       "label": "ITM_SKL_IN_F_AT_ET_DN06_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nEther Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Ether Res Down II."
     },
     {
       "$id": 504,
       "label": "ITM_SKL_IN_F_AT_ET_DN062_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nEther Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Ether Res Down II."
     },
     {
       "$id": 505,
       "label": "ITM_SKL_IN_F_AT_ET_DN063_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nEther Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Ether Res Down II."
     },
     {
       "$id": 506,
       "label": "ITM_SKL_IN_F_AT_ET_DN064_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nEther Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Ether Res Down II."
     },
     {
       "$id": 507,
       "label": "ITM_SKL_IN_F_AT_ET_DN065_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nEther Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Ether Res Down II."
     },
     {
       "$id": 508,
       "label": "ITM_SKL_IN_F_AT_ET_DN11_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nEther Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Ether Res Down III."
     },
     {
       "$id": 509,
       "label": "ITM_SKL_IN_F_AT_ET_DN112_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nEther Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Ether Res Down III."
     },
     {
       "$id": 510,
       "label": "ITM_SKL_IN_F_AT_ET_DN113_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nEther Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Ether Res Down III."
     },
     {
       "$id": 511,
       "label": "ITM_SKL_IN_F_AT_ET_DN114_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nEther Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Ether Res Down III."
     },
     {
       "$id": 512,
       "label": "ITM_SKL_IN_F_AT_ET_DN115_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nEther Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Ether Res Down III."
     },
     {
       "$id": 513,
       "label": "ITM_SKL_IN_F_AT_ET_DN16_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nEther Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Ether Res Down IV."
     },
     {
       "$id": 514,
       "label": "ITM_SKL_IN_F_AT_ET_DN162_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nEther Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Ether Res Down IV."
     },
     {
       "$id": 515,
       "label": "ITM_SKL_IN_F_AT_ET_DN163_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nEther Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Ether Res Down IV."
     },
     {
       "$id": 516,
       "label": "ITM_SKL_IN_F_AT_ET_DN164_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nEther Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Ether Res Down IV."
     },
     {
       "$id": 517,
       "label": "ITM_SKL_IN_F_AT_ET_DN165_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nEther Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Ether Res Down IV."
     },
     {
       "$id": 518,
       "label": "ITM_SKL_IN_F_AT_FR_DN01_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nHeat Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Heat Res Down I."
     },
     {
       "$id": 519,
       "label": "ITM_SKL_IN_F_AT_FR_DN012_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nHeat Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Heat Res Down I."
     },
     {
       "$id": 520,
       "label": "ITM_SKL_IN_F_AT_FR_DN013_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nHeat Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Heat Res Down I."
     },
     {
       "$id": 521,
       "label": "ITM_SKL_IN_F_AT_FR_DN014_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nHeat Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Heat Res Down I."
     },
     {
       "$id": 522,
       "label": "ITM_SKL_IN_F_AT_FR_DN015_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nHeat Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Heat Res Down I."
     },
     {
       "$id": 523,
       "label": "ITM_SKL_IN_F_AT_FR_DN06_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nHeat Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Heat Res Down II."
     },
     {
       "$id": 524,
       "label": "ITM_SKL_IN_F_AT_FR_DN062_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nHeat Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Heat Res Down II."
     },
     {
       "$id": 525,
       "label": "ITM_SKL_IN_F_AT_FR_DN063_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nHeat Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Heat Res Down II."
     },
     {
       "$id": 526,
       "label": "ITM_SKL_IN_F_AT_FR_DN064_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nHeat Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Heat Res Down II."
     },
     {
       "$id": 527,
       "label": "ITM_SKL_IN_F_AT_FR_DN065_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nHeat Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Heat Res Down II."
     },
     {
       "$id": 528,
       "label": "ITM_SKL_IN_F_AT_FR_DN11_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nHeat Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Heat Res Down III."
     },
     {
       "$id": 529,
       "label": "ITM_SKL_IN_F_AT_FR_DN112_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nHeat Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Heat Res Down III."
     },
     {
       "$id": 530,
       "label": "ITM_SKL_IN_F_AT_FR_DN113_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nHeat Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Heat Res Down III."
     },
     {
       "$id": 531,
       "label": "ITM_SKL_IN_F_AT_FR_DN114_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nHeat Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Heat Res Down III."
     },
     {
       "$id": 532,
       "label": "ITM_SKL_IN_F_AT_FR_DN115_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nHeat Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Heat Res Down III."
     },
     {
       "$id": 533,
       "label": "ITM_SKL_IN_F_AT_FR_DN16_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nHeat Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Heat Res Down IV."
     },
     {
       "$id": 534,
       "label": "ITM_SKL_IN_F_AT_FR_DN162_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nHeat Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Heat Res Down IV."
     },
     {
       "$id": 535,
       "label": "ITM_SKL_IN_F_AT_FR_DN163_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nHeat Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Heat Res Down IV."
     },
     {
       "$id": 536,
       "label": "ITM_SKL_IN_F_AT_FR_DN164_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nHeat Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Heat Res Down IV."
     },
     {
       "$id": 537,
       "label": "ITM_SKL_IN_F_AT_FR_DN165_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nHeat Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Heat Res Down IV."
     },
     {
       "$id": 538,
       "label": "ITM_SKL_IN_F_AT_TH_DN01_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBolt Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Bolt Res Down I."
     },
     {
       "$id": 539,
       "label": "ITM_SKL_IN_F_AT_TH_DN012_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBolt Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Bolt Res Down I."
     },
     {
       "$id": 540,
       "label": "ITM_SKL_IN_F_AT_TH_DN013_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBolt Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Bolt Res Down I."
     },
     {
       "$id": 541,
       "label": "ITM_SKL_IN_F_AT_TH_DN014_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBolt Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Bolt Res Down I."
     },
     {
       "$id": 542,
       "label": "ITM_SKL_IN_F_AT_TH_DN015_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBolt Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Bolt Res Down I."
     },
     {
       "$id": 543,
       "label": "ITM_SKL_IN_F_AT_TH_DN06_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBolt Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Bolt Res Down II."
     },
     {
       "$id": 544,
       "label": "ITM_SKL_IN_F_AT_TH_DN062_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBolt Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Bolt Res Down II."
     },
     {
       "$id": 545,
       "label": "ITM_SKL_IN_F_AT_TH_DN063_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBolt Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Bolt Res Down II."
     },
     {
       "$id": 546,
       "label": "ITM_SKL_IN_F_AT_TH_DN064_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBolt Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Bolt Res Down II."
     },
     {
       "$id": 547,
       "label": "ITM_SKL_IN_F_AT_TH_DN065_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBolt Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Bolt Res Down II."
     },
     {
       "$id": 548,
       "label": "ITM_SKL_IN_F_AT_TH_DN11_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBolt Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Bolt Res Down III."
     },
     {
       "$id": 549,
       "label": "ITM_SKL_IN_F_AT_TH_DN112_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBolt Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Bolt Res Down III."
     },
     {
       "$id": 550,
       "label": "ITM_SKL_IN_F_AT_TH_DN113_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBolt Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Bolt Res Down III."
     },
     {
       "$id": 551,
       "label": "ITM_SKL_IN_F_AT_TH_DN114_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBolt Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Bolt Res Down III."
     },
     {
       "$id": 552,
       "label": "ITM_SKL_IN_F_AT_TH_DN115_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBolt Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Bolt Res Down III."
     },
     {
       "$id": 553,
       "label": "ITM_SKL_IN_F_AT_TH_DN16_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBolt Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Bolt Res Down IV."
     },
     {
       "$id": 554,
       "label": "ITM_SKL_IN_F_AT_TH_DN162_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBolt Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Bolt Res Down IV."
     },
     {
       "$id": 555,
       "label": "ITM_SKL_IN_F_AT_TH_DN163_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBolt Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Bolt Res Down IV."
     },
     {
       "$id": 556,
       "label": "ITM_SKL_IN_F_AT_TH_DN164_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBolt Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Bolt Res Down IV."
     },
     {
       "$id": 557,
       "label": "ITM_SKL_IN_F_AT_TH_DN165_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBolt Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Bolt Res Down IV."
     },
     {
       "$id": 558,
       "label": "ITM_SKL_IN_F_AT_GR_DN01_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nGravity Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Gravity Res Down I."
     },
     {
       "$id": 559,
       "label": "ITM_SKL_IN_F_AT_GR_DN012_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nGravity Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Gravity Res Down I."
     },
     {
       "$id": 560,
       "label": "ITM_SKL_IN_F_AT_GR_DN013_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nGravity Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Gravity Res Down I."
     },
     {
       "$id": 561,
       "label": "ITM_SKL_IN_F_AT_GR_DN014_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nGravity Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Gravity Res Down I."
     },
     {
       "$id": 562,
       "label": "ITM_SKL_IN_F_AT_GR_DN015_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nGravity Res Down I when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Gravity Res Down I."
     },
     {
       "$id": 563,
       "label": "ITM_SKL_IN_F_AT_GR_DN06_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nGravity Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Gravity Res Down II."
     },
     {
       "$id": 564,
       "label": "ITM_SKL_IN_F_AT_GR_DN062_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nGravity Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Gravity Res Down II."
     },
     {
       "$id": 565,
       "label": "ITM_SKL_IN_F_AT_GR_DN063_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nGravity Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Gravity Res Down II."
     },
     {
       "$id": 566,
       "label": "ITM_SKL_IN_F_AT_GR_DN064_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nGravity Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Gravity Res Down II."
     },
     {
       "$id": 567,
       "label": "ITM_SKL_IN_F_AT_GR_DN065_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nGravity Res Down II when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Gravity Res Down II."
     },
     {
       "$id": 568,
       "label": "ITM_SKL_IN_F_AT_GR_DN11_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nGravity Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Gravity Res Down III."
     },
     {
       "$id": 569,
       "label": "ITM_SKL_IN_F_AT_GR_DN112_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nGravity Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Gravity Res Down III."
     },
     {
       "$id": 570,
       "label": "ITM_SKL_IN_F_AT_GR_DN113_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nGravity Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Gravity Res Down III."
     },
     {
       "$id": 571,
       "label": "ITM_SKL_IN_F_AT_GR_DN114_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nGravity Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Gravity Res Down III."
     },
     {
       "$id": 572,
       "label": "ITM_SKL_IN_F_AT_GR_DN115_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nGravity Res Down III when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Gravity Res Down III."
     },
     {
       "$id": 573,
       "label": "ITM_SKL_IN_F_AT_GR_DN16_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nGravity Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Gravity Res Down IV."
     },
     {
       "$id": 574,
       "label": "ITM_SKL_IN_F_AT_GR_DN162_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nGravity Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Gravity Res Down IV."
     },
     {
       "$id": 575,
       "label": "ITM_SKL_IN_F_AT_GR_DN163_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nGravity Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Gravity Res Down IV."
     },
     {
       "$id": 576,
       "label": "ITM_SKL_IN_F_AT_GR_DN164_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nGravity Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Gravity Res Down IV."
     },
     {
       "$id": 577,
       "label": "ITM_SKL_IN_F_AT_GR_DN165_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nGravity Res Down IV when\nmelee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Gravity Res Down IV."
     },
     {
       "$id": 578,
       "label": "ITM_SKL_IN_F_AT_FR_DOT01_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBlaze I when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Blaze I."
     },
     {
       "$id": 579,
       "label": "ITM_SKL_IN_F_AT_FR_DOT012_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBlaze I when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Blaze I."
     },
     {
       "$id": 580,
       "label": "ITM_SKL_IN_F_AT_FR_DOT013_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBlaze I when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Blaze I."
     },
     {
       "$id": 581,
       "label": "ITM_SKL_IN_F_AT_FR_DOT014_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBlaze I when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Blaze I."
     },
     {
       "$id": 582,
       "label": "ITM_SKL_IN_F_AT_FR_DOT015_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBlaze I when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Blaze I."
     },
     {
       "$id": 583,
       "label": "ITM_SKL_IN_F_AT_FR_DOT06_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBlaze II when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Blaze II."
     },
     {
       "$id": 584,
       "label": "ITM_SKL_IN_F_AT_FR_DOT062_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBlaze II when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Blaze II."
     },
     {
       "$id": 585,
       "label": "ITM_SKL_IN_F_AT_FR_DOT063_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBlaze II when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Blaze II."
     },
     {
       "$id": 586,
       "label": "ITM_SKL_IN_F_AT_FR_DOT064_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBlaze II when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Blaze II."
     },
     {
       "$id": 587,
       "label": "ITM_SKL_IN_F_AT_FR_DOT065_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBlaze II when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Blaze II."
     },
     {
       "$id": 588,
       "label": "ITM_SKL_IN_F_AT_FR_DOT11_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBlaze III when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Blaze III."
     },
     {
       "$id": 589,
       "label": "ITM_SKL_IN_F_AT_FR_DOT112_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBlaze III when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Blaze III."
     },
     {
       "$id": 590,
       "label": "ITM_SKL_IN_F_AT_FR_DOT113_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBlaze III when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Blaze III."
     },
     {
       "$id": 591,
       "label": "ITM_SKL_IN_F_AT_FR_DOT114_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBlaze III when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Blaze III."
     },
     {
       "$id": 592,
       "label": "ITM_SKL_IN_F_AT_FR_DOT115_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBlaze III when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Blaze III."
     },
     {
       "$id": 593,
       "label": "ITM_SKL_IN_F_AT_FR_DOT16_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nBlaze IV when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Blaze IV."
     },
     {
       "$id": 594,
       "label": "ITM_SKL_IN_F_AT_FR_DOT162_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nBlaze IV when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Blaze IV."
     },
     {
       "$id": 595,
       "label": "ITM_SKL_IN_F_AT_FR_DOT163_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nBlaze IV when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Blaze IV."
     },
     {
       "$id": 596,
       "label": "ITM_SKL_IN_F_AT_FR_DOT164_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nBlaze IV when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Blaze IV."
     },
     {
       "$id": 597,
       "label": "ITM_SKL_IN_F_AT_FR_DOT165_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nBlaze IV when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Blaze IV."
     },
     {
       "$id": 598,
       "label": "ITM_SKL_IN_F_AT_TH_DOT01_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nShock I when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Shock I."
     },
     {
       "$id": 599,
       "label": "ITM_SKL_IN_F_AT_TH_DOT012_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nShock I when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Shock I."
     },
     {
       "$id": 600,
       "label": "ITM_SKL_IN_F_AT_TH_DOT013_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nShock I when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Shock I."
     },
     {
       "$id": 601,
       "label": "ITM_SKL_IN_F_AT_TH_DOT014_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nShock I when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Shock I."
     },
     {
       "$id": 602,
       "label": "ITM_SKL_IN_F_AT_TH_DOT015_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nShock I when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Shock I."
     },
     {
       "$id": 603,
       "label": "ITM_SKL_IN_F_AT_TH_DOT06_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nShock II when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Shock II."
     },
     {
       "$id": 604,
       "label": "ITM_SKL_IN_F_AT_TH_DOT062_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nShock II when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Shock II."
     },
     {
       "$id": 605,
       "label": "ITM_SKL_IN_F_AT_TH_DOT063_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nShock II when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Shock II."
     },
     {
       "$id": 606,
       "label": "ITM_SKL_IN_F_AT_TH_DOT064_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nShock II when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Shock II."
     },
     {
       "$id": 607,
       "label": "ITM_SKL_IN_F_AT_TH_DOT065_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nShock II when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Shock II."
     },
     {
       "$id": 608,
       "label": "ITM_SKL_IN_F_AT_TH_DOT11_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nShock III when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Shock III."
     },
     {
       "$id": 609,
       "label": "ITM_SKL_IN_F_AT_TH_DOT112_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nShock III when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Shock III."
     },
     {
       "$id": 610,
       "label": "ITM_SKL_IN_F_AT_TH_DOT113_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nShock III when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Shock III."
     },
     {
       "$id": 611,
       "label": "ITM_SKL_IN_F_AT_TH_DOT114_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nShock III when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Shock III."
     },
     {
       "$id": 612,
       "label": "ITM_SKL_IN_F_AT_TH_DOT115_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nShock III when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Shock III."
     },
     {
       "$id": 613,
       "label": "ITM_SKL_IN_F_AT_TH_DOT16_CAP",
       "style": 148,
-      "name": "Grants a very low chance of inflicting\nShock IV when melee auto-attacking."
+      "name": "Melee auto-attack hits very rarely\ninflict Shock IV."
     },
     {
       "$id": 614,
       "label": "ITM_SKL_IN_F_AT_TH_DOT162_CAP",
       "style": 148,
-      "name": "Grants a low chance of inflicting\nShock IV when melee auto-attacking."
+      "name": "Melee auto-attack hits rarely\ninflict Shock IV."
     },
     {
       "$id": 615,
       "label": "ITM_SKL_IN_F_AT_TH_DOT163_CAP",
       "style": 148,
-      "name": "Grants a chance of inflicting\nShock IV when melee auto-attacking."
+      "name": "Melee auto-attack hits have a low chance\nto inflict Shock IV."
     },
     {
       "$id": 616,
       "label": "ITM_SKL_IN_F_AT_TH_DOT164_CAP",
       "style": 148,
-      "name": "Grants a high chance of inflicting\nShock IV when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to inflict Shock IV."
     },
     {
       "$id": 617,
       "label": "ITM_SKL_IN_F_AT_TH_DOT165_CAP",
       "style": 148,
-      "name": "Grants a very high chance of inflicting\nShock IV when melee auto-attacking."
+      "name": "Melee auto-attack hits have a very high\nchance to inflict Shock IV."
     },
     {
       "$id": 618,
       "label": "ITM_SKL_IN_F_AT_HP_HEAL01_CAP",
       "style": 148,
-      "name": "Grants a high chance of recovering\n<<enp1>> HP when melee auto-attacking."
+      "name": "Melee auto-attack hits have a high\nchance to recover <<enp1>> HP."
     },
     {
       "$id": 619,
       "label": "ITM_SKL_IN_SLEEP_NO_WAKE01_CAP",
       "style": 148,
-      "name": "Grants a <<enp1>>% chance of not\nwaking a sleeping enemy when attacking."
+      "name": "On hit, <<enp1>>% chance not to wake\na sleeping enemy."
     },
     {
       "$id": 620,
       "label": "ITM_SKL_IN_CT_HP01_CAP",
       "style": 148,
-      "name": "Grants a low chance of recovering\n<<enp1>> HP when taking damage."
+      "name": "Rarely recovers <<enp1>> HP\nwhen taking damage."
     },
     {
       "$id": 621,
       "label": "ITM_SKL_IN_CT_TP01_CAP",
       "style": 148,
-      "name": "Grants a low chance of receiving\n<<enp1>> TP when taking damage."
+      "name": "Rarely gains <<enp1>> TP\nwhen taking damage."
     },
     {
       "$id": 622,
       "label": "ITM_SKL_IN_CT_TAUNT_DARM01_CAP",
       "style": 148,
-      "name": "Grants a very low chance of activating\nDamage Armor I when taunted."
+      "name": "Very rarely gains Damage Armor I\nwhen taunted."
     },
     {
       "$id": 623,
       "label": "ITM_SKL_IN_CT_TAUNT_DARM012_CAP",
       "style": 148,
-      "name": "Grants a low chance of activating\nDamage Armor I when taunted."
+      "name": "Rarely gains Damage Armor I\nwhen taunted."
     },
     {
       "$id": 624,
       "label": "ITM_SKL_IN_CT_TAUNT_DARM013_CAP",
       "style": 148,
-      "name": "Grants a chance of activating\nDamage Armor I when taunted."
+      "name": "Low chance to gain Damage Armor I\nwhen taunted."
     },
     {
       "$id": 625,
@@ -3774,19 +3774,19 @@
       "$id": 627,
       "label": "ITM_SKL_IN_CT_TAUNT_DARM06_CAP",
       "style": 148,
-      "name": "Grants a very low chance of activating\nDamage Armor II when taunted."
+      "name": "Very rarely gains Damage Armor II\nwhen taunted."
     },
     {
       "$id": 628,
       "label": "ITM_SKL_IN_CT_TAUNT_DARM062_CAP",
       "style": 148,
-      "name": "Grants a low chance of activating\nDamage Armor II when taunted."
+      "name": "Rarely gains Damage Armor II\nwhen taunted."
     },
     {
       "$id": 629,
       "label": "ITM_SKL_IN_CT_TAUNT_DARM063_CAP",
       "style": 148,
-      "name": "Grants a chance of activating\nDamage Armor II when taunted."
+      "name": "Low chance to gain Damage Armor II\nwhen taunted."
     },
     {
       "$id": 630,
@@ -3804,19 +3804,19 @@
       "$id": 632,
       "label": "ITM_SKL_IN_CT_TAUNT_DARM11_CAP",
       "style": 148,
-      "name": "Grants a very low chance of activating\nDamage Armor III when taunted."
+      "name": "Very rarely gains Damage Armor III\nwhen taunted."
     },
     {
       "$id": 633,
       "label": "ITM_SKL_IN_CT_TAUNT_DARM112_CAP",
       "style": 148,
-      "name": "Grants a low chance of activating\nDamage Armor III when taunted."
+      "name": "Rarely gains Damage Armor III\nwhen taunted."
     },
     {
       "$id": 634,
       "label": "ITM_SKL_IN_CT_TAUNT_DARM113_CAP",
       "style": 148,
-      "name": "Grants a chance of activating\nDamage Armor III when taunted."
+      "name": "Low chance to gain Damage Armor III\nwhen taunted."
     },
     {
       "$id": 635,
@@ -3834,19 +3834,19 @@
       "$id": 637,
       "label": "ITM_SKL_IN_CT_TAUNT_DARM16_CAP",
       "style": 148,
-      "name": "Grants a very low chance of activating\nDamage Armor IV when taunted."
+      "name": "Very rarely gains Damage Armor IV\nwhen taunted."
     },
     {
       "$id": 638,
       "label": "ITM_SKL_IN_CT_TAUNT_DARM162_CAP",
       "style": 148,
-      "name": "Grants a low chance of activating\nDamage Armor IV when taunted."
+      "name": "Rarely gains Damage Armor IV\nwhen taunted."
     },
     {
       "$id": 639,
       "label": "ITM_SKL_IN_CT_TAUNT_DARM163_CAP",
       "style": 148,
-      "name": "Grants a chance of activating\nDamage Armor IV when taunted."
+      "name": "Low chance to gain Damage Armor IV\nwhen taunted."
     },
     {
       "$id": 640,
@@ -3864,19 +3864,19 @@
       "$id": 642,
       "label": "ITM_SKL_IN_CT_TAUNT_FAKE01_CAP",
       "style": 148,
-      "name": "Grants a very low chance of activating\nFake Body I when taunted."
+      "name": "Very rarely gains Fake Body I\nwhen taunted."
     },
     {
       "$id": 643,
       "label": "ITM_SKL_IN_CT_TAUNT_FAKE012_CAP",
       "style": 148,
-      "name": "Grants a low chance of activating\nFake Body I when taunted."
+      "name": "Rarely gains Fake Body I\nwhen taunted."
     },
     {
       "$id": 644,
       "label": "ITM_SKL_IN_CT_TAUNT_FAKE013_CAP",
       "style": 148,
-      "name": "Grants a chance of activating\nFake Body I when taunted."
+      "name": "Low chance to gain Fake Body I\nwhen taunted."
     },
     {
       "$id": 645,
@@ -3894,19 +3894,19 @@
       "$id": 647,
       "label": "ITM_SKL_IN_CT_TAUNT_FAKE06_CAP",
       "style": 148,
-      "name": "Grants a very low chance of activating\nFake Body II when taunted."
+      "name": "Very rarely gains Fake Body II\nwhen taunted."
     },
     {
       "$id": 648,
       "label": "ITM_SKL_IN_CT_TAUNT_FAKE062_CAP",
       "style": 148,
-      "name": "Grants a low chance of activating\nFake Body II when taunted."
+      "name": "Rarely gains Fake Body II\nwhen taunted."
     },
     {
       "$id": 649,
       "label": "ITM_SKL_IN_CT_TAUNT_FAKE063_CAP",
       "style": 148,
-      "name": "Grants a chance of activating\nFake Body II when taunted."
+      "name": "Low chance to gain Fake Body II\nwhen taunted."
     },
     {
       "$id": 650,
@@ -3924,19 +3924,19 @@
       "$id": 652,
       "label": "ITM_SKL_IN_CT_TAUNT_FAKE11_CAP",
       "style": 148,
-      "name": "Grants a very low chance of activating\nFake Body III when taunted."
+      "name": "Very rarely gains Fake Body III\nwhen taunted."
     },
     {
       "$id": 653,
       "label": "ITM_SKL_IN_CT_TAUNT_FAKE112_CAP",
       "style": 148,
-      "name": "Grants a low chance of activating\nFake Body III when taunted."
+      "name": "Rarely gains Fake Body III\nwhen taunted."
     },
     {
       "$id": 654,
       "label": "ITM_SKL_IN_CT_TAUNT_FAKE113_CAP",
       "style": 148,
-      "name": "Grants a chance of activating\nFake Body III when taunted."
+      "name": "Low chance to gain Fake Body III\nwhen taunted."
     },
     {
       "$id": 655,
@@ -3954,19 +3954,19 @@
       "$id": 657,
       "label": "ITM_SKL_IN_CT_TAUNT_FAKE16_CAP",
       "style": 148,
-      "name": "Grants a very low chance of activating\nFake Body IV when taunted."
+      "name": "Very rarely gains Fake Body IV\nwhen taunted."
     },
     {
       "$id": 658,
       "label": "ITM_SKL_IN_CT_TAUNT_FAKE162_CAP",
       "style": 148,
-      "name": "Grants a low chance of activating\nFake Body IV when taunted."
+      "name": "Rarely gains Fake Body IV\nwhen taunted."
     },
     {
       "$id": 659,
       "label": "ITM_SKL_IN_CT_TAUNT_FAKE163_CAP",
       "style": 148,
-      "name": "Grants a chance of activating\nFake Body IV when taunted."
+      "name": "Low chance to gain Fake Body IV\nwhen taunted."
     },
     {
       "$id": 660,
@@ -4104,37 +4104,37 @@
       "$id": 682,
       "label": "ITM_SKL_IN_REF_PLUS_PH00_CAP",
       "style": 148,
-      "name": "Reflects physical attacks as well when\nusing an Art with damage reflection."
+      "name": "Also reflects physical attacks while\na damage-reflecting Art is active."
     },
     {
       "$id": 683,
       "label": "ITM_SKL_IN_REF_PLUS_BM00_CAP",
       "style": 148,
-      "name": "Reflects beam attacks as well when\nusing an Art with damage reflection."
+      "name": "Also reflects beam attacks while\na damage-reflecting Art is active."
     },
     {
       "$id": 684,
       "label": "ITM_SKL_IN_REF_PLUS_ET00_CAP",
       "style": 148,
-      "name": "Reflects ether attacks as well when\nusing an Art with damage reflection."
+      "name": "Also reflects ether attacks while\na damage-reflecting Art is active."
     },
     {
       "$id": 685,
       "label": "ITM_SKL_IN_REF_PLUS_FR00_CAP",
       "style": 148,
-      "name": "Reflects heat attacks as well when\nusing an Art with damage reflection."
+      "name": "Also reflects heat attacks while\na damage-reflecting Art is active."
     },
     {
       "$id": 686,
       "label": "ITM_SKL_IN_REF_PLUS_TH00_CAP",
       "style": 148,
-      "name": "Reflects bolt attacks as well when\nusing an Art with damage reflection."
+      "name": "Also reflects bolt attacks while\na damage-reflecting Art is active."
     },
     {
       "$id": 687,
       "label": "ITM_SKL_IN_REF_PLUS_GR00_CAP",
       "style": 148,
-      "name": "Reflects gravity attacks as well when\nusing an Art with damage reflection."
+      "name": "Also reflects gravity attacks while\na damage-reflecting Art is active."
     },
     {
       "$id": 688,
@@ -4230,7 +4230,7 @@
       "$id": 703,
       "label": "ITM_SKL_IN_AURA_DOLL01_CAP",
       "style": 148,
-      "name": "Recovers <<enp1>> fuel when using an aura."
+      "name": "Recovers <<enp1>> Doll fuel\nwhen using an Aura."
     },
     {
       "$id": 704,
@@ -4770,7 +4770,7 @@
       "$id": 793,
       "label": "ITM_SKL_IN_SOUL_RT_SPEX01_CAP",
       "style": 148,
-      "name": "Boosts chances of triggering the\n\"Art Special Effect\" Soul Voice by <<enp2>>%."
+      "name": "Boosts chances of triggering the\n\"Arts Special Effect\" Soul Voice by <<enp2>>%."
     },
     {
       "$id": 794,
@@ -4800,7 +4800,7 @@
       "$id": 798,
       "label": "ITM_SKL_IN_STEALTH_EYE01_CAP",
       "style": 148,
-      "name": "Reduces detection by shrinking enemy\nfield of view by <<enp1>>%."
+      "name": "Reduces enemy visual detection range\nby <<enp1>>%."
     },
     {
       "$id": 799,
@@ -4824,7 +4824,7 @@
       "$id": 802,
       "label": "ITM_SKL_IN_PARTS_DMG01_CAP",
       "style": 148,
-      "name": "Boosts ranged part damage by\n<<enp1>>%."
+      "name": "Boosts ranged weapon part damage\nby <<enp1>>%."
     },
     {
       "$id": 803,
@@ -5076,19 +5076,19 @@
       "$id": 844,
       "label": "ITM_SKL_DL_G_LEVUP01_CAP",
       "style": 148,
-      "name": "Boosts Doll generator output by <<enp2>>."
+      "name": "Boosts frame generator output by <<enp2>>."
     },
     {
       "$id": 845,
       "label": "ITM_SKL_DL_G_LEVUP02_CAP",
       "style": 148,
-      "name": "Boosts Doll generator output by <<enp2>>."
+      "name": "Boosts frame generator output by <<enp2>>."
     },
     {
       "$id": 846,
       "label": "ITM_SKL_DL_G_LEVUP03_CAP",
       "style": 148,
-      "name": "Boosts Doll generator output by <<enp2>>."
+      "name": "Boosts frame generator output by <<enp2>>."
     },
     {
       "$id": 847,
@@ -5640,373 +5640,373 @@
       "$id": 938,
       "label": "ITM_SKL_DL_F_AT_BLACK01_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBlack Sight I when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Black Sight I."
     },
     {
       "$id": 939,
       "label": "ITM_SKL_DL_F_AT_BLACK06_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBlack Sight II when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Black Sight II."
     },
     {
       "$id": 940,
       "label": "ITM_SKL_DL_F_AT_BLACK11_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBlack Sight III when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Black Sight III."
     },
     {
       "$id": 941,
       "label": "ITM_SKL_DL_F_AT_BLACK16_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBlack Sight IV when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Black Sight IV."
     },
     {
       "$id": 942,
       "label": "ITM_SKL_DL_F_AT_POWDN01_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nPower Down I when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Power Down I."
     },
     {
       "$id": 943,
       "label": "ITM_SKL_DL_F_AT_POWDN06_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nPower Down II when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Power Down II."
     },
     {
       "$id": 944,
       "label": "ITM_SKL_DL_F_AT_POWDN11_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nPower Down III when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Power Down III."
     },
     {
       "$id": 945,
       "label": "ITM_SKL_DL_F_AT_POWDN16_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nPower Down IV when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Power Down IV."
     },
     {
       "$id": 946,
       "label": "ITM_SKL_DL_F_AT_PH_DN01_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nPhysical Res Down I when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Physical Res Down I."
     },
     {
       "$id": 947,
       "label": "ITM_SKL_DL_F_AT_PH_DN06_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nPhysical Res Down II when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict\nPhysical Res Down II."
     },
     {
       "$id": 948,
       "label": "ITM_SKL_DL_F_AT_PH_DN11_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nPhysical Res Down III when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict\nPhysical Res Down III."
     },
     {
       "$id": 949,
       "label": "ITM_SKL_DL_F_AT_PH_DN16_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nPhysical Res Down IV when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict\nPhysical Res Down IV."
     },
     {
       "$id": 950,
       "label": "ITM_SKL_DL_F_AT_BM_DN01_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBeam Res Down I when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Beam Res Down I."
     },
     {
       "$id": 951,
       "label": "ITM_SKL_DL_F_AT_BM_DN06_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBeam Res Down II when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Beam Res Down II."
     },
     {
       "$id": 952,
       "label": "ITM_SKL_DL_F_AT_BM_DN11_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBeam Res Down III when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Beam Res Down III."
     },
     {
       "$id": 953,
       "label": "ITM_SKL_DL_F_AT_BM_DN16_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBeam Res Down IV when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Beam Res Down IV."
     },
     {
       "$id": 954,
       "label": "ITM_SKL_DL_F_AT_ET_DN01_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nEther Res Down I when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Ether Res Down I."
     },
     {
       "$id": 955,
       "label": "ITM_SKL_DL_F_AT_ET_DN06_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nEther Res Down II when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Ether Res Down II."
     },
     {
       "$id": 956,
       "label": "ITM_SKL_DL_F_AT_ET_DN11_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nEther Res Down III when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Ether Res Down III."
     },
     {
       "$id": 957,
       "label": "ITM_SKL_DL_F_AT_ET_DN16_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nEther Res Down IV when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Ether Res Down IV."
     },
     {
       "$id": 958,
       "label": "ITM_SKL_DL_F_AT_FR_DN01_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nHeat Res Down I when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Heat Res Down I."
     },
     {
       "$id": 959,
       "label": "ITM_SKL_DL_F_AT_FR_DN06_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nHeat Res Down II when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Heat Res Down II."
     },
     {
       "$id": 960,
       "label": "ITM_SKL_DL_F_AT_FR_DN11_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nHeat Res Down III when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Heat Res Down III."
     },
     {
       "$id": 961,
       "label": "ITM_SKL_DL_F_AT_FR_DN16_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nHeat Res Down IV when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Heat Res Down IV."
     },
     {
       "$id": 962,
       "label": "ITM_SKL_DL_F_AT_TH_DN01_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBolt Res Down I when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Bolt Res Down I."
     },
     {
       "$id": 963,
       "label": "ITM_SKL_DL_F_AT_TH_DN06_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBolt Res Down II when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Bolt Res Down II."
     },
     {
       "$id": 964,
       "label": "ITM_SKL_DL_F_AT_TH_DN11_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBolt Res Down III when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Bolt Res Down III."
     },
     {
       "$id": 965,
       "label": "ITM_SKL_DL_F_AT_TH_DN16_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBolt Res Down IV when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Bolt Res Down IV."
     },
     {
       "$id": 966,
       "label": "ITM_SKL_DL_F_AT_GR_DN01_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nGravity Res Down I when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Gravity Res Down I."
     },
     {
       "$id": 967,
       "label": "ITM_SKL_DL_F_AT_GR_DN06_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nGravity Res Down II when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Gravity Res Down II."
     },
     {
       "$id": 968,
       "label": "ITM_SKL_DL_F_AT_GR_DN11_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nGravity Res Down III when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict\nGravity Res Down III."
     },
     {
       "$id": 969,
       "label": "ITM_SKL_DL_F_AT_GR_DN16_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nGravity Res Down IV when melee\nauto-attacking with your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Gravity Res Down IV."
     },
     {
       "$id": 970,
       "label": "ITM_SKL_DL_F_AT_FR_DOT01_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBlaze I when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Blaze I."
     },
     {
       "$id": 971,
       "label": "ITM_SKL_DL_F_AT_FR_DOT06_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBlaze II when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Blaze II."
     },
     {
       "$id": 972,
       "label": "ITM_SKL_DL_F_AT_FR_DOT11_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBlaze III when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Blaze III."
     },
     {
       "$id": 973,
       "label": "ITM_SKL_DL_F_AT_FR_DOT16_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nBlaze IV when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Blaze IV."
     },
     {
       "$id": 974,
       "label": "ITM_SKL_DL_F_AT_TH_DOT01_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nShock I when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Shock I."
     },
     {
       "$id": 975,
       "label": "ITM_SKL_DL_F_AT_TH_DOT06_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nShock II when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Shock II."
     },
     {
       "$id": 976,
       "label": "ITM_SKL_DL_F_AT_TH_DOT11_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nShock III when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Shock III."
     },
     {
       "$id": 977,
       "label": "ITM_SKL_DL_F_AT_TH_DOT16_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of inflicting\nShock IV when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to inflict Shock IV."
     },
     {
       "$id": 978,
       "label": "ITM_SKL_DL_F_AT_HP_HEAL01_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of recovering\n<<enp1>> HP when melee auto-attacking\nwith your Doll."
+      "name": "On a Doll melee auto-attack hit,\n<<enp0>>% chance to recover <<enp1>> HP."
     },
     {
       "$id": 979,
       "label": "ITM_SKL_DL_CT_TP01_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 980,
       "label": "ITM_SKL_DL_CT_TP02_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 981,
       "label": "ITM_SKL_DL_CT_TP03_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 982,
       "label": "ITM_SKL_DL_CT_TP04_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 983,
       "label": "ITM_SKL_DL_CT_TP05_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 984,
       "label": "ITM_SKL_DL_CT_TP06_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 985,
       "label": "ITM_SKL_DL_CT_TP07_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 986,
       "label": "ITM_SKL_DL_CT_TP08_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 987,
       "label": "ITM_SKL_DL_CT_TP09_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 988,
       "label": "ITM_SKL_DL_CT_TP10_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 989,
       "label": "ITM_SKL_DL_CT_TP11_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 990,
       "label": "ITM_SKL_DL_CT_TP12_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 991,
       "label": "ITM_SKL_DL_CT_TP13_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 992,
       "label": "ITM_SKL_DL_CT_TP14_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 993,
       "label": "ITM_SKL_DL_CT_TP15_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 994,
       "label": "ITM_SKL_DL_CT_TP16_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 995,
       "label": "ITM_SKL_DL_CT_TP17_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 996,
       "label": "ITM_SKL_DL_CT_TP18_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 997,
       "label": "ITM_SKL_DL_CT_TP19_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 998,
       "label": "ITM_SKL_DL_CT_TP20_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of receiving\n<<enp1>> GP when taking Doll damage."
+      "name": "When your Doll takes damage,\n<<enp0>>% chance to gain <<enp1>> GP."
     },
     {
       "$id": 999,
       "label": "ITM_SKL_DL_PARTS_SHD01_CAP",
       "style": 148,
-      "name": "Grants a <<enp0>>% chance of reducing\npart damage by <<enp1>>% when\nyour Doll takes a hit."
+      "name": "When your Doll takes damage, <<enp0>>%\nchance to reduce part damage by <<enp1>>%."
     },
     {
       "$id": 1000,
@@ -6036,37 +6036,37 @@
       "$id": 1004,
       "label": "ITM_SKL_DL_REF_PLUS_PH00_CAP",
       "style": 148,
-      "name": "Reflects physical attacks as well when your\nDoll reflects damage."
+      "name": "Also reflects physical attacks when\nyour Doll has a reflection effect."
     },
     {
       "$id": 1005,
       "label": "ITM_SKL_DL_REF_PLUS_BM00_CAP",
       "style": 148,
-      "name": "Reflects beam attacks as well when your\nDoll reflects damage."
+      "name": "Also reflects beam attacks when\nyour Doll has a reflection effect."
     },
     {
       "$id": 1006,
       "label": "ITM_SKL_DL_REF_PLUS_ET00_CAP",
       "style": 148,
-      "name": "Reflects ether attacks as well when your\nDoll reflects damage."
+      "name": "Also reflects ether attacks when\nyour Doll has a reflection effect."
     },
     {
       "$id": 1007,
       "label": "ITM_SKL_DL_REF_PLUS_FR00_CAP",
       "style": 148,
-      "name": "Reflects heat attacks as well when your\nDoll reflects damage."
+      "name": "Also reflects heat attacks when\nyour Doll has a reflection effect."
     },
     {
       "$id": 1008,
       "label": "ITM_SKL_DL_REF_PLUS_TH00_CAP",
       "style": 148,
-      "name": "Reflects bolt attacks as well when your\nDoll reflects damage."
+      "name": "Also reflects bolt attacks when\nyour Doll has a reflection effect."
     },
     {
       "$id": 1009,
       "label": "ITM_SKL_DL_REF_PLUS_GR00_CAP",
       "style": 148,
-      "name": "Reflects gravity attacks as well when your\nDoll reflects damage."
+      "name": "Also reflects gravity attacks when\nyour Doll has a reflection effect."
     },
     {
       "$id": 1010,
@@ -6516,7 +6516,7 @@
       "$id": 1084,
       "label": "ITM_SKL_DL_STEALTH_EYE01_CAP",
       "style": 148,
-      "name": "Reduces detection by shrinking enemy\nfield of view by <<enp1>>% when\nin your Doll."
+      "name": "Reduces enemy visual detection range\nby <<enp1>>% while piloting a Doll."
     },
     {
       "$id": 1085,
@@ -6552,7 +6552,7 @@
       "$id": 1090,
       "label": "ITM_SKL_DL_CAR_DEF_FRAME01_CAP",
       "style": 148,
-      "name": "Reduces primary damage by <<enp1>>%\nwhen in Doll vehicle mode."
+      "name": "Reduces main body damage by <<enp1>>%\nwhen in Doll vehicle mode."
     },
     {
       "$id": 1091,
@@ -6570,13 +6570,13 @@
       "$id": 1093,
       "label": "ITM_SKL_DL_WEATHER_FOG00_CAP",
       "style": 148,
-      "name": "Grants immunity to the effects of\ndense fog when in your Doll."
+      "name": "Nullifies negative effects of Dense Fog\nwhile piloting a Doll."
     },
     {
       "$id": 1094,
       "label": "ITM_SKL_DL_WEATHER_RAIN00_CAP",
       "style": 148,
-      "name": "Grants immunity to the effects of\nrain when in your Doll."
+      "name": "Nullifies negative effects of Rain\nwhile piloting a Doll."
     },
     {
       "$id": 1095,
@@ -6588,73 +6588,73 @@
       "$id": 1096,
       "label": "ITM_SKL_DL_WEATHER_HRAIN00_CAP",
       "style": 148,
-      "name": "Grants immunity to the effects of\nheavy rain when in your Doll."
+      "name": "Nullifies negative effects of Heavy Rain\nwhile piloting a Doll."
     },
     {
       "$id": 1097,
       "label": "ITM_SKL_DL_WEATHER_HEATWAVE00_CAP",
       "style": 148,
-      "name": "Grants immunity to the effects of\nheat waves when in your Doll."
+      "name": "Nullifies negative effects of Heat Wave\nwhile piloting a Doll."
     },
     {
       "$id": 1098,
       "label": "ITM_SKL_DL_WEATHER_SAND00_CAP",
       "style": 148,
-      "name": "Grants immunity to the effects of\nsandstorms when in your Doll."
+      "name": "Nullifies negative effects of Sandstorm\nwhile piloting a Doll."
     },
     {
       "$id": 1099,
       "label": "ITM_SKL_DL_WEATHER_TRAIN00_CAP",
       "style": 148,
-      "name": "Grants immunity to the effects of\nthunderstorms when in your Doll."
+      "name": "Blocks harmful effects of\nThunderstorm in a Doll."
     },
     {
       "$id": 1100,
       "label": "ITM_SKL_DL_WEATHER_ERECT00_CAP",
       "style": 148,
-      "name": "Grants immunity to the effects of\nelectromagnetic storms when in your Doll."
+      "name": "Blocks harmful effects of\nElectromagnetic Storm in a Doll."
     },
     {
       "$id": 1101,
       "label": "ITM_SKL_DL_WEATHER_PAR_A00_CAP",
       "style": 148,
-      "name": "Grants immunity to the effects of\nsuspended particles when in your Doll."
+      "name": "Blocks harmful effects of\nSuspended Particles in a Doll."
     },
     {
       "$id": 1102,
       "label": "ITM_SKL_DL_WEATHER_PAR_B00_CAP",
       "style": 148,
-      "name": "Grants immunity to the effects of\nrising particles when in your Doll."
+      "name": "Blocks harmful effects of\nRising Particles in a Doll."
     },
     {
       "$id": 1103,
       "label": "ITM_SKL_DL_WEATHER_FIRERAIN00_CAP",
       "style": 148,
-      "name": "Grants immunity to the effects of\nfire rain when in your Doll."
+      "name": "Nullifies negative effects of Fire Rain\nwhile piloting a Doll."
     },
     {
       "$id": 1104,
       "label": "ITM_SKL_DL_WEATHER_OURA00_CAP",
       "style": 148,
-      "name": "Grants immunity to the effects of\nauroras when in your Doll."
+      "name": "Nullifies negative effects of Aurora\nwhile piloting a Doll."
     },
     {
       "$id": 1105,
       "label": "ITM_SKL_DL_WEATHER_REDOURA00_CAP",
       "style": 148,
-      "name": "Grants immunity to the effects of\nscarlet auroras when in your Doll."
+      "name": "Blocks harmful effects of\nScarlet Aurora in a Doll."
     },
     {
       "$id": 1106,
       "label": "ITM_SKL_DL_WEATHER_HOUSI00_CAP",
       "style": 148,
-      "name": "Grants immunity to the effects of\nspores when in your Doll."
+      "name": "Nullifies negative effects of Spores\nwhile piloting a Doll."
     },
     {
       "$id": 1107,
       "label": "ITM_SKL_DL_WEATHER_METOR00_CAP",
       "style": 148,
-      "name": "Grants immunity to the effects of\nmeteor showers when in your Doll."
+      "name": "Blocks harmful effects of\nMeteor Shower in a Doll."
     },
     {
       "$id": 1108,
@@ -6684,7 +6684,7 @@
       "$id": 1112,
       "label": "ARTS_JAVELIN_SP11_LEV1_CAP",
       "style": 148,
-      "name": "Removes enemy debuffs and boosts TP\nby <<enp1>> per removed debuff tier."
+      "name": "Removes enemy debuffs and gains <<enp1>> TP\nper level of the debuffs removed."
     },
     {
       "$id": 1113,

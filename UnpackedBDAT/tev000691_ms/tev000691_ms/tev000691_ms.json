@@ -18,7 +18,7 @@
       "$id": 1,
       "label": "tev000691_MSG0001",
       "style": 1,
-      "name": "Hey there, [ST:playername ].[ST:wait ]"
+      "name": "Hey, [ST:playername ]. Came all the way here? Quite a\ntrip.[ST:wait ]"
     },
     {
       "$id": 2,
@@ -30,13 +30,13 @@
       "$id": 3,
       "label": "tev000691_MSG0003",
       "style": 1,
-      "name": "It's like I built up an immunity to Scotch—which\nis the most terrible thing I've ever heard!\nI don't know what I'm gonna do...[ST:wait ]"
+      "name": "Never thought I'd actually get tired of drinking\nScotch...[ST:wait ]"
     },
     {
       "$id": 4,
       "label": "tev000691_MSG0004",
       "style": 1,
-      "name": "What do you like to drink, [ST:playername ]? Maybe I'll\ntry your poison and see if it works.[ST:wait ]"
+      "name": "What do you recommend, [ST:playername ]?\nI'll try that next and see if\nit gets me drunk.[ST:wait ]"
     },
     {
       "$id": 5,
@@ -60,7 +60,7 @@
       "$id": 8,
       "label": "tev000691_SEL0021",
       "style": 3,
-      "name": "Suggest that Frye try a fancy cocktail. With an umbrella."
+      "name": "Suggest trying a fancy cocktail"
     },
     {
       "$id": 9,
@@ -72,7 +72,7 @@
       "$id": 10,
       "label": "tev000691_SEL0031",
       "style": 3,
-      "name": "Suggest that Frye try a fine, aged wine."
+      "name": "Suggest trying a fine wine"
     },
     {
       "$id": 11,
@@ -84,7 +84,7 @@
       "$id": 12,
       "label": "tev000691_SEL0041",
       "style": 3,
-      "name": "Suggest a healthy belt of vodka."
+      "name": "Recommend some fiery vodka"
     },
     {
       "$id": 13,
@@ -96,13 +96,13 @@
       "$id": 14,
       "label": "tev000691_SEL0051",
       "style": 3,
-      "name": "Suggest a high-quality Japanese sake."
+      "name": "Recommend highly refined sake"
     },
     {
       "$id": 15,
       "label": "tev000691_JNK0060",
       "style": 4,
-      "name": "Shrug"
+      "name": "Don't know"
     },
     {
       "$id": 16,
@@ -114,13 +114,13 @@
       "$id": 17,
       "label": "tev000691_MSG0005",
       "style": 1,
-      "name": "Beer? Really? I dunno...[ST:wait ]"
+      "name": "Beer, huh?[ST:wait ]"
     },
     {
       "$id": 18,
       "label": "tev000691_MSG0006",
       "style": 1,
-      "name": "I got a long-standing policy about beer—I only\ndrink it while watching football. And it's not\nlike that's a common occurrence nowadays.[ST:wait ]"
+      "name": "I have a rule: I only drink beer while\nwatching American football, but...[ST:wait ]"
     },
     {
       "$id": 19,
@@ -132,19 +132,19 @@
       "$id": 20,
       "label": "tev000691_MSG0008",
       "style": 1,
-      "name": "Blech! Those foo-foo drinks are\nalways so sweet! Save it for a\n21st birthday, you know?[ST:wait ]"
+      "name": "Sweet. Awfully sweet. Still, it seems like\nyour kind of drink.[ST:wait ]"
     },
     {
       "$id": 21,
       "label": "tev000691_MSG0009",
       "style": 1,
-      "name": "Still, I guess it never hurts\nto try something new...[ST:wait ]"
+      "name": "I haven't had any in over a dozen years, but\nmaybe it's time to try again.[ST:wait ]"
     },
     {
       "$id": 22,
       "label": "tev000691_MSG0010",
       "style": 1,
-      "name": "Hey, I ain't some fancy snob, ya know?\nI drink Scotch. CHEAP Scotch. Wine's\npretty much the opposite of that.[ST:wait ]"
+      "name": "Wine, huh? That's about as far from my\nlifestyle as it gets.[ST:wait ]"
     },
     {
       "$id": 23,
@@ -162,25 +162,25 @@
       "$id": 25,
       "label": "tev000691_MSG0013",
       "style": 1,
-      "name": "Nice thing about vodka is that it's\neasy to get. That'll be important\nif I end up making a habit of it.[ST:wait ]"
+      "name": "Vodka's easy to get in NLA, and that's\nconvenient.[ST:wait ]"
     },
     {
       "$id": 26,
       "label": "tev000691_MSG0014",
       "style": 1,
-      "name": "Geez, no wonder you get along with Nagi\nso well. You got pretty esoteric tastes.[ST:wait ]"
+      "name": "You've got old-fashioned tastes. Bet you'd\nget along with Military Affairs Secretary\nNagi.[ST:wait ]"
     },
     {
       "$id": 27,
       "label": "tev000691_MSG0015",
       "style": 1,
-      "name": "I usually don't like to drink things I\ncan't pronounce, but if you really think\nI could develop a taste for it...[ST:wait ]"
+      "name": "I don't like it much myself, but if you\nrecommend it, I'll give it a try.[ST:wait ]"
     },
     {
       "$id": 28,
       "label": "tev000691_MSG0016",
       "style": 1,
-      "name": "Oh, right! Riiight. I forgot you couldn't\ndrink. Sorry. ...Er, don't call the law\nor nothing, okay? Honest mistake.[ST:wait ]"
+      "name": "Right, you can't drink yet. Sorry about that.[ST:wait ]"
     },
     {
       "$id": 29,
@@ -192,7 +192,7 @@
       "$id": 30,
       "label": "tev000691_MSG0018",
       "style": 1,
-      "name": "If I can't find a type of booze that'll get me properly\nhammered, I should just make one myself! Moonshine!\nWhite lightning! That's the ticket, all right![ST:wait ]"
+      "name": "If there's no booze that'll get me drunk, I can just\nmake some, right?[ST:wait ]"
     },
     {
       "$id": 31,
@@ -210,19 +210,19 @@
       "$id": 33,
       "label": "tev000691_MSG0021",
       "style": 1,
-      "name": "Man, I never thought I'd turn into one of\nthose bathtub distiller types. But I guess\nsobriety's the mother of invention![ST:wait ]"
+      "name": "Never thought I'd go from drinking the stuff\nto making it. I feel less irritated already.[ST:wait ]"
     },
     {
       "$id": 34,
       "label": "tev000691_MSG0022",
       "style": 1,
-      "name": "Thanks for talking me\nthrough that. I owe ya one.[ST:wait ]"
+      "name": "Glad you stopped to talk to me. Thanks.[ST:wait ]"
     },
     {
       "$id": 35,
       "label": "tev000691_MSG0023",
       "style": 1,
-      "name": "Still, I guess I better try the Scotch one more\ntime just to make sure it still ain't working. Then\nI'll start drawing up plans for the distillery.[ST:wait ]"
+      "name": "I'll have another drink while I work out my plans.[ST:wait ]"
     },
     {
       "$id": 36,

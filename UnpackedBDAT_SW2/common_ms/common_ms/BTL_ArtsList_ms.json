@@ -966,7 +966,7 @@
       "$id": 159,
       "label": "ARTS_ASSAULT_ARTS_2_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Boosts damage\nin melee combos"
+      "name": "Deals weapon attribute damage + Boosts damage\nin melee combos"
     },
     {
       "$id": 160,
@@ -990,13 +990,13 @@
       "$id": 163,
       "label": "ARTS_ASSAULT_ARTS_6_Caption",
       "style": 71,
-      "name": "(TP) Boosts debuff resistance + Auto-revives on\nincapacitation"
+      "name": "(TP) Boosts all debuff resistances +\nAuto-revives on incapacitation"
     },
     {
       "$id": 164,
       "label": "ARTS_ASSAULT_ARTS_7_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Inflicts Topple on\nmachines"
+      "name": "Deals weapon attribute damage + Inflicts\nTopple on machines"
     },
     {
       "$id": 165,
@@ -1068,13 +1068,13 @@
       "$id": 176,
       "label": "ARTS_SNIPER_ARTS_1_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Inflicts Topple on\naliens"
+      "name": "Deals weapon attribute damage + Inflicts\nTopple on aliens"
     },
     {
       "$id": 177,
       "label": "ARTS_SNIPER_ARTS_2_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Boosts part\ndamage"
+      "name": "Deals weapon attribute damage + Boosts part\ndamage"
     },
     {
       "$id": 178,
@@ -1086,13 +1086,13 @@
       "$id": 179,
       "label": "ARTS_SNIPER_ARTS_4_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Inflicts Debuff Res\nDown"
+      "name": "Deals weapon attribute damage + Inflicts\nDebuff Res Down"
     },
     {
       "$id": 180,
       "label": "ARTS_SNIPER_ARTS_5_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Inflicts Stun"
+      "name": "Deals weapon attribute damage + Inflicts Stun"
     },
     {
       "$id": 181,
@@ -1110,13 +1110,13 @@
       "$id": 183,
       "label": "ARTS_SNIPER_ARTS_8_Caption",
       "style": 71,
-      "name": "(TP) Deals weapon damage + Boosts damage\nin ranged combos"
+      "name": "(TP) Deals weapon attribute damage + Boosts\ndamage in ranged combos"
     },
     {
       "$id": 184,
       "label": "ARTS_SNIPER_ARTS_9_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Boosts damage in\nmelee combos"
+      "name": "Deals weapon attribute damage + Boosts damage\nin melee combos"
     },
     {
       "$id": 185,
@@ -1128,7 +1128,7 @@
       "$id": 186,
       "label": "ARTS_DOUBLEHAND_ARTS_1_Caption",
       "style": 71,
-      "name": "Deals weapon damage + FROM THE SIDE:\nboosts TP"
+      "name": "Deals weapon attribute damage + FROM THE SIDE:\nboosts TP"
     },
     {
       "$id": 187,
@@ -1140,7 +1140,7 @@
       "$id": 188,
       "label": "ARTS_DOUBLEHAND_ARTS_3_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Boosts TP with\ncriticals"
+      "name": "Deals weapon attribute damage + Boosts TP with\ncriticals"
     },
     {
       "$id": 189,
@@ -1152,7 +1152,7 @@
       "$id": 190,
       "label": "ARTS_DOUBLEHAND_ARTS_5_Caption",
       "style": 71,
-      "name": "(TP) Deals weapon damage + Boosts damage\nin ranged combos"
+      "name": "(TP) Deals weapon attribute damage + Boosts\ndamage in ranged combos"
     },
     {
       "$id": 191,
@@ -1176,7 +1176,7 @@
       "$id": 194,
       "label": "ARTS_DOUBLEHAND_ARTS_9_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Boosts TP in\nmelee combos"
+      "name": "Deals weapon attribute damage + Boosts TP in\nmelee combos"
     },
     {
       "$id": 195,
@@ -1194,13 +1194,13 @@
       "$id": 197,
       "label": "ARTS_GATLING_ARTS_1_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Inflicts Flinch on\naliens"
+      "name": "Deals weapon attribute damage + Inflicts\nFlinch on aliens"
     },
     {
       "$id": 198,
       "label": "ARTS_GATLING_ARTS_2_Caption",
       "style": 71,
-      "name": "(TP) Deals weapon damage + WITH AN\nAURA: boosts damage"
+      "name": "(TP) Deals weapon attribute damage + WITH AN\nAURA: boosts damage"
     },
     {
       "$id": 199,
@@ -1236,13 +1236,13 @@
       "$id": 204,
       "label": "ARTS_GATLING_ARTS_8_Caption",
       "style": 71,
-      "name": "Deals weapon damage + WITH AN AURA:\nboosts TP"
+      "name": "Deals weapon attribute damage + WITH AN AURA:\nboosts TP"
     },
     {
       "$id": 205,
       "label": "ARTS_GATLING_ARTS_9_Caption",
       "style": 71,
-      "name": "(TP) Negates damage reflection + Restores HP\nwhen aura expires + Reduces secondary CD"
+      "name": "(TP) Negates damage reflection + Reduces\ndouble cooldown + Restores HP when aura ends"
     },
     {
       "$id": 206,
@@ -1254,7 +1254,7 @@
       "$id": 207,
       "label": "ARTS_BEAMCANNON_ARTS_1_Caption",
       "style": 71,
-      "name": "Deals weapon damage + WITH AN AURA:\nboosts damage"
+      "name": "Deals weapon attribute damage + WITH AN AURA:\nboosts damage"
     },
     {
       "$id": 208,
@@ -1266,7 +1266,7 @@
       "$id": 209,
       "label": "ARTS_BEAMCANNON_ARTS_3_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Inflicts Black Sight"
+      "name": "Deals weapon attribute damage + Inflicts Black\nSight"
     },
     {
       "$id": 210,
@@ -1308,7 +1308,7 @@
       "$id": 216,
       "label": "ARTS_BEAMCANNON_ARTS_10_Caption",
       "style": 71,
-      "name": "Deals weapon damage + WITH AN AURA:\nboosts damage"
+      "name": "Deals weapon attribute damage + WITH AN AURA:\nboosts damage"
     },
     {
       "$id": 217,
@@ -1326,7 +1326,7 @@
       "$id": 219,
       "label": "ARTS_PSYCHO_ARTS_2_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Inflicts Beam Res\nDown + WITH AN AURA: boosts damage"
+      "name": "Deals weapon attribute damage + Inflicts Beam\nRes Down + WITH AN AURA: boosts damage"
     },
     {
       "$id": 220,
@@ -1380,7 +1380,7 @@
       "$id": 228,
       "label": "ARTS_SWORD_ARTS_1_Caption",
       "style": 71,
-      "name": "Deals weapon damage + WHEN TARGETED:\nboosts damage"
+      "name": "Deals weapon attribute damage + WHEN TARGETED:\nboosts damage"
     },
     {
       "$id": 229,
@@ -1398,13 +1398,13 @@
       "$id": 231,
       "label": "ARTS_SWORD_ARTS_4_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Inflicts Physical Res\nDown"
+      "name": "Deals weapon attribute damage + Inflicts\nPhysical Res Down"
     },
     {
       "$id": 232,
       "label": "ARTS_SWORD_ARTS_5_Caption",
       "style": 71,
-      "name": "Deals weapon damage + WITH AN AURA:\nboosts TP"
+      "name": "Deals weapon attribute damage + WITH AN AURA:\nboosts TP"
     },
     {
       "$id": 233,
@@ -1422,25 +1422,25 @@
       "$id": 235,
       "label": "ARTS_SWORD_ARTS_8_Caption",
       "style": 71,
-      "name": "(TP) Adds AOE to melee AAs + Boosts AAs\nupon taking damage + Reduces secondary CD"
+      "name": "(TP) Melee auto-attacks gain AOE + Auto-attack\npower up when hit + Faster double cooldown"
     },
     {
       "$id": 236,
       "label": "ARTS_SWORD_ARTS_9_Caption",
       "style": 71,
-      "name": "Deals weapon damage + FROM BEHIND:\nboosts damage"
+      "name": "Deals weapon attribute damage + FROM BEHIND:\nboosts damage"
     },
     {
       "$id": 237,
       "label": "ARTS_SWORD_ARTS_10_Caption",
       "style": 71,
-      "name": "(TP) Deals weapon damage + Inflicts Break\n+ Nullifies target's attribute resistances"
+      "name": "(TP) Deals weapon attribute damage + Inflicts\nBreak + Ignores target's attribute resistances"
     },
     {
       "$id": 238,
       "label": "ARTS_SWORD_ARTS_11_Caption",
       "style": 71,
-      "name": "Deals weapon damage + SOUL STAGE 1+:\nboosts TP"
+      "name": "Deals weapon attribute damage + SOUL STAGE 1+:\nboosts TP"
     },
     {
       "$id": 239,
@@ -1464,13 +1464,13 @@
       "$id": 242,
       "label": "ARTS_JAVELIN_ARTS_3_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Inflicts Physical Res\nDown + Boosts damage in melee combos"
+      "name": "Deals weapon attribute damage + Inflicts\nPhysical Res Down + Boosts damage in melee\ncombos"
     },
     {
       "$id": 243,
       "label": "ARTS_JAVELIN_ARTS_4_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Inflicts Power Down +\nHigher HP = higher damage"
+      "name": "Deals weapon attribute damage + Inflicts Power\nDown + Higher own HP = higher damage"
     },
     {
       "$id": 244,
@@ -1494,7 +1494,7 @@
       "$id": 247,
       "label": "ARTS_JAVELIN_ARTS_8_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Inflicts Break in\nmelee combos"
+      "name": "Deals weapon attribute damage + Inflicts Break\nin melee combos"
     },
     {
       "$id": 248,
@@ -1506,7 +1506,7 @@
       "$id": 249,
       "label": "ARTS_JAVELIN_ARTS_10_Caption",
       "style": 71,
-      "name": "(TP) Deals weapon damage + AFTER LOSING\nOWN DOLL: boosts damage"
+      "name": "(TP) Deals weapon attribute damage + AFTER\nLOSING OWN DOLL: boosts damage"
     },
     {
       "$id": 250,
@@ -1518,7 +1518,7 @@
       "$id": 251,
       "label": "ARTS_DOUBLEBLADE_ARTS_1_Caption",
       "style": 71,
-      "name": "Deals weapon damage + FROM BEHIND:\nboosts damage"
+      "name": "Deals weapon attribute damage + FROM BEHIND:\nboosts damage"
     },
     {
       "$id": 252,
@@ -1530,13 +1530,13 @@
       "$id": 253,
       "label": "ARTS_DOUBLEBLADE_ARTS_3_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Inflicts Power Down +\nFROM THE SIDE: boosts damage"
+      "name": "Deals weapon attribute damage + Inflicts Power\nDown + FROM THE SIDE: boosts damage"
     },
     {
       "$id": 254,
       "label": "ARTS_DOUBLEBLADE_ARTS_4_Caption",
       "style": 71,
-      "name": "(TP) Deals weapon damage + Boosts damage\nin ranged combos"
+      "name": "(TP) Deals weapon attribute damage + Boosts\ndamage in ranged combos"
     },
     {
       "$id": 255,
@@ -1548,7 +1548,7 @@
       "$id": 256,
       "label": "ARTS_DOUBLEBLADE_ARTS_6_Caption",
       "style": 71,
-      "name": "(TP) Restores HP when landing melee attacks"
+      "name": "(TP) Restores HP on melee weapon hits"
     },
     {
       "$id": 257,
@@ -1566,19 +1566,19 @@
       "$id": 259,
       "label": "ARTS_DOUBLEBLADE_ARTS_9_Caption",
       "style": 71,
-      "name": "(TP) Deals weapon damage + FROM BEHIND:\nboosts damage"
+      "name": "(TP) Deals weapon attribute damage + FROM\nBEHIND: boosts damage"
     },
     {
       "$id": 260,
       "label": "ARTS_DOUBLEBLADE_ARTS_10_Caption",
       "style": 71,
-      "name": "Deals ether damage. Lower HP = higher\ndamage"
+      "name": "Deals ether damage + Lower own HP = higher\ndamage"
     },
     {
       "$id": 261,
       "label": "ARTS_DOUBLEBLADE_ARTS_11_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Inflicts Break +\nFROM BEHIND: boosts damage"
+      "name": "Deals weapon attribute damage + Inflicts Break\n+ FROM BEHIND: boosts damage"
     },
     {
       "$id": 262,
@@ -1590,7 +1590,7 @@
       "$id": 263,
       "label": "ARTS_DOUBLEBLADE_ARTS_13_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Boosts TP in\nranged combos"
+      "name": "Deals weapon attribute damage + Boosts TP in\nranged combos"
     },
     {
       "$id": 264,
@@ -1602,7 +1602,7 @@
       "$id": 265,
       "label": "ARTS_HUGESHIELD_ARTS_1_Caption",
       "style": 71,
-      "name": "(TP) Deals weapon damage + Inflicts Topple"
+      "name": "(TP) Deals weapon attribute damage + Inflicts\nTopple"
     },
     {
       "$id": 266,
@@ -1632,13 +1632,13 @@
       "$id": 270,
       "label": "ARTS_HUGESHIELD_ARTS_6_Caption",
       "style": 71,
-      "name": "Deals weapon damage + VS. TOPPLED\nTARGETS: boosts damage"
+      "name": "Deals weapon attribute damage + VS. TOPPLED\nTARGETS: boosts damage"
     },
     {
       "$id": 271,
       "label": "ARTS_HUGESHIELD_ARTS_7_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Inflicts Arts Slow"
+      "name": "Deals weapon attribute damage + Inflicts Arts\nSlow"
     },
     {
       "$id": 272,
@@ -1656,7 +1656,7 @@
       "$id": 274,
       "label": "ARTS_HUGESHIELD_ARTS_10_Caption",
       "style": 71,
-      "name": "(TP) Deals weapon damage + Physical Res\nDown + IN MELEE COMBOS: boosts damage"
+      "name": "(TP) Deals weapon attribute damage + Physical\nRes Down + IN MELEE COMBOS: boosts damage"
     },
     {
       "$id": 275,
@@ -1668,13 +1668,13 @@
       "$id": 276,
       "label": "ARTS_HUGESHIELD_ARTS_12_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Boosts part\ndamage"
+      "name": "Deals weapon attribute damage + Boosts part\ndamage"
     },
     {
       "$id": 277,
       "label": "ARTS_HUGESHIELD_ARTS_13_Caption",
       "style": 71,
-      "name": "(TP) Boosts debuff resistances + Nullifies terrain\neffects + Enables counter spike damage"
+      "name": "(TP) Boosts all debuff resistances + Immune to\nterrain damage + Counter spike damage"
     },
     {
       "$id": 278,
@@ -1698,7 +1698,7 @@
       "$id": 281,
       "label": "ARTS_KNIFE_ARTS_3_Caption",
       "style": 71,
-      "name": "Boosts HP and TP when controlling a target +\nSometimes destroys the target"
+      "name": "Gain HP and TP if an enemy is under Control +\nRarely kills that enemy"
     },
     {
       "$id": 282,
@@ -1752,7 +1752,7 @@
       "$id": 290,
       "label": "ARTS_KNIFE_ARTS_12_Caption",
       "style": 71,
-      "name": "Deals weapon damage + FROM THE SIDE:\nboosts damage"
+      "name": "Deals weapon attribute damage + FROM THE SIDE:\nboosts damage"
     },
     {
       "$id": 291,
@@ -1770,7 +1770,7 @@
       "$id": 293,
       "label": "ARTS_KNIFE_ARTS_15_Caption",
       "style": 71,
-      "name": "Deals ether damage + More debuffs on\ntarget = higher damage"
+      "name": "Deals ether damage + Damage scales with\ntarget's debuff count"
     },
     {
       "$id": 294,
@@ -1788,7 +1788,7 @@
       "$id": 296,
       "label": "ARTS_BEAMSABER_ARTS_1_Caption",
       "style": 71,
-      "name": "(TP) Boosts beam resistance + Continually\nrestores HP + Nullifies terrain effects."
+      "name": "(TP) Boosts beam resistance + Restores HP over\ntime + Immune to terrain damage"
     },
     {
       "$id": 297,
@@ -1800,13 +1800,13 @@
       "$id": 298,
       "label": "ARTS_BEAMSABER_ARTS_3_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Boosts damage in\nmelee combos"
+      "name": "Deals weapon attribute damage + Boosts damage\nin melee combos"
     },
     {
       "$id": 299,
       "label": "ARTS_BEAMSABER_ARTS_4_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Boosts damage in\nmelee combos"
+      "name": "Deals weapon attribute damage + Boosts damage\nin melee combos"
     },
     {
       "$id": 300,
@@ -1818,7 +1818,7 @@
       "$id": 301,
       "label": "ARTS_BEAMSABER_ARTS_6_Caption",
       "style": 71,
-      "name": "(TP) Grants Astral Heal and Astral Purge to all\nallies + Expands area-of-effect attack range"
+      "name": "(TP) Star Heal and Star Cure affect all allies\n+ Expands area attack range"
     },
     {
       "$id": 302,
@@ -1842,13 +1842,13 @@
       "$id": 305,
       "label": "ARTS_BEAMSABER_ARTS_10_Caption",
       "style": 71,
-      "name": "Deals weapon damage + FROM THE FRONT:\nboosts TP"
+      "name": "Deals weapon attribute damage + FROM THE\nFRONT: boosts TP"
     },
     {
       "$id": 306,
       "label": "ARTS_BEAMSABER_ARTS_11_Caption",
       "style": 71,
-      "name": "(TP) Deals weapon damage + Inflicts Gravity\nRes Down + Boosts damage in melee combos"
+      "name": "(TP) Deals weapon attribute damage + Inflicts\nGravity Res Down + Boosts melee combo damage"
     },
     {
       "$id": 307,
@@ -1998,19 +1998,19 @@
       "$id": 331,
       "label": "ARTS_SWORD_ARTS_12_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Lower HP = higher\ndamage"
+      "name": "Deals weapon attribute damage + Lower own HP =\nhigher damage"
     },
     {
       "$id": 332,
       "label": "ARTS_DOUBLEHAND_ARTS_11_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Ensures special effect\nof next positional or combo-based Art"
+      "name": "Deals weapon attribute damage + Triggers next\nArt's positional/combo bonus"
     },
     {
       "$id": 333,
       "label": "ARTS_BEAMCANNON_ARTS_11_Caption",
       "style": 71,
-      "name": "Deals weapon damage + spreads debuff effects\nother than reactions."
+      "name": "Deals weapon attribute damage + Spreads\ndebuffs other than Reactions"
     },
     {
       "$id": 334,
@@ -2022,19 +2022,19 @@
       "$id": 335,
       "label": "ARTS_PSYCHO_ARTS_11_Caption",
       "style": 71,
-      "name": "Inflicts Control + Raises enemy level +\nSometimes raises treasure rank"
+      "name": "Inflicts Control + Raises enemy level + May\nraise treasure chest rank"
     },
     {
       "$id": 336,
       "label": "ARTS_JAVELIN_ARTS_11_Caption",
       "style": 71,
-      "name": "Deals weapon damage + Removes enemy\ndebuffs and boosts TP based on debuff tiers"
+      "name": "Deals weapon attribute damage + Clears enemy\ndebuffs; gain TP based on their total level"
     },
     {
       "$id": 337,
       "label": "ARTS_BEAMSABER_ARTS_14_Caption",
       "style": 71,
-      "name": "(TP) Deals beam damage + More debuffs on\ntarget = higher damage"
+      "name": "(TP) Deals beam damage + Damage scales with\ntarget's debuff count"
     },
     {
       "$id": 338,

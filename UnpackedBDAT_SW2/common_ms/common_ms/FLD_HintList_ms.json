@@ -36,7 +36,7 @@
       "$id": 4,
       "label": "HINT_CONTENT_003",
       "style": 174,
-      "name": "[ST:icon p1=l ]+[ST:icon p1=anar ]: Zoom Camera In/Out\n\n[ST:icon p1=crsu ]: Toggle Auto-camera"
+      "name": "[ST:icon p1=l ]+[ST:icon p1=anar ]: Zoom Camera In/Out\n\n[ST:icon p1=crsu ]: Rear-follow Camera"
     },
     {
       "$id": 5,
@@ -48,7 +48,7 @@
       "$id": 6,
       "label": "HINT_CONTENT_005",
       "style": 174,
-      "name": "[ST:icon p1=r ]+[ST:icon p1=crsd ]: Adjust Mini-map Zoom"
+      "name": "[ST:icon p1=r ]+[ST:icon p1=crsd ]: Change Mini-map Display"
     },
     {
       "$id": 7,
@@ -66,7 +66,7 @@
       "$id": 9,
       "label": "HINT_CONTENT_008",
       "style": 174,
-      "name": "[ST:icon p1=zl ]: Board/Exit Doll\n\n[ST:icon p1=analp ]: Toggle Doll Mode Change"
+      "name": "[ST:icon p1=zl ]: Board/Exit Doll\n\n[ST:icon p1=analp ]: Toggle Doll Form Change"
     },
     {
       "$id": 10,
@@ -78,7 +78,7 @@
       "$id": 11,
       "label": "HINT_CONTENT_010",
       "style": 174,
-      "name": "[ST:icon p1=zr ]: Ascend\n\n[ST:icon p1=zl ]: Descend\n\n[ST:icon p1=analp ] in Flight: Boost\n\n[ST:icon p1=zl ]+[ST:icon p1=zr ] in Flight: Free Fall"
+      "name": "[ST:icon p1=zr ]: Ascend\n\n[ST:icon p1=zl ]: Descend\n\n[ST:icon p1=analp ] in Flight: High-speed Flight\n\n[ST:icon p1=zl ]+[ST:icon p1=zr ] in Flight: Dive"
     },
     {
       "$id": 12,
@@ -108,7 +108,7 @@
       "$id": 16,
       "label": "HINT_CONTENT_015",
       "style": 174,
-      "name": "[ST:icon p1=y ] While Selecting Art on Cooldown:\nQuick Cooldown"
+      "name": "[ST:icon p1=y ] While Selecting Art on Cooldown:\nQuick Recast"
     },
     {
       "$id": 17,
@@ -270,13 +270,13 @@
       "$id": 43,
       "label": "HINT_CONTENT_042",
       "style": 174,
-      "name": "You can swap and strengthen Arts\nby going to Main Menu > Party >\nArts."
+      "name": "You can swap and upgrade Arts via\nMain Menu > Character > Arts Setup."
     },
     {
       "$id": 44,
       "label": "HINT_CONTENT_043",
       "style": 174,
-      "name": "You can swap and strengthen Skills\nby going to Main Menu > Party >\nSkills."
+      "name": "You can swap and upgrade Skills via\nMain Menu > Character > Skill Setup."
     },
     {
       "$id": 45,
@@ -288,19 +288,19 @@
       "$id": 46,
       "label": "HINT_CONTENT_045",
       "style": 174,
-      "name": "Install a data probe at a FrontierNET\nprobe site to reveal segment recon\ninformation about adjacent segments\nand unlock the site for skip travel."
+      "name": "Installing a Data Probe at an FN Spot\nreveals adjacent segment topics\nand enables Skip Travel."
     },
     {
       "$id": 47,
       "label": "HINT_CONTENT_046",
       "style": 174,
-      "name": "If you destroy an enemy's part,\nyou will stop them from using Arts that\nwere dependent on that part.\nSome materials can only be obtained\nby destroying parts."
+      "name": "Destroying an enemy part may prevent\nit from using Arts tied to that part.\nSome materials can only be obtained\nby destroying specific parts."
     },
     {
       "$id": 48,
       "label": "HINT_CONTENT_047",
       "style": 174,
-      "name": "You can check segment recon status by\ngoing to Main Menu > Map > Segments."
+      "name": "Check Segment Topic status under\nMain Menu > Map > Segments."
     },
     {
       "$id": 49,
@@ -312,7 +312,7 @@
       "$id": 50,
       "label": "HINT_CONTENT_049",
       "style": 174,
-      "name": "Install data probes at FrontierNET\nprobe sites and complete segment\nrecon to raise the survey rate."
+      "name": "Install Data Probes at FN Spots and\nresolve Segment Topics to raise\nthe survey rate."
     },
     {
       "$id": 51,
@@ -330,25 +330,25 @@
       "$id": 53,
       "label": "HINT_CONTENT_052",
       "style": 174,
-      "name": "You can accept simple quests by\ninteracting with the Quest Board\nboard."
+      "name": "You can accept Simple Quests\nfrom the Quest Board."
     },
     {
       "$id": 54,
       "label": "HINT_CONTENT_053",
       "style": 174,
-      "name": "Completing Bonding Quests lets you\nadd new allies to your team or learn\nnew Arts."
+      "name": "Completing Bonding Quests may\nrecruit new allies or teach new Arts."
     },
     {
       "$id": 55,
       "label": "HINT_CONTENT_054",
       "style": 174,
-      "name": "You can skip travel to your Doll's\nlocation by going to Main Menu >\nParty > Return to Doll."
+      "name": "You can Skip Travel to your Doll from\nMain Menu > Character > Return to Doll."
     },
     {
       "$id": 56,
       "label": "HINT_CONTENT_055",
       "style": 174,
-      "name": "You can change the members of\nyour team by going to Main Menu >\nActive Members."
+      "name": "You can change battle party members\nvia Main Menu > Change Party Members."
     },
     {
       "$id": 57,
@@ -372,7 +372,7 @@
       "$id": 60,
       "label": "HINT_CONTENT_059",
       "style": 174,
-      "name": "Squad Missions grant a small number\nof material tickets every time you\ncomplete one. Complete all tasks to\nreceive a lot more of them as a bonus."
+      "name": "Each Squad Mission objective grants\na small number of Material Tickets.\nComplete all objectives to receive\na large additional reward."
     },
     {
       "$id": 61,
@@ -432,13 +432,13 @@
       "$id": 70,
       "label": "HINT_CONTENT_069",
       "style": 174,
-      "name": "When selecting an Art on cooldown,\npress [ST:icon p1=y ] to use Quick Cooldown,\nmaking the Art ready to use instantly."
+      "name": "When selecting an Art on cooldown,\npress [ST:icon p1=y ] to use Quick Recast,\nmaking the Art ready to use instantly."
     },
     {
       "$id": 71,
       "label": "HINT_CONTENT_070",
       "style": 174,
-      "name": "Using offensive Arts during Overclock\nwill raise the Overclock counter based\non the number of hits. The higher the\ncounter, the stronger the counter bonus\ndeployed when using Arts."
+      "name": "While Overclock is active, offensive Arts\nraise the Overclock Counter according to\nthe number of hits. The higher the count,\nthe stronger the Overclock effects when\nusing Arts."
     },
     {
       "$id": 72,
@@ -450,7 +450,7 @@
       "$id": 73,
       "label": "HINT_CONTENT_072",
       "style": 174,
-      "name": "When you use Arts while driving a Doll,\nthere's a chance for Cockpit Mode to\ntrigger. When it does, all Arts will be\nfully recharged, and you'll be granted\ntemporary invincibility."
+      "name": "Using Arts while piloting a Doll may\nactivate Cockpit Mode, recharging\nall Arts and temporarily granting\ninvulnerability or other effects."
     },
     {
       "$id": 74,

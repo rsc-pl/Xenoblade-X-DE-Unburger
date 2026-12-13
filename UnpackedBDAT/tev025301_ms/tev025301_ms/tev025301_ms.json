@@ -48,7 +48,7 @@
       "$id": 6,
       "label": "tev025301_SEL0031",
       "style": 3,
-      "name": "Ask Eleonora about Quest Board.[ST:wait ]"
+      "name": "Ask Eleonora about the Quest Board.[ST:wait ]"
     },
     {
       "$id": 7,
@@ -240,7 +240,7 @@
       "$id": 38,
       "label": "tev025301_SEL0121",
       "style": 3,
-      "name": "Ask Eleonora about the casualties suffered in the Growth attack.[ST:wait ]"
+      "name": "Ask about damage from the attack.[ST:wait ]"
     },
     {
       "$id": 39,
@@ -384,7 +384,7 @@
       "$id": 62,
       "label": "tev025301_SEL0181",
       "style": 3,
-      "name": "Ask Eleonora about the duties of BLADE.[ST:wait ]"
+      "name": "Ask Eleonora about BLADE missions.[ST:wait ]"
     },
     {
       "$id": 63,
@@ -402,19 +402,19 @@
       "$id": 65,
       "label": "tev025301_MSG0001",
       "style": 1,
-      "name": "This is Quest Board. As a\nBLADE, you can... Hmm?[ST:wait ]"
+      "name": "This is the Quest Board. Once you've\nregistered with BLADE—oh?[ST:wait ]"
     },
     {
       "$id": 66,
       "label": "tev025301_MSG0002",
       "style": 1,
-      "name": "Oh! I see that you haven't\nyet registered as a BLADE, [ST:playername ].[ST:wait ]"
+      "name": "You don't seem to be registered with BLADE,\n[ST:playername ]-san.[ST:wait ]"
     },
     {
       "$id": 67,
       "label": "tev025301_MSG0003",
       "style": 1,
-      "name": "Well, if you do register and\njoin a Union, you'll be able\nto accept missions right here.[ST:wait ]"
+      "name": "Once you've joined BLADE and chosen a Union,\nyou can accept missions here whenever you\nlike.[ST:wait ]"
     },
     {
       "$id": 68,
@@ -432,7 +432,7 @@
       "$id": 70,
       "label": "tev025301_MSG0006",
       "style": 1,
-      "name": "Trust me, I've seen off countless\nBLADEs standing right here. I\nknow talent when I see it.[ST:wait ]"
+      "name": "...Hehe. I've seen countless BLADEs head out\nfrom here. I can tell.[ST:wait ]"
     },
     {
       "$id": 71,
@@ -456,19 +456,19 @@
       "$id": 74,
       "label": "tev025301_MSG0011",
       "style": 1,
-      "name": "If there is anything that I can do to\nhelp, I hope you'll let me be of service.[ST:wait ]"
+      "name": "If it's something I know or can look into,\nI'll do all I can to help.[ST:wait ]"
     },
     {
       "$id": 75,
       "label": "tev025301_MSG0012",
       "style": 1,
-      "name": "Now go do your best, [ST:playername ]! I\nexpect great things from you.[ST:wait ]"
+      "name": "Well then, good luck! I look forward to\nseeing what you accomplish, [ST:playername ]-san.[ST:wait ]"
     },
     {
       "$id": 76,
       "label": "tev025301_MSG0020",
       "style": 1,
-      "name": "BLADEs must join a Union before\nthey're able to use Quest Board.[ST:wait ]"
+      "name": "I'm afraid you can't use this Quest Board\nunless you belong to a Union...[ST:wait ]"
     },
     {
       "$id": 77,
@@ -480,19 +480,19 @@
       "$id": 78,
       "label": "tev025301_MSG0022",
       "style": 1,
-      "name": "At that point, please come speak to\nme again. I'm sure I will have\nsomething that strikes your fancy.[ST:wait ]"
+      "name": "Please come back then. I'm sure you'll find\nsome requests that interest you.[ST:wait ]"
     },
     {
       "$id": 79,
       "label": "tev025301_MSG0027",
       "style": 1,
-      "name": "Are you worried about me? Oh,\nthank you. I'm touched by the\nconcern, but I'm fine. Really.[ST:wait ]"
+      "name": "Are you worried about me? ...Thank you, but\nI'm fine.[ST:wait ]"
     },
     {
       "$id": 80,
       "label": "tev025301_MSG0028",
       "style": 1,
-      "name": "Maybe it would be better if you posed\nthat same question to the people of NLA.[ST:wait ]"
+      "name": "Please do ask the people in town that\nquestion, too.[ST:wait ]"
     },
     {
       "$id": 81,
@@ -504,7 +504,7 @@
       "$id": 82,
       "label": "tev025301_MSG0039",
       "style": 1,
-      "name": "Your training just ended, but\nyou're already being sent out to\ntrack down Nelson's missing team?[ST:wait ]"
+      "name": "You've only just finished training, and now\nyou're looking for Nelson-san and his team,\nwho suddenly went missing...?[ST:wait ]"
     },
     {
       "$id": 83,
@@ -522,19 +522,19 @@
       "$id": 85,
       "label": "tev025301_MSG0042",
       "style": 1,
-      "name": "Nelson's team was in the southeast part of\nPrimordial Wilderness when we lost contact with\nthem. I wish you the best of luck with your search.[ST:wait ]"
+      "name": "Nelson-san and his team went missing in\nsoutheastern Primordial Wilderness. Good luck on\nyour first mission![ST:wait ]"
     },
     {
       "$id": 86,
       "label": "tev025301_MSG0043",
       "style": 1,
-      "name": "Oh, but I should mention one thing—if you're willing\nto pursue multiple missions at the same time, take\na look at Quest Board before heading out.[ST:wait ]"
+      "name": "...Oh, right. If you'd like to take on some smaller\nmissions at the same time, please have a look at the\nQuest Board.[ST:wait ]"
     },
     {
       "$id": 87,
       "label": "tev025301_MSG0058",
       "style": 1,
-      "name": "Welcome back, [ST:playername ]. I hope your\nsearch was successful.[ST:wait ]"
+      "name": "Welcome back, [ST:playername ]-san. Did the search mission go\nwell?[ST:wait ]"
     },
     {
       "$id": 88,
@@ -546,25 +546,25 @@
       "$id": 89,
       "label": "tev025301_MSG0060",
       "style": 1,
-      "name": "I know he was eager to assess your\nperformance on this task personally.[ST:wait ]"
+      "name": "After all, he was eager to see what the new\nrecruit was made of with his own eyes.[ST:wait ]"
     },
     {
       "$id": 90,
       "label": "tev025301_MSG0077",
       "style": 1,
-      "name": "Welcome back, [ST:playername ]. Have you become\naccustomed to BLADE work?[ST:wait ]"
+      "name": "Welcome back, [ST:playername ]-san. Are you getting used to\nworking as a BLADE?[ST:wait ]"
     },
     {
       "$id": 91,
       "label": "tev025301_MSG0078",
       "style": 1,
-      "name": "If you've gained confidence in your abilities, perhaps\nthis would be a good time to challenge yourself by paying\na visit to Nightglow Forest far northwest of NLA?[ST:wait ]"
+      "name": "If you're feeling more confident, why not venture into\nNightglow Forest, west of NLA?[ST:wait ]"
     },
     {
       "$id": 92,
       "label": "tev025301_MSG0079",
       "style": 1,
-      "name": "We've yet to make any significant\nprogress installing data\nprobes in that region.[ST:wait ]"
+      "name": "We haven't made much progress installing Data\nProbes out there yet...[ST:wait ]"
     },
     {
       "$id": 93,
@@ -576,7 +576,7 @@
       "$id": 94,
       "label": "tev025301_MSG0081",
       "style": 1,
-      "name": "But of course, if you don't believe you're ready for\nthat yet, you can continue to acclimate yourself to\nBLADE work by pursuing jobs from Quest Board.[ST:wait ]"
+      "name": "If you're still unsure about anything, please get\nused to the work by taking missions from the Quest\nBoard.[ST:wait ]"
     },
     {
       "$id": 95,
@@ -630,7 +630,7 @@
       "$id": 103,
       "label": "tev025301_MSG0098",
       "style": 1,
-      "name": "Our newest immigrant, Lu-san, can\nbe found down Shopping District.[ST:wait ]"
+      "name": "Our new arrival, Lu-san, is just past the\nShopping District.[ST:wait ]"
     },
     {
       "$id": 104,
@@ -648,7 +648,7 @@
       "$id": 106,
       "label": "tev025301_MSG0101",
       "style": 1,
-      "name": "...What's that? He's the only one of his kind?\nWell then, I hope he'll be able to make plenty\nof friends for himself here in NLA![ST:wait ]"
+      "name": "Oh... He's all alone? I see... I hope he makes\nlots of friends in NLA.[ST:wait ]"
     },
     {
       "$id": 107,
@@ -666,13 +666,13 @@
       "$id": 109,
       "label": "tev025301_MSG0108",
       "style": 1,
-      "name": "I couldn't begin to tell you how the\nwarp device works, though our mechanics\nare investigating the matter.[ST:wait ]"
+      "name": "The mechanics all gathered around the warp\ndevice to investigate how it works.[ST:wait ]"
     },
     {
       "$id": 110,
       "label": "tev025301_MSG0109",
       "style": 1,
-      "name": "But apparently all they've been able to\nascertain is that it has no harmful effects\non our Blue Bloods. ...Or so they claim.[ST:wait ]"
+      "name": "In the end, all they could establish was that\nit has no effect on the human body, though...[ST:wait ]"
     },
     {
       "$id": 111,
@@ -708,37 +708,37 @@
       "$id": 116,
       "label": "tev025301_MSG0125",
       "style": 1,
-      "name": "I heard what happened to the\nLifepoint Archive in Valley\nof Oblivion. What a tragedy![ST:wait ]"
+      "name": "I heard what happened to the\nDatabase Unit in Valley\nof Oblivion. What a tragedy![ST:wait ]"
     },
     {
       "$id": 117,
       "label": "tev025301_MSG0126",
       "style": 1,
-      "name": "I wonder what priceless data was stored in\nthat unit...? Ah, forgive me. I hope you don't\ntake that as criticism of your performance.[ST:wait ]"
+      "name": "I wonder what data was stored on it... Oh, I'm\nnot blaming you, of course.[ST:wait ]"
     },
     {
       "$id": 118,
       "label": "tev025301_MSG0127",
       "style": 1,
-      "name": "The loss of the archive brings up the\nquestion of how much this \"Growth\"\norganization knows about us humans.[ST:wait ]"
+      "name": "Still, how much does this organization called\nthe Growth know about us Earthlings...?[ST:wait ]"
     },
     {
       "$id": 119,
       "label": "tev025301_MSG0128",
       "style": 1,
-      "name": "I don't like being at war with an\nenemy who we know nothing about, yet\nwho knows a great deal about us.[ST:wait ]"
+      "name": "We know nothing about them... It's unsettling\nthat they know about us while we know nothing\nabout them.[ST:wait ]"
     },
     {
       "$id": 120,
       "label": "tev025301_MSG0135",
       "style": 1,
-      "name": "The BLADEs we lost have been taken to\nthe B.B. Maintenance Center.[ST:wait ]"
+      "name": "The victims are being kept at the B.B.\nMaintenance Center.[ST:wait ]"
     },
     {
       "$id": 121,
       "label": "tev025301_MSG0136",
       "style": 1,
-      "name": "Commander Vandham has directed the\ncenter to revive them if possible,\nbut the chances seem slim.[ST:wait ]"
+      "name": "Commander Vandham ordered it in case they\ncould be repaired, but—there's little hope.[ST:wait ]"
     },
     {
       "$id": 122,
@@ -750,13 +750,13 @@
       "$id": 123,
       "label": "tev025301_MSG0138",
       "style": 1,
-      "name": "But there is no point in regretting\nthe past. We must focus on what\nwe might yet achieve.[ST:wait ]"
+      "name": "No, there's no point dwelling on what\nhappened in the past.[ST:wait ]"
     },
     {
       "$id": 124,
       "label": "tev025301_MSG0139",
       "style": 1,
-      "name": "Finding the Central Life is our only\nhope now. Please do not fail us, [ST:playername ]![ST:wait ]"
+      "name": "Finding Central Life is our only hope... Good\nluck, [ST:playername ]-san![ST:wait ]"
     },
     {
       "$id": 125,
@@ -774,7 +774,7 @@
       "$id": 127,
       "label": "tev025301_MSG0147",
       "style": 1,
-      "name": "I remember watching the security camera footage\nwith Commander Vandham and arguing over whether\nthe thief looked more like a cat or a dog.[ST:wait ]"
+      "name": "Commander Vandham and I checked the footage. I\nsaid it was a cat, he said it was a dog... and\nwe ended up arguing.[ST:wait ]"
     },
     {
       "$id": 128,
@@ -798,7 +798,7 @@
       "$id": 131,
       "label": "tev025301_MSG0155",
       "style": 1,
-      "name": "I can only put my faith\nin BLADE. In you, [ST:playername ].[ST:wait ]"
+      "name": "All I can do is put my faith in BLADE... in\nyou, [ST:playername ]-san.[ST:wait ]"
     },
     {
       "$id": 132,
@@ -816,13 +816,13 @@
       "$id": 134,
       "label": "tev025301_MSG0162",
       "style": 1,
-      "name": "It will take some time, so perhaps\nyou'd like to pursue another\nassignment from Quest Board?[ST:wait ]"
+      "name": "It looks like it'll take a while, so why not\ntake some missions from the Quest Board?[ST:wait ]"
     },
     {
       "$id": 135,
       "label": "tev025301_MSG0163",
       "style": 1,
-      "name": "Ah, that's right! I've heard\nfrom Commander Vandham that the\nDoll flight tests have begun.[ST:wait ]"
+      "name": "Oh, yes. Commander Vandham told me the Doll\nflight tests are about to get underway.[ST:wait ]"
     },
     {
       "$id": 136,
@@ -840,7 +840,7 @@
       "$id": 138,
       "label": "tev025301_MSG0171",
       "style": 1,
-      "name": "Director General Maurice was making\npreparations for a public\naddress a short while ago.[ST:wait ]"
+      "name": "Director General Maurice was just preparing\nto speak to all of you.[ST:wait ]"
     },
     {
       "$id": 139,
@@ -870,37 +870,37 @@
       "$id": 143,
       "label": "tev025301_MSG0180",
       "style": 1,
-      "name": "Not that I'm in any position\nto stop you, of course...[ST:wait ]"
+      "name": "...I won't stop you, though.[ST:wait ]"
     },
     {
       "$id": 144,
       "label": "tev025301_MSG0185",
       "style": 1,
-      "name": "Welcome back, [ST:playername ]![ST:wait ]"
+      "name": "Welcome back, [ST:playername ]-san![ST:wait ]"
     },
     {
       "$id": 145,
       "label": "tev025301_MSG0186",
       "style": 1,
-      "name": "I know that mission was a long and\ngrueling one, but it's all over\nnow. You've done excellent work.[ST:wait ]"
+      "name": "It must have been a long, difficult mission,\nbut you've reached a milestone. Well done![ST:wait ]"
     },
     {
       "$id": 146,
       "label": "tev025301_MSG0187",
       "style": 1,
-      "name": "Surely you're not saying there's\nnothing left to do and lounging\nwith pets at the BLADE Home?[ST:wait ]"
+      "name": "...You're not saying there's nothing left to\ndo and lazing around BLADE Home with your dog\nor cat, are you?[ST:wait ]"
     },
     {
       "$id": 147,
       "label": "tev025301_MSG0188",
       "style": 1,
-      "name": "There are still a great many\nmissions that await you both\nhere in NLA, and in Mira beyond.[ST:wait ]"
+      "name": "There are still plenty of missions waiting\nfor you in NLA—on Mira![ST:wait ]"
     },
     {
       "$id": 148,
       "label": "tev025301_MSG0189",
       "style": 1,
-      "name": "We may not be in our Blue Bloods for long, so\nthis is the time to challenge all of the difficult\nmissions you wouldn't dare attempt otherwise.[ST:wait ]"
+      "name": "You can only push yourself like this while you're\nin a B.B., so try your hand at all kinds of\nmissions.[ST:wait ]"
     }
   ]
 }

@@ -24,13 +24,13 @@
       "$id": 2,
       "label": "qev013101_JNK0010",
       "style": 4,
-      "name": "Tip"
+      "name": "Give alms"
     },
     {
       "$id": 3,
       "label": "qev013101_SEL0011",
       "style": 3,
-      "name": "Assume he's struggling for money and try to give him some change."
+      "name": "Offer him change, assuming he's broke"
     },
     {
       "$id": 4,
@@ -42,7 +42,7 @@
       "$id": 5,
       "label": "qev013101_SEL0021",
       "style": 3,
-      "name": "Decline, stating you have no need to listen to poetry."
+      "name": "Say you don't need to hear his poetry"
     },
     {
       "$id": 6,
@@ -60,13 +60,13 @@
       "$id": 8,
       "label": "qev013101_MSG0002",
       "style": 1,
-      "name": "I'm not really struggling for money...\nI just want to share my private,\ndeadly, poetic imagery with you.[ST:wait ]"
+      "name": "I'm not really struggling for money...\nI just want to share my\n[System:Ruby rt=JP:shiteki/shiteki/shiteki ]personal, macabre, poetic[/System:Ruby] imagery with you.[ST:wait ]"
     },
     {
       "$id": 9,
       "label": "qev013101_MSG0003",
       "style": 1,
-      "name": "...Well, I am often told it's\nscary and sounds like a curse...[ST:wait ]"
+      "name": "...Well, people often tell me it sounds like\nsome frightening incantation, though...[ST:wait ]"
     },
     {
       "$id": 10,
@@ -108,7 +108,7 @@
       "$id": 16,
       "label": "qev013101_MSG0007",
       "style": 1,
-      "name": "I have a favor to ask of you, who has\nan interest in the Celeste Three, but\nthis place attracts too much attention.[ST:wait ]"
+      "name": "There's something I'd like to ask of you,\nsince you're interested in the Celeste Three,\nbut we're too conspicuous here.[ST:wait ]"
     },
     {
       "$id": 17,
@@ -120,7 +120,7 @@
       "$id": 18,
       "label": "qev013101_MSG0009",
       "style": 1,
-      "name": "What do you say? Shall we\ntalk at the diner at night?[ST:wait ]"
+      "name": "How about we talk at the diner tonight?[ST:wait ]"
     },
     {
       "$id": 19,
@@ -138,13 +138,13 @@
       "$id": 21,
       "label": "qev013101_MSG0014",
       "style": 1,
-      "name": "Thank you for coming. First, let me\nexplain the outline of the incident\nthat befell us, the Celeste Three.[ST:wait ]"
+      "name": "Good of you to come. First, let me tell you\nagain what happened to us, the Celeste Three.[ST:wait ]"
     },
     {
       "$id": 22,
       "label": "qev013101_MSG0015",
       "style": 1,
-      "name": "It was a while after we arrived on\nPlanet Mira... about a month or so ago.[ST:wait ]"
+      "name": "Not long after we arrived on Planet Mira...\nJust over a month ago,[ST:wait ]"
     },
     {
       "$id": 23,
@@ -168,7 +168,7 @@
       "$id": 26,
       "label": "qev013101_MSG0042",
       "style": 1,
-      "name": "This incident... wasn't some\noccult tale of spirited-away\nvictims like society claims...[ST:wait ]"
+      "name": "This wasn't some occult tale of people being\nspirited away, like everyone claims...[ST:wait ]"
     },
     {
       "$id": 27,
@@ -180,7 +180,7 @@
       "$id": 28,
       "label": "qev013101_SEL0041",
       "style": 3,
-      "name": "Listen closely to find out what really happened."
+      "name": "Ask for details of what happened"
     },
     {
       "$id": 29,
@@ -204,7 +204,7 @@
       "$id": 32,
       "label": "qev013101_MSG0020",
       "style": 1,
-      "name": "Good catch. That is precisely\nthe question that strikes at\nthe core of this incident.[ST:wait ]"
+      "name": "You've spotted something important. That\nquestion gets right to the heart of the\nincident.[ST:wait ]"
     },
     {
       "$id": 33,
@@ -222,7 +222,7 @@
       "$id": 35,
       "label": "qev013101_MSG0023",
       "style": 1,
-      "name": "Myself and the other survivor, Moahouse,\ncooperated with him because we wanted to\nlive... and we laid hands on our own comrades.[ST:wait ]"
+      "name": "The other survivor, Moahouse, and I went\nalong with him to save our own lives... and\nkilled our comrades.[ST:wait ]"
     },
     {
       "$id": 36,
@@ -234,7 +234,7 @@
       "$id": 37,
       "label": "qev013101_MSG0025",
       "style": 1,
-      "name": "We mutually agreed to align our\nstories and claim we didn't remember\nanything from that time...[ST:wait ]"
+      "name": "We agreed to tell the same story: that we\ncouldn't remember anything from that time...[ST:wait ]"
     },
     {
       "$id": 38,
@@ -246,7 +246,7 @@
       "$id": 39,
       "label": "qev013101_JNK0060",
       "style": 4,
-      "name": "Assert"
+      "name": "Apprehend"
     },
     {
       "$id": 40,
@@ -258,19 +258,19 @@
       "$id": 41,
       "label": "qev013101_JNK0070",
       "style": 4,
-      "name": "Blame"
+      "name": "Denounce"
     },
     {
       "$id": 42,
       "label": "qev013101_SEL0071",
       "style": 3,
-      "name": "Censure Fosdyke for his crimes."
+      "name": "Condemn Fosdyke's crimes"
     },
     {
       "$id": 43,
       "label": "qev013101_JNK0080",
       "style": 4,
-      "name": "Insist"
+      "name": "Demand"
     },
     {
       "$id": 44,
@@ -282,13 +282,13 @@
       "$id": 45,
       "label": "qev013101_MSG0027",
       "style": 1,
-      "name": "Full of hot blood, aren't you? Yes, that's\nexactly what I want to ask of you.[ST:wait ]"
+      "name": "You're eager for action. Yes, that's exactly\nwhat I wanted to ask you to do.[ST:wait ]"
     },
     {
       "$id": 46,
       "label": "qev013101_MSG0028",
       "style": 1,
-      "name": "Ah, that may be so... But you can't forgive\nthe mastermind just escaping, right?[ST:wait ]"
+      "name": "Ah, perhaps you're right... But you can't let\nthe ringleader be the only one to escape, can\nyou?[ST:wait ]"
     },
     {
       "$id": 47,
@@ -324,25 +324,25 @@
       "$id": 52,
       "label": "qev013101_MSG0034",
       "style": 1,
-      "name": "He was closer to Briggs than I was,\nso he might know his whereabouts.[ST:wait ]"
+      "name": "He was closer to Briggs than I was, so he\nmight know where Briggs is hiding.[ST:wait ]"
     },
     {
       "$id": 53,
       "label": "qev013101_MSG0035",
       "style": 1,
-      "name": "He's a deeply suspicious man, but I believe\nhe'll trust you if you show him this.\nIt's an item only he and I possess.[ST:wait ]"
+      "name": "He's suspicious by nature, but I think he'll\nbelieve you if you show him this, since only\nhe and I have one.[ST:wait ]"
     },
     {
       "$id": 54,
       "label": "qev013101_MSG0036",
       "style": 1,
-      "name": "I'm counting on you, then. He's in the same\ncircumstances as me, so as long as he understands\nthe situation, he should definitely cooperate.[ST:wait ]"
+      "name": "I'm counting on you, then. He's in the same\nposition as I am, so I'm sure he'll cooperate\nonce he understands the situation.[ST:wait ]"
     },
     {
       "$id": 55,
       "label": "qev013101_MSG0037",
       "style": 1,
-      "name": "Moahouse quit BLADE just like I did,\nand should be living in this city\nwhile avoiding public attention.[ST:wait ]"
+      "name": "He's probably quit BLADE just like me and is\nliving in this city, keeping out of sight.[ST:wait ]"
     },
     {
       "$id": 56,
@@ -354,7 +354,7 @@
       "$id": 57,
       "label": "qev013101_MSG0039",
       "style": 1,
-      "name": "You were safely acknowledged\nby Moahouse, I see?[ST:wait ]"
+      "name": "So Moahouse trusts you now?[ST:wait ]"
     },
     {
       "$id": 58,
@@ -366,7 +366,7 @@
       "$id": 59,
       "label": "qev013101_MSG0041",
       "style": 1,
-      "name": "We must drag the truth out into the\nbroad daylight. I'm counting on you.[ST:wait ]"
+      "name": "Let's make sure the truth comes to light. I'm\ncounting on you.[ST:wait ]"
     }
   ]
 }

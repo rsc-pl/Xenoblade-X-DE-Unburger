@@ -30,7 +30,7 @@
       "$id": 3,
       "label": "FooterGuide_03",
       "style": 20,
-      "name": "[ST:icon p1=a_l ]: Recruit This BLADE"
+      "name": "[ST:icon p1=a_l ]: Hire BLADE"
     },
     {
       "$id": 4,
@@ -114,7 +114,7 @@
       "$id": 17,
       "label": "FooterGuide_17",
       "style": 12,
-      "name": "[ST:icon p1=a_l ]: Change"
+      "name": "[ST:icon p1=a_l ]: Swap"
     },
     {
       "$id": 18,
@@ -162,7 +162,7 @@
       "$id": 25,
       "label": "FooterGuide_25",
       "style": 20,
-      "name": "[ST:icon p1=x_l ]: Status When Achieved"
+      "name": "[ST:icon p1=x_l ]: Recorded Stats"
     },
     {
       "$id": 26,
@@ -294,7 +294,7 @@
       "$id": 47,
       "label": "FooterGuide_47",
       "style": 22,
-      "name": "[ST:icon p1=x_l ]: Save/Load Avatar Data"
+      "name": "[ST:icon p1=x_l ]: Load Avatar Data"
     },
     {
       "$id": 48,
@@ -414,25 +414,25 @@
       "$id": 67,
       "label": "FooterGuide_67",
       "style": 16,
-      "name": "[ST:icon p1=zr_l ]: View Skills"
+      "name": "[ST:icon p1=zr_l ]: Skill Setup"
     },
     {
       "$id": 68,
       "label": "FooterGuide_68",
       "style": 16,
-      "name": "[ST:icon p1=zr_l ]: View Arts"
+      "name": "[ST:icon p1=zr_l ]: Arts Setup"
     },
     {
       "$id": 69,
       "label": "FooterGuide_69",
       "style": 15,
-      "name": "[ST:icon p1=zl_l ] (hold): Region Intel"
+      "name": "[ST:icon p1=zl_l ] (hold): Zone Info"
     },
     {
       "$id": 70,
       "label": "FooterGuide_70",
       "style": 9,
-      "name": "[ST:icon p1=analp_l ]: Find Self"
+      "name": "[ST:icon p1=analp_l ]: Current Location"
     },
     {
       "$id": 71,
@@ -462,7 +462,7 @@
       "$id": 75,
       "label": "FooterGuide_75",
       "style": 29,
-      "name": "[ST:icon p1=y_l ]: Remove Same Color"
+      "name": "[ST:icon p1=y_l ]: Clear All Matching Markers"
     },
     {
       "$id": 76,
@@ -474,7 +474,7 @@
       "$id": 77,
       "label": "FooterGuide_77",
       "style": 16,
-      "name": "[ST:icon p1=y_l ]: Toggle Fashion/Ground Gear"
+      "name": "[ST:icon p1=y_l ]: Switch Equipment"
     },
     {
       "$id": 78,
@@ -492,19 +492,19 @@
       "$id": 80,
       "label": "FooterGuide_80",
       "style": 18,
-      "name": "[ST:icon p1=zl_l ]: Map Legend"
+      "name": "[ST:icon p1=zl_l ]: Icon Info"
     },
     {
       "$id": 81,
       "label": "FooterGuide_81",
       "style": 22,
-      "name": "[ST:icon p1=zr_l ]: Purchase Protective Wear"
+      "name": "[ST:icon p1=zr_l ]: Buy Inner Armor"
     },
     {
       "$id": 82,
       "label": "FooterGuide_82",
       "style": 22,
-      "name": "[ST:icon p1=zr_l ]: Purchase Weapons"
+      "name": "[ST:icon p1=zr_l ]: Buy Inner Weapon"
     },
     {
       "$id": 83,
@@ -528,7 +528,7 @@
       "$id": 86,
       "label": "FooterGuide_86",
       "style": 18,
-      "name": "[ST:icon p1=x_l ]: Map Shortcuts"
+      "name": "[ST:icon p1=x_l ]: Select Area"
     },
     {
       "$id": 87,
@@ -546,7 +546,7 @@
       "$id": 89,
       "label": "FooterGuide_89",
       "style": 19,
-      "name": "[ST:icon p1=zr_l ] (hold): Show/Hide Stats"
+      "name": "[ST:icon p1=zr_l ] (hold): Parameters"
     },
     {
       "$id": 90,
@@ -564,7 +564,7 @@
       "$id": 92,
       "label": "FooterGuide_92",
       "style": 17,
-      "name": "[ST:icon p1=anarp_l ]: Change Formation"
+      "name": "[ST:icon p1=anarp_l ]: Switch Lines"
     },
     {
       "$id": 93,
@@ -606,7 +606,7 @@
       "$id": 99,
       "label": "FooterGuide_99",
       "style": 17,
-      "name": "[ST:icon p1=anarp_l ]: Delete Registration"
+      "name": "[ST:icon p1=anarp_l ]: Unregister Pilot"
     },
     {
       "$id": 100,

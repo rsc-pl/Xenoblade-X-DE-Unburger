@@ -18,13 +18,13 @@
       "$id": 1,
       "label": "qev300001_MSG0001",
       "style": 1,
-      "name": "You the BLADE who accepted our\nmiranium delivery request?[ST:wait ]"
+      "name": "You're the BLADE member who took my request,\nright?[ST:wait ]"
     },
     {
       "$id": 2,
       "label": "qev300001_MSG0002",
       "style": 1,
-      "name": "Great. Have you got the\n700 units of miranium?[ST:wait ]"
+      "name": "You brought the 700gm of Miranium, right?[ST:wait ]"
     },
     {
       "$id": 3,
@@ -36,7 +36,7 @@
       "$id": 4,
       "label": "qev300001_SEL0011",
       "style": 3,
-      "name": "Hand over 700 units of miranium.[ST:wait ]"
+      "name": "Hand over 700gm of Miranium.[ST:wait ]"
     },
     {
       "$id": 5,
@@ -66,7 +66,7 @@
       "$id": 9,
       "label": "qev300001_MSG0006",
       "style": 1,
-      "name": "Uh-oh. Looks like you're\nshy of the full 700 units.[ST:wait ]"
+      "name": "Oh, that's a shame.\nLooks like you don't have 700gm after all.[ST:wait ]"
     }
   ]
 }

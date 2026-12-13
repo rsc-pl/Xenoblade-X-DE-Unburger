@@ -30,7 +30,7 @@
       "$id": 3,
       "label": "qev091702_MSG0040",
       "style": 3,
-      "name": "Exclaim that you'll never give up."
+      "name": "Say you're not giving up yet."
     },
     {
       "$id": 4,
@@ -42,13 +42,13 @@
       "$id": 5,
       "label": "qev091702_MSG0042",
       "style": 3,
-      "name": "Say that the contest is just too hard."
+      "name": "Say you're giving up."
     },
     {
       "$id": 6,
       "label": "qev091702_MSG0002",
       "style": 0,
-      "name": "Stubborn, aren't you? Well, if you\nchange your mind, just let me know.[ST:wait ]"
+      "name": "Heh, you really hate losing, don't you?\nWe wouldn't mind if you gave up.[ST:wait ]"
     },
     {
       "$id": 7,
@@ -60,13 +60,13 @@
       "$id": 8,
       "label": "qev091702_MSG0004",
       "style": 0,
-      "name": "You sure? That means I get a\nhundred grand from Murderess.[ST:wait ]"
+      "name": "You're sure?\nMurderess's 100,000 G will be ours.[ST:wait ]"
     },
     {
       "$id": 9,
       "label": "qev091702_MSG0043",
       "style": 4,
-      "name": "Retract"
+      "name": "Don't give up"
     },
     {
       "$id": 10,
@@ -78,7 +78,7 @@
       "$id": 11,
       "label": "qev091702_MSG0045",
       "style": 4,
-      "name": "Confirm"
+      "name": "Give up"
     },
     {
       "$id": 12,
@@ -90,13 +90,13 @@
       "$id": 13,
       "label": "qev091702_MSG0005",
       "style": 0,
-      "name": "Suuuure you were.[ST:wait ]"
+      "name": "That's right.[ST:wait ]"
     },
     {
       "$id": 14,
       "label": "qev091702_MSG0005_2",
       "style": 0,
-      "name": "Look, I wouldn't joke\nabout this if I were you.[ST:wait ]"
+      "name": "You shouldn't be so quick\nto say you're giving up.[ST:wait ]"
     },
     {
       "$id": 15,
@@ -108,7 +108,7 @@
       "$id": 16,
       "label": "qev091702_MSG0007",
       "style": 0,
-      "name": "Yeeees! Payday for ME![ST:wait ]"
+      "name": "Yes! We made a fortune!![ST:wait ]"
     },
     {
       "$id": 17,
@@ -138,7 +138,7 @@
       "$id": 21,
       "label": "qev091702_MSG0012",
       "style": 0,
-      "name": "That'd be funnier if your\nstare wasn't so piercing...[ST:wait ]"
+      "name": "Ooh, scary. You can tell she means it...[ST:wait ]"
     },
     {
       "$id": 22,
@@ -150,7 +150,7 @@
       "$id": 23,
       "label": "qev091702_MSG0014",
       "style": 0,
-      "name": "Time to pony up the cash, loser![ST:wait ]"
+      "name": "All right, losers. Hand over the cash.[ST:wait ]"
     },
     {
       "$id": 24,
@@ -162,7 +162,7 @@
       "$id": 25,
       "label": "qev091702_MSG0016",
       "style": 0,
-      "name": "Wait, this is it? Ten credits?!\nAre you kidding me right now?[ST:wait ]"
+      "name": "Don't mess with me. It can't be just 10 G.[ST:wait ]"
     },
     {
       "$id": 26,
@@ -174,25 +174,25 @@
       "$id": 27,
       "label": "qev091702_MSG0018",
       "style": 0,
-      "name": "That's a total crock. I know you'd have\nput in at least two thousand credits![ST:wait ]"
+      "name": "Don't lie. There should still be\nabout 2,000 G, shouldn't there?[ST:wait ]"
     },
     {
       "$id": 28,
       "label": "qev091702_MSG0019",
       "style": 0,
-      "name": "Ugh... I hate that you know that.[ST:wait ]"
+      "name": "Tch... Can't get anything past you.[ST:wait ]"
     },
     {
       "$id": 29,
       "label": "qev091702_MSG0020",
       "style": 0,
-      "name": "Fine again! The pot was\n2,101 credits. Here you go.[ST:wait ]"
+      "name": "2,101 G altogether. You're the only winner.[ST:wait ]"
     },
     {
       "$id": 30,
       "label": "qev091702_JNK0050",
       "style": 4,
-      "name": "Query"
+      "name": "Ask"
     },
     {
       "$id": 31,
@@ -204,31 +204,31 @@
       "$id": 32,
       "label": "qev091702_JNK0060",
       "style": 4,
-      "name": "Celebrate"
+      "name": "Suggest"
     },
     {
       "$id": 33,
       "label": "qev091702_SEL0061",
       "style": 3,
-      "name": "Suggest moving the party over to the diner."
+      "name": "Suggest celebrating at the Diner."
     },
     {
       "$id": 34,
       "label": "qev091702_MSG0021",
       "style": 0,
-      "name": "You didn't bet, sweetie. If you want\na payout, put some skin in the game.[ST:wait ]"
+      "name": "Did you place a bet? If you wanted a payout,\nyou should've bet on yourself.[ST:wait ]"
     },
     {
       "$id": 35,
       "label": "qev091702_MSG0022",
       "style": 0,
-      "name": "Damn, that's cold. You could at\nleast cough up a few bones.[ST:wait ]"
+      "name": "You're ruthless.\nCouldn't you spare about 100 G?[ST:wait ]"
     },
     {
       "$id": 36,
       "label": "qev091702_MSG0023",
       "style": 0,
-      "name": "I'm not parting with a single credit![ST:wait ]"
+      "name": "I wouldn't part with even 1 G.[ST:wait ]"
     },
     {
       "$id": 37,
@@ -240,7 +240,7 @@
       "$id": 38,
       "label": "qev091702_MSG0025",
       "style": 0,
-      "name": "If you think I'm buying, you\nbetter start making other plans.[ST:wait ]"
+      "name": "As if I'd treat losers like you.[ST:wait ]"
     },
     {
       "$id": 39,
@@ -252,13 +252,13 @@
       "$id": 40,
       "label": "qev091702_MSG0027",
       "style": 0,
-      "name": "Flattery will get you nowhere, my dear.[ST:wait ]"
+      "name": "I take that as a lovely compliment.[ST:wait ]"
     },
     {
       "$id": 41,
       "label": "qev091702_MSG0028",
       "style": 0,
-      "name": "You hear about that job\nwith the huge reward?![ST:wait ]"
+      "name": "A mission just went up with a huge reward![ST:wait ]"
     },
     {
       "$id": 42,
@@ -282,55 +282,55 @@
       "$id": 45,
       "label": "qev091702_MSG0032",
       "style": 0,
-      "name": "Well, I couldn't get many\ndetails from Quest Board...[ST:wait ]"
+      "name": "Well... I couldn't get the details\njust from the Quest Board...[ST:wait ]"
     },
     {
       "$id": 46,
       "label": "qev091702_MSG0033",
       "style": 0,
-      "name": "But I think it's a bounty on some xeno.[ST:wait ]"
+      "name": "But it seems they've put\na bounty on an alien...[ST:wait ]"
     },
     {
       "$id": 47,
       "label": "qev091702_MSG0034",
       "style": 0,
-      "name": "Alien hunting, huh? Sounds like a hoot.[ST:wait ]"
+      "name": "So it's a bounty. Sounds interesting.[ST:wait ]"
     },
     {
       "$id": 48,
       "label": "qev091702_MSG0035",
       "style": 0,
-      "name": "Eleonora's our best bet for\ninfo. Let's hit her up ASAP.[ST:wait ]"
+      "name": "Eleonora might know something.\nLet's go ask her right away.[ST:wait ]"
     },
     {
       "$id": 49,
       "label": "qev091702_MSG0036",
       "style": 0,
-      "name": "And don't none of you even\nTHINK about taking this job.[ST:wait ]"
+      "name": "Oh, right.\nNone of you are to take this mission.[ST:wait ]"
     },
     {
       "$id": 50,
       "label": "qev091702_MSG0037",
       "style": 0,
-      "name": "I'm already killing one mark here,\nbut I'd be happy to make it two.[ST:wait ]"
+      "name": "If you get in my way,\nI'll kill you before I kill the fugitive.[ST:wait ]"
     },
     {
       "$id": 51,
       "label": "qev091702_MSG0038",
       "style": 0,
-      "name": "Eeep![ST:wait ]"
+      "name": "Urgh...[ST:wait ]"
     },
     {
       "$id": 52,
       "label": "qev091702_MSG0047",
       "style": 1,
-      "name": "That idiot! Could his timing\nhave BEEN any worse?[ST:wait ]"
+      "name": "Honestly, that idiot...\nCouldn't have come at a worse time.[ST:wait ]"
     },
     {
       "$id": 53,
       "label": "qev091702_MSG0048",
       "style": 1,
-      "name": "Mentioning a high-paying job around Murderess is like spreading your picnic\nout in front of a half-starved hyena![ST:wait ]"
+      "name": "Mentioning a big payday around Murderess is like\na fool laying out a feast before a starving hyena.[ST:wait ]"
     }
   ]
 }

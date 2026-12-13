@@ -18,13 +18,13 @@
       "$id": 1,
       "label": "tev001791_MSG0001",
       "style": 1,
-      "name": "Oh! Hello there, [ST:playername ]. Are\nyou on duty today?[ST:wait ]"
+      "name": "Hello, [ST:playername ]-san. Working again today?[ST:wait ]"
     },
     {
       "$id": 2,
       "label": "tev001791_MSG0002",
       "style": 1,
-      "name": "I have the day off myself, so I was\njust tending to my flower beds.[ST:wait ]"
+      "name": "I have the day off, so\nI've been tending the\nflower beds as a hobby.[ST:wait ]"
     },
     {
       "$id": 3,
@@ -42,7 +42,7 @@
       "$id": 5,
       "label": "tev001791_SEL0011",
       "style": 3,
-      "name": "Express your fondness for flowers."
+      "name": "Nod to say you like flowers."
     },
     {
       "$id": 6,
@@ -54,7 +54,7 @@
       "$id": 7,
       "label": "tev001791_SEL0021",
       "style": 3,
-      "name": "Say that you've never really been a fan."
+      "name": "Shake your head: not a big fan."
     },
     {
       "$id": 8,
@@ -66,19 +66,19 @@
       "$id": 9,
       "label": "tev001791_MSG0005",
       "style": 1,
-      "name": "I brought these seeds from\nEarth. I was so happy to see\nthem bloom all the way out here.[ST:wait ]"
+      "name": "The seeds we brought from\nEarth have sprouted and\nblossomed here, too.[ST:wait ]"
     },
     {
       "$id": 10,
       "label": "tev001791_MSG0006",
       "style": 1,
-      "name": "Seeing beautiful flowers always fills\nmy heart with hope. ...Heh. It's always\nodd to say that, but it's true.[ST:wait ]"
+      "name": "These flowers, blooming so\nbeautifully, give me hope.[ST:wait ]"
     },
     {
       "$id": 11,
       "label": "tev001791_MSG0007",
       "style": 1,
-      "name": "I think that if these flowers\ncan thrive on this world,\nthen surely we humans can.[ST:wait ]"
+      "name": "They make me think that we\nEarthlings might be able to make a\nlife on this planet, just like them.[ST:wait ]"
     },
     {
       "$id": 12,
@@ -90,7 +90,7 @@
       "$id": 13,
       "label": "tev001791_MSG0009",
       "style": 1,
-      "name": "Sorry. I didn't intend to act so profound there.\nI'll be very happy if my flowers bring you joy,\neven if they don't have any deeper meaning.[ST:wait ]"
+      "name": "But even without such lofty\nthoughts, I'd be happy if\nyou liked the flowers here.[ST:wait ]"
     },
     {
       "$id": 14,
@@ -102,7 +102,7 @@
       "$id": 15,
       "label": "tev001791_SEL0031",
       "style": 3,
-      "name": "Wax poetic about the beauty of Himeri's gerbera daisies."
+      "name": "Compliment these lovely gerbera flowers."
     },
     {
       "$id": 16,
@@ -114,7 +114,7 @@
       "$id": 17,
       "label": "tev001791_SEL0041",
       "style": 3,
-      "name": "Say that Himeri was clever to grow \"medicinal\" flowers, since they'll sell for a bundle."
+      "name": "Suggest that the flowers could fetch a fortune."
     },
     {
       "$id": 18,
@@ -138,7 +138,7 @@
       "$id": 21,
       "label": "tev001791_MSG0013",
       "style": 1,
-      "name": "What? No! These flowers are totally harmless!\nPlus, I'd NEVER use the church as a front\nfor some kind of illegal activity.[ST:wait ]"
+      "name": "They aren't dangerous flowers!\nWe're not growing them as some\nsecret sideline for the church![ST:wait ]"
     },
     {
       "$id": 22,
@@ -150,7 +150,7 @@
       "$id": 23,
       "label": "tev001791_MSG0015",
       "style": 1,
-      "name": "Must you always be working some\nshameless angle? Ugh! Never mind.\nI'm done with this conversation.[ST:wait ]"
+      "name": "Ugh, I can't let my guard down\naround you! I'm not talking\nto you for a while![ST:wait ]"
     },
     {
       "$id": 24,
@@ -162,13 +162,13 @@
       "$id": 25,
       "label": "tev001791_MSG0017",
       "style": 1,
-      "name": "I love vegetables nearly as\nmuch as I love flowers.[ST:wait ]"
+      "name": "I love vegetables, too.[ST:wait ]"
     },
     {
       "$id": 26,
       "label": "tev001791_MSG0018",
       "style": 1,
-      "name": "Back on Earth, the congregants of my church were\nalways much more excited about the vegetables than\nthe flowers. They were a...practical people.[ST:wait ]"
+      "name": "It may sound practical-minded, but back on\nEarth, the people who came to our church were\nhappier to receive vegetables than flowers.[ST:wait ]"
     },
     {
       "$id": 27,
@@ -204,7 +204,7 @@
       "$id": 32,
       "label": "tev001791_SEL0071",
       "style": 3,
-      "name": "Express a desire for Himeri to grow vegetables for NLA."
+      "name": "Ask Himeri to serve meals to the people of NLA, too."
     },
     {
       "$id": 33,
@@ -222,7 +222,7 @@
       "$id": 35,
       "label": "tev001791_MSG0023",
       "style": 1,
-      "name": "It would bring in a lot of people I\ndidn't get to see otherwise, or those\nwho tended to keep their distance.[ST:wait ]"
+      "name": "Thanks to that, even people who usually\navoided coming because they felt\nuncomfortable queuing began to visit...[ST:wait ]"
     },
     {
       "$id": 36,
@@ -240,7 +240,7 @@
       "$id": 38,
       "label": "tev001791_MSG0026",
       "style": 1,
-      "name": "Ah, Ornela-san has made the\nsame request of me.[ST:wait ]"
+      "name": "Well... I discussed it\nwith Ornela-san, and...[ST:wait ]"
     },
     {
       "$id": 39,
@@ -252,13 +252,13 @@
       "$id": 40,
       "label": "tev001791_MSG0028",
       "style": 1,
-      "name": "So I decided that I could do more good by\ntalking with people than feeding them.[ST:wait ]"
+      "name": "So rather than handing out meals, I\ndecided to focus on listening to\npeople's troubles and offering advice.[ST:wait ]"
     },
     {
       "$id": 41,
       "label": "tev001791_MSG0029",
       "style": 1,
-      "name": "I'm sorry to disappoint. But while I don't have\nany stew to share, you can have as many helpings\nof conversation as you like. Come back any time.[ST:wait ]"
+      "name": "I'm sorry I can't grant your\nrequest... But I'm always happy\nto talk, so please come by again.[ST:wait ]"
     }
   ]
 }
